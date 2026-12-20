@@ -1,11 +1,12 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T19:30:00+09:00",
+  "updatedAt": "2026-12-20T20:07:00+09:00",
   "channel": {
-    "id": "kim-music",
-    "name": "김음악",
-    "handle": "@김음악7",
-    "role": "뮤지컬·음악 해설 쇼츠 연재 채널 (노랑 프로필 '음악')"
+    "id": "kim-musical",
+    "name": "김뮤지컬",
+    "handle": "@김뮤지컬7",
+    "channelId": "UCani8hP5B_zaeZqzGtCmaFA",
+    "role": "뮤지컬·무대·음악 해설 쇼츠 연재 채널 (재지 톤 프로필·배너 '뮤지컬')"
   },
   "mode": {
     "key": "review_then_publish",
@@ -150,8 +151,61 @@
       ]
     },
     {
-      "id": "phantom",
+      "id": "kinky-boots",
       "ep": "EP.02",
+      "source": "series",
+      "sourceLabel": "EP.02 검수 승인 · v3 공개 업로드 대기",
+      "category": "실화 · 브로드웨이 팝",
+      "title": "킹키부츠",
+      "originalTitle": "Kinky Boots",
+      "composer": "신디 로퍼 (음악·작사) · 하비 피어스타인 (극본) · 제리 미첼 (연출·안무)",
+      "posterAccent": "#E5122E",
+      "posterPalette": [
+        "#FFF9F4",
+        "#E5122E",
+        "#FF2D87",
+        "#FFC226"
+      ],
+      "posterTone": "화이트 스튜디오 + 레드 글리터 하이힐 롱부츠 + 팝 레드·핫핑크·스파클 골드 브로드웨이 팝",
+      "firstFrameIdea": "1999년 노샘프턴 구두 공장 실화 → 깨끗한 첫 화면 'KINKY BOOTS · 편견을 딛고 세상이 바뀔 때' (옛날 날짜 문구 없음)",
+      "hook": "남의 시선이 아닌 있는 그대로의 나 — 생각이 바뀌면 세상도 바뀐다.",
+      "summary": "1999년 영국 노샘프턴의 수제 구두 공장 W.J. Brooks 실화에서 출발해 2005년 영화, 2013년 브로드웨이 뮤지컬(토니상 6관왕)로 이어진 작품. 신디 로퍼의 글램 팝·디스코·소울과 'You change the world when you change your mind'(Just Be) 메시지를 담았습니다.",
+      "whyNow": "2026년 12월 현재 국내 공연은 없습니다. 7연(2025.12.17~2026.3.29 샤롯데씨어터)이 약 14만 관객을 모았고, 8연이 2027.11~2028.02 충무아트센터 대극장에서 예정입니다. 2026 런던 콜리시엄 리바이벌(3.17~7.11)과 중국 투어(2026.11~)가 진행 중입니다.",
+      "signatureNumbers": [
+        "Raise You Up / Just Be",
+        "Land of Lola",
+        "Everybody Say Yeah"
+      ],
+      "performance": {
+        "status": "명작 아카이브",
+        "statusTone": "idle",
+        "period": "국내 공연 없음 · 8연 2027.11~2028.02 예정",
+        "venue": "충무아트센터 대극장 (2027 8연 예정)",
+        "cast": "8연 캐스팅 미정",
+        "note": "7연 2025.12.17~2026.3.29 샤롯데씨어터 약 14만 관객 · 2026 런던 콜리시엄 리바이벌(3.17~7.11) · 중국 투어(2026.11~) · 실제 W.J. Brooks는 2000년 폐업, 뮤지컬은 각색"
+      },
+      "sources": [
+        {
+          "name": "Kinky Boots (musical) — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kinky_Boots_(musical)"
+        },
+        {
+          "name": "Kinky Boots (film) — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kinky_Boots_(film)"
+        },
+        {
+          "name": "BBC News 2013-06-18 — Kinky Boots inspiration comes out of the shadows",
+          "url": "https://www.bbc.co.uk/news/entertainment-arts-22940451"
+        },
+        {
+          "name": "Theatre Beijing — Broadway Original Musical Kinky Boots (2026-09-17)",
+          "url": "https://www.theatrebeijing.com/whats_on/drama/2026/broadway_original_musical_kinky_boots.html"
+        }
+      ]
+    },
+    {
+      "id": "phantom",
+      "ep": "EP.03",
       "source": "rec",
       "sourceLabel": "추천 · 개막 임박",
       "category": "오페라 · 고딕 로맨스",
@@ -199,7 +253,7 @@
     },
     {
       "id": "lesmis",
-      "ep": "EP.03",
+      "ep": "EP.04",
       "source": "rec",
       "sourceLabel": "추천 · 차기 시즌 예고",
       "category": "서사 · 혁명",
@@ -243,7 +297,7 @@
     },
     {
       "id": "wicked",
-      "ep": "EP.04",
+      "ep": "EP.05",
       "source": "rec",
       "sourceLabel": "추천 · 명작 아카이브",
       "category": "판타지 · 우정",
@@ -287,7 +341,7 @@
     },
     {
       "id": "jekyll-hyde",
-      "ep": "EP.05",
+      "ep": "EP.06",
       "source": "rec",
       "sourceLabel": "추천 · 명작 아카이브",
       "category": "고딕 · 이중인격",
@@ -331,7 +385,7 @@
     },
     {
       "id": "hadestown",
-      "ep": "EP.06",
+      "ep": "EP.07",
       "source": "rec",
       "sourceLabel": "추천 · 명작 아카이브",
       "category": "신화 · 포크 재즈",
@@ -375,7 +429,7 @@
     },
     {
       "id": "notre-dame-paris",
-      "ep": "EP.07",
+      "ep": "EP.08",
       "source": "rec",
       "sourceLabel": "추천 · 차기 시즌 예고",
       "category": "프랑스 뮤지컬 · 운명",
@@ -420,7 +474,8 @@
   ],
   "customMusicals": [],
   "status": {
-    "chicago": "done"
+    "chicago": "done",
+    "kinky-boots": "done"
   },
   "selectedMusical": null,
   "episodes": [
@@ -438,8 +493,8 @@
         "at": "2026-12-20"
       },
       "finalVersion": "v4",
-      "uploaded": false,
-      "uploadNote": "meta_v4.json 기준 uploaded:false · 검수 승인 완료. 업로드 결과는 별도 확인.",
+      "uploaded": true,
+      "uploadNote": "김뮤지컬(@김뮤지컬7) 예약 공개 — 2026-12-21 01:00 KST (v4 + 생동감 핫 재즈 BGM 114.8BPM). 공개 후 질문 댓글 등록 예약 작업 연결. (이전 김음악 공개본 NXxJ_Q-TQ7E는 그대로 유지)",
       "deliverables": {
         "video": "work/chicago_short/chicago_v4.mp4",
         "coverCheck": "work/chicago_short/cover_v4_check.png",
@@ -512,6 +567,100 @@
           "summary": "흑백 누아르 + 시카고 레드 포스터 톤 · 자극적 문구 0건 · 1.2배속 · '한 가지' 표기 · 브로드웨이 리바이벌 30주년·2026 LG아트센터 서울",
           "outcome": "승인",
           "feedback": "Mk \"딱좋네~\" — 제작 표준 확정"
+        }
+      ],
+      "uploadState": "scheduled",
+      "videoId": "1qQPCzQ35Nw",
+      "youtubeUrl": "https://youtube.com/shorts/1qQPCzQ35Nw",
+      "watchUrl": "https://www.youtube.com/watch?v=1qQPCzQ35Nw",
+      "channel": "김뮤지컬 @김뮤지컬7 (UCani8hP5B_zaeZqzGtCmaFA)",
+      "scheduledPublishAt": "2026-12-21T01:00:00+09:00",
+      "uploadRecord": "deliverables/chicago_v4_jazz_upload/upload_record.json"
+    },
+    {
+      "ep": "EP.02",
+      "id": "kinky-boots",
+      "title": "킹키부츠",
+      "youtubeTitle": "킹키부츠 14만 관객 | 편견을 딛고 세상이 바뀔 때",
+      "status": "done",
+      "approval": {
+        "state": "approved",
+        "label": "검수 승인 · 갈아끼움",
+        "by": "Mk",
+        "quote": "갈아끼움",
+        "at": "2026-12-20"
+      },
+      "finalVersion": "v3",
+      "uploaded": false,
+      "uploadState": "pending_upload",
+      "videoId": null,
+      "youtubeUrl": null,
+      "uploadNote": "v3 공개 업로드 대기 — 2026-12-20 20:05 KST 사용량 한도 소진으로 원격 브라우저 차단. 04:00 초기화(또는 초기화 티켓) 후 재개. v2 초안 KNkQFgQG6EA(미게시)는 v3 게시 후 완전 삭제 예정.",
+      "deliverables": {
+        "video": "work/musical_shorts/ep02_kinky_boots/kinky_boots_v3.mp4",
+        "coverCheck": "work/musical_shorts/ep02_kinky_boots/cover_v3_check.png",
+        "storyboard": "work/musical_shorts/ep02_kinky_boots/preview_storyboard_v3.png",
+        "subtitlesEn": "work/musical_shorts/ep02_kinky_boots/_work_v3/en_v3.srt",
+        "meta": "work/musical_shorts/ep02_kinky_boots/meta_v3.json",
+        "buildScript": "work/musical_shorts/ep02_kinky_boots/build_kinky_boots_v3.py"
+      },
+      "spec": {
+        "durationSec": 31.167,
+        "width": 1080,
+        "height": 1920,
+        "fps": 30,
+        "videoCodec": "h264 High / yuv420p",
+        "audioCodec": "aac 48000Hz 2ch",
+        "narrationTempo": 1.2,
+        "meanVolumeDb": -17.9,
+        "maxVolumeDb": -2.6,
+        "sizeBytes": 24030049,
+        "sha256_16": "ae5c86e0266f7f9f",
+        "faststart": true
+      },
+      "hashtags": [
+        "#뮤지컬킹키부츠",
+        "#킹키부츠",
+        "#KinkyBoots",
+        "#신디로퍼",
+        "#뮤지컬해설"
+      ],
+      "pinnedComment": "당신이 가장 '나답게' 빛났던 순간은 언제인가요? ① 새로운 도전을 시작했을 때 ② 남의 시선을 내려놓았을 때 ③ 좋아하는 일을 계속했을 때",
+      "checks": {
+        "durationInRange27to32": true,
+        "tempo": 1.2,
+        "bannedWordsHits": 0,
+        "kinkyPopPosterTone": true,
+        "coverOldPosterDatesRemoved": true,
+        "posterNotReused": true,
+        "englishSrt": true,
+        "titleUnder35": true,
+        "hashtagsCount": 5
+      },
+      "reviewHistory": [
+        {
+          "version": "v1",
+          "at": "2026-12-20 19:50",
+          "durationSec": 31.167,
+          "summary": "첫 검수본 — 시카고식 흑백 누아르·8패널 분할 톤 차용",
+          "outcome": "보완",
+          "feedback": "Mk \"킹키부츠는 시카고 톤이면 안 되고 해당 뮤지컬 특유의 고유 대표 포스터 톤으로\" → v2"
+        },
+        {
+          "version": "v2",
+          "at": "2026-12-20 19:59",
+          "durationSec": 31.167,
+          "summary": "킹키부츠 고유 톤 전면 교체 — 화이트 스튜디오 + 레드 글리터 롱부츠 + 팝 레드·핫핑크·스파클 골드(오디오·BGM 동일)",
+          "outcome": "보완",
+          "feedback": "Mk \"요즘에 하는 거 아니면 옛날 포스터 내용은 빼라\" → 커버의 옛날 날짜·연도 문구 제거한 v3"
+        },
+        {
+          "version": "v3",
+          "at": "2026-12-20 20:04",
+          "durationSec": 31.167,
+          "summary": "커버(0.00~1.18s) 옛날 포스터 날짜·연도 문구 완전 제거 — 'KINKY BOOTS · 편견을 딛고 세상이 바뀔 때'만 남긴 깔끔한 첫 화면(컷·오디오·BGM 동일)",
+          "outcome": "승인",
+          "feedback": "Mk \"갈아끼움\" — v3 공개 업로드 승인"
         }
       ]
     }
