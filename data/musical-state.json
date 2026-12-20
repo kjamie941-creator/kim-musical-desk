@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T04:14:29+09:00",
+  "updatedAt": "2026-12-21T04:29:10+09:00",
   "channel": {
     "id": "kim-musical",
     "name": "김뮤지컬",
@@ -386,35 +386,37 @@
     {
       "id": "hadestown",
       "ep": "EP.07",
-      "source": "rec",
-      "sourceLabel": "추천 · 명작 아카이브",
+      "source": "series",
+      "sourceLabel": "EP.07 검수본 제작 완료 · 2026-12-21",
       "category": "신화 · 포크 재즈",
       "title": "하데스타운",
       "originalTitle": "Hadestown",
       "composer": "아나이스 미첼 (음악·가사·극본)",
-      "posterAccent": "#C26A3A",
+      "posterAccent": "#E8382F",
       "posterPalette": [
-        "#0B0B0C",
-        "#F4EBDD",
-        "#C26A3A"
+        "#07161E",
+        "#123D42",
+        "#D9A441",
+        "#F8EFDD",
+        "#E8382F"
       ],
-      "posterTone": "흑백 지하 통로와 꽃 실루엣 + 앰버·로즈 포인트 1색",
-      "firstFrameIdea": "어두운 계단 끝의 작은 꽃 — '돌아보지 말라는 조건' 질문 카피",
-      "hook": "돌아보지 말라는 조건을 어긴 것은 믿음이 부족해서였을까, 사랑해서였을까.",
-      "summary": "오르페우스와 에우리디케의 신화를 지하세계 광산과 '계약'이라는 현대적 언어로 다시 쓴 작품. 재즈·포크·블루스가 섞인 음악과 'Wait for Me'·'Way Down Hadestown'이 사랑과 의심, 계절의 순환을 노래합니다.",
-      "whyNow": "2021년 초연·2024년 재연(샤롯데씨어터) 이후 2026년 12월 현재 국내 일정은 없습니다. 웨스트엔드 리릭 극장에서 2024년 개막 후 장기 공연 중이며 2026년 9월 새 캐스트로 세대 교체, 2026년에는 오리지널 캐스트 공연 실황 영화도 개봉했습니다.",
+      "posterTone": "딥 미드나이트 틸·에메랄드 어둠 + 앤티크 골드 아르데코 프레임 + 선홍빛 카네이션 한 송이 + 지하 호박빛 공장 도시 (전체 포스터)",
+      "firstFrameIdea": "화면 전체가 한 장의 포스터 — 제목 위 에센셜 메시지 '슬픈 노래지만, 우리는 다시 노래한다', 중앙 'HADESTOWN' (HADES 골드·TOWN 크림슨)",
+      "hook": "슬픈 노래지만, 우리는 다시 노래한다 — 돌아보지 못한 사랑, 그래도 이야기는 다시 시작된다.",
+      "summary": "아나이스 미첼이 음악·가사·극본을 쓰고 레이첼 채프킨이 연출한 뮤지컬. 오르페우스와 에우리디케, 하데스와 페르세포네 두 신화를 포크·재즈·블루스 음악과 1930년대 산업 지하 도시의 무대 이미지로 다시 씁니다. 'Road to Hell'·'Wait for Me'·'Way Down Hadestown'·'Epic III'가 사랑과 의심, 계절의 순환을 노래하고, '슬픈 노래지만 우리는 다시 노래한다'는 에센셜 메시지로 모든 세대가 다시 부르는 노래가 됩니다.",
+      "whyNow": "2021년 초연·2024년 재연(샤롯데씨어터) 이후 2026년 12월 21일 기준 국내 공연 일정은 없습니다. 2026년 7월 24일 브로드웨이 원년 캐스트 5인(리브 카니·안드레 드 쉴즈·앰버 그레이·에바 노블레자다·패트릭 페이지)이 출연한 실황 영화 〈Hadestown: The Musical〉이 북미에서 개봉해 첫 주말 1,020만 달러를 기록했고, 10월 13일 영국·아일랜드·호주·뉴질랜드에서도 공개됐습니다. 웨스트엔드 리릭 극장에서 2024년 2월 개막 이후 공연 중이고 브로드웨이 월터 커 극장에서도 계속 공연 중이며, 2027년 2월 19일 레스터 커브 극장에서 영국·아일랜드 투어가 시작됩니다(캐스팅 2026-12-09 발표).",
       "signatureNumbers": [
         "Wait for Me",
         "Way Down Hadestown",
         "Epic III"
       ],
       "performance": {
-        "status": "명작 아카이브",
+        "status": "명작 아카이브 · 2026 실황 영화",
         "statusTone": "idle",
-        "period": "국내 2024.07.12 ~ 2024.10.06 (재연) · 웨스트엔드 장기 공연 중",
-        "venue": "샤롯데씨어터 (국내 재연) · Lyric Theatre (런던)",
-        "cast": "오르페우스 조형균·박강현·김민석 / 헤르메스 최정원·최재림·강홍석 / 에우리디케 김환희·김수하",
-        "note": "2021년 한국 초연은 한국뮤지컬대상 작품상 수상 · 브로드웨이 초연 2019년 토니상 8관왕"
+        "period": "국내 2021.09.07~2022.02.27 초연 · 2024.07.12~10.06 재연 · 2026.12.21 현재 국내 공연 없음",
+        "venue": "LG아트센터(초연) · 샤롯데씨어터(재연) · Lyric Theatre(런던) · Walter Kerr Theatre(뉴욕)",
+        "cast": "오리지널 브로드웨이: 리브 카니·안드레 드 쉴즈·앰버 그레이·에바 노블레자다·패트릭 페이지 / 한국 초연: 조형균·박강현·시우민(오르페우스), 김환희·김수하(에우리디케) / 2024 재연: 최정원(한국 최초 여성 헤르메스)",
+        "note": "2019 브로드웨이 토니상 8관왕(작품상·음악상 포함) · 2020 그래미 최고 뮤지컬 앨범상 · 2021 한국 초연 제6회 한국뮤지컬어워즈 대상·남자주연상(박강현)·여자조연상(김선영) 3관왕"
       },
       "sources": [
         {
@@ -422,8 +424,32 @@
           "url": "https://en.wikipedia.org/wiki/Hadestown_(musical)"
         },
         {
-          "name": "London Theatre 2026-09-14 — Get to know the new cast of 'Hadestown'",
-          "url": "https://www.londontheatre.co.uk/theatre-news/news/get-to-know-the-new-cast-of-hadestown"
+          "name": "Bleecker Street — Hadestown: The Musical",
+          "url": "https://bleeckerstreetmedia.com/hadestown-the-musical"
+        },
+        {
+          "name": "The Hollywood Reporter 2026-07-23 — Hadestown Live Capture Film Set To Hit Theaters",
+          "url": "https://www.hollywoodreporter.com/movies/movie-features/hadestown-film-theaters-1236655094/"
+        },
+        {
+          "name": "Playbill 2026-08-14 — Hadestown Film Sets U.K. Release Date",
+          "url": "https://playbill.com/article/hadestown-film-with-original-broadway-leads-sets-u-k-release-date-watch-the-trailer"
+        },
+        {
+          "name": "BroadwayWorld 2026-12-09 — Cast Set For HADESTOWN UK and Ireland Tour",
+          "url": "https://www.broadwayworld.com/westend/article/Cast-and-Creative-Team-Set-For-HADESTOWN-UK-and-Ireland-Tour-20261209"
+        },
+        {
+          "name": "London Theatre 2026-01-26 — Hadestown reveals new West End cast",
+          "url": "https://www.londontheatre.co.uk/theatre-news/news/hadestown-reveals-new-west-end-cast"
+        },
+        {
+          "name": "연합뉴스 2022-01-10 — 제6회 한국뮤지컬어워즈 대상에 '하데스타운'",
+          "url": "https://www.yna.co.kr/view/AKR20220110157700005"
+        },
+        {
+          "name": "musicalsofkorea.com — 현재 공연 중인 한국 뮤지컬 일정표 (2026-12-21)",
+          "url": "https://www.musicalsofkorea.com/ko/k-musical-timetable-current"
         }
       ]
     },
@@ -730,6 +756,85 @@
           "at": "2026-12-20 20:55",
           "durationSec": 30.5,
           "summary": "흑백+앤티크 골드 · 표지(지하 호수와 촛대) + 에디토리얼 5컷 · 가르니에 지하 물탱크 → 르루 1910 → 40주년·25주년 서울 시즌 → 루프 질문",
+          "outcome": "검수 대기",
+          "feedback": null
+        }
+      ]
+    },
+    {
+      "ep": "EP.07",
+      "id": "hadestown",
+      "title": "하데스타운",
+      "essentialMessage": "슬픈 노래지만, 우리는 다시 노래한다",
+      "youtubeTitle": "토니상 8관왕 하데스타운 | 슬픈 노래지만 우린 다시 노래한다",
+      "status": "ready_for_review",
+      "approval": {
+        "state": "pending",
+        "label": "검수 대기 · 검수본 v1",
+        "by": null,
+        "quote": null,
+        "at": null
+      },
+      "finalVersion": "v1",
+      "uploaded": false,
+      "uploadState": "pending_review",
+      "videoId": null,
+      "youtubeUrl": null,
+      "uploadNote": "검수본 v1 — 유튜브 업로드 안 함(auto_upload: false). Mk 검수 승인 후 @김뮤지컬7 업로드 대기.",
+      "deliverables": {
+        "video": "work/musical_shorts/ep07_hadestown/short.mp4",
+        "coverCheck": "work/musical_shorts/ep07_hadestown/cover_check.png",
+        "storyboard": "work/musical_shorts/ep07_hadestown/preview_storyboard.png",
+        "subtitlesEn": "work/musical_shorts/ep07_hadestown/en.srt",
+        "meta": "work/musical_shorts/ep07_hadestown/meta.json",
+        "topic": "work/musical_shorts/ep07_hadestown/topic.json",
+        "buildScript": "work/musical_shorts/ep07_hadestown/build_hadestown.py"
+      },
+      "spec": {
+        "durationSec": 30.967,
+        "width": 1080,
+        "height": 1920,
+        "fps": 30,
+        "videoCodec": "h264 High / yuv420p",
+        "audioCodec": "aac 48000Hz 2ch",
+        "narrationTempo": 1.2,
+        "meanVolumeDb": -18.6,
+        "maxVolumeDb": -3.0,
+        "bgmVsNarrationDb": -17.3,
+        "sizeBytes": 24500787,
+        "sha256_16": "faad3a76cb11e38f",
+        "faststart": true
+      },
+      "hashtags": [
+        "#뮤지컬하데스타운",
+        "#하데스타운",
+        "#Hadestown",
+        "#토니상",
+        "#뮤지컬해설"
+      ],
+      "pinnedComment": "〈하데스타운〉은 그리스 신화의 오르페우스·에우리디케와 하데스·페르세포네 이야기를 포크·재즈·블루스 음악으로 다시 쓴 뮤지컬입니다. 2019년 브로드웨이에서 토니상 8관왕(작품상·음악상 포함)에 올랐고, 2021년 한국 초연은 제6회 한국뮤지컬어워즈에서 대상·남자주연상(박강현)·여자조연상(김선영)을 받았습니다. 2026년에는 원년 캐스트 다섯 명이 출연한 실황 영화 〈Hadestown: The Musical〉이 공개됐고, 웨스트엔드 리릭 극장에서는 2024년 개막 이후 계속 공연 중입니다. 오르페우스가 끝내 돌아보지 않았다면, 두 사람은 함께 지상으로 돌아왔을까요?",
+      "checks": {
+        "durationInRange27to32": true,
+        "tempo": 1.2,
+        "bannedWordsHits": 0,
+        "englishSrt": true,
+        "titleUnder35": true,
+        "hashtagsCount": 5,
+        "posterNotReused": true,
+        "bgmPresenceMinus16to18": true,
+        "noOneGajiPhrasing": true,
+        "coverNoOldPosterDates": true,
+        "fullPosterCover": true,
+        "uniqueHadestownTone": true,
+        "englishAboveKoreanOnScreen": true,
+        "koreanPerformanceToday": "없음 (2026-12-21 musicalsofkorea 기준)"
+      },
+      "reviewHistory": [
+        {
+          "version": "v1",
+          "at": "2026-12-21 04:29",
+          "durationSec": 30.967,
+          "summary": "검수본 v1 — 〈하데스타운〉 고유 전체 포스터 톤(딥 틸·에메랄드·앤티크 골드 아르데코·선홍 카네이션) · 제목 위 에센셜 메시지 '슬픈 노래지만, 우리는 다시 노래한다' · 그리스 신화 → 2006 버몬트 → 2019 브로드웨이 토니상 8관왕 → 뉴올리언스 포크·재즈·블루스('Wait for Me') → 오리지널 캐스트·2026 실황 영화·한국 초연(박강현·김환희) → 에센셜 메시지 루프. 내레이션 1.2배속, BGM=뉴올리언스 브라스밴드 오리지널 인스트루멘탈(-17.3dB), 자극적 단어 0건, 커버 공연 일시·장소 없음",
           "outcome": "검수 대기",
           "feedback": null
         }
