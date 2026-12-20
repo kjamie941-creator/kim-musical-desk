@@ -486,15 +486,15 @@
           "at": "2026-12-20 17:40",
           "durationSec": 34.1,
           "summary": "첫 검수본 — 1924년 시카고 재판·금주법과 재즈 시대 → All That Jazz → Razzle Dazzle → 오늘날 여론에 대한 질문",
-          "outcome": "수정",
-          "feedback": "분량이 길고 첫 썸네일·시의성 보강 필요 → v2"
+          "outcome": "보완",
+          "feedback": "34.1초 → 30.6초로 다듬고 첫 썸네일 교체·시의성 재구성 → v2"
         },
         {
           "version": "v2",
           "at": "2026-12-20 17:50",
           "durationSec": 30.6,
           "summary": "첫 썸네일 교체(법정 vs 스마트폰 플래시) + 2026 LG아트센터 서울 시즌(12.22까지 조기예매 15%) 반영, 1924년 실화 무죄 판결 → All That Jazz → Razzle Dazzle → 오늘날 알고리즘·여론전",
-          "outcome": "수정",
+          "outcome": "보완",
           "feedback": "첫 화면 카피·톤 보강 → v3"
         },
         {
