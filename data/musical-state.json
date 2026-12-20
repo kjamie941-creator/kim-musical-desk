@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T20:55:00+09:00",
+  "updatedAt": "2026-12-20T21:27:00+09:00",
   "channel": {
     "id": "kim-musical",
     "name": "김뮤지컬",
@@ -669,14 +669,20 @@
       "id": "phantom",
       "title": "오페라의 유령",
       "youtubeTitle": "파리 오페라 지하에 호수가? | 뮤지컬 오페라의 유령 40주년",
-      "status": "ready_for_review",
-      "approval": null,
-      "finalVersion": "v1",
+      "status": "ready_for_upload",
+      "approval": {
+        "state": "approved",
+        "label": "검수 승인 · 업로드 준비",
+        "by": "Mk",
+        "quote": "이 버전으로 업로드 준비해줘",
+        "at": "2026-12-20"
+      },
+      "finalVersion": "v2-고퀄",
       "uploaded": false,
       "uploadState": "pending_review",
       "videoId": null,
       "youtubeUrl": null,
-      "uploadNote": "v1 검수 대기 — 내레이션 없이 자막·오리지널 배경음 버전(작업 환경에서 TTS 접속 불가). 김뮤지컬 채널은 Metricool 미연결.",
+      "uploadNote": "고퀄 버전 업로드 준비 완료 — 실제 배경+대표 넘버, 영어 위·한글 아래 자막. 개막 2026-12-22 블루스퀘어, 마지막 티켓오픈 12-24 14:00. 업로드 실행은 승인 후.",
       "deliverables": {
         "video": "https://github.com/kjamie941-creator/media-hub/blob/main/videos/2026-12/kimmusical-ep03-phantom-v1.mp4",
         "coverCheck": "musical-shorts/ep03_phantom/cover_check.png",
@@ -705,7 +711,7 @@
         "#블루스퀘어",
         "#뮤지컬해설"
       ],
-      "pinnedComment": "공연을 본다면 가장 먼저 찾아볼 장면은? ① 지하 호수 ② 샹들리에 ③ 가면 뒤의 이야기",
+      "pinnedComment": "〈오페라의 유령〉은 파리 오페라 극장 지하에 숨어 사는 가면의 천재가 소프라노 크리스틴의 목소리에 이끌리는 뮤지컬입니다. Think of Me, The Phantom of the Opera, The Music of the Night이 대표 넘버예요. 지금 서울에서는 40주년 스페셜 시즌이 블루스퀘어 우리은행홀에서 12월 22일 개막해 2027년 2월 28일까지 열리고, 마지막 티켓오픈은 12월 24일 오후 2시입니다. 최재림·전동석·박강현 중 누구의 유령을 가장 보고 싶으세요?",
       "checks": {
         "durationInRange27to32": true,
         "tempo": null,
