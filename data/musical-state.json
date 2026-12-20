@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T20:07:00+09:00",
+  "updatedAt": "2026-12-20T20:55:00+09:00",
   "channel": {
     "id": "kim-musical",
     "name": "김뮤지컬",
@@ -661,6 +661,70 @@
           "summary": "커버(0.00~1.18s) 옛날 포스터 날짜·연도 문구 완전 제거 — 'KINKY BOOTS · 편견을 딛고 세상이 바뀔 때'만 남긴 깔끔한 첫 화면(컷·오디오·BGM 동일)",
           "outcome": "승인",
           "feedback": "Mk \"갈아끼움\" — v3 공개 업로드 승인"
+        }
+      ]
+    },
+    {
+      "ep": "EP.03",
+      "id": "phantom",
+      "title": "오페라의 유령",
+      "youtubeTitle": "파리 오페라 지하에 호수가? | 뮤지컬 오페라의 유령 40주년",
+      "status": "ready_for_review",
+      "approval": null,
+      "finalVersion": "v1",
+      "uploaded": false,
+      "uploadState": "pending_review",
+      "videoId": null,
+      "youtubeUrl": null,
+      "uploadNote": "v1 검수 대기 — 내레이션 없이 자막·오리지널 배경음 버전(작업 환경에서 TTS 접속 불가). 김뮤지컬 채널은 Metricool 미연결.",
+      "deliverables": {
+        "video": "https://github.com/kjamie941-creator/media-hub/blob/main/videos/2026-12/kimmusical-ep03-phantom-v1.mp4",
+        "coverCheck": "musical-shorts/ep03_phantom/cover_check.png",
+        "storyboard": "musical-shorts/ep03_phantom/preview_storyboard.png",
+        "subtitlesEn": "musical-shorts/ep03_phantom/en.srt",
+        "meta": "musical-shorts/ep03_phantom/meta.json",
+        "buildScript": "musical-shorts/ep03_phantom/build_scripts/"
+      },
+      "spec": {
+        "durationSec": 30.5,
+        "width": 1080,
+        "height": 1920,
+        "fps": 30,
+        "videoCodec": "h264 High / yuv420p",
+        "audioCodec": "aac 48000Hz 2ch",
+        "narrationTempo": null,
+        "meanVolumeDb": -18.0,
+        "maxVolumeDb": -4.0,
+        "sizeBytes": 17974025,
+        "faststart": true
+      },
+      "hashtags": [
+        "#오페라의유령",
+        "#뮤지컬오페라의유령",
+        "#PhantomOfTheOpera",
+        "#블루스퀘어",
+        "#뮤지컬해설"
+      ],
+      "pinnedComment": "공연을 본다면 가장 먼저 찾아볼 장면은? ① 지하 호수 ② 샹들리에 ③ 가면 뒤의 이야기",
+      "checks": {
+        "durationInRange27to32": true,
+        "tempo": null,
+        "bannedWordsHits": 0,
+        "monochromeWithGoldAccent": true,
+        "posterNotReused": true,
+        "englishSrt": true,
+        "titleUnder35": true,
+        "hashtagsCount": 5,
+        "narration": false
+      },
+      "reviewHistory": [
+        {
+          "version": "v1",
+          "at": "2026-12-20 20:55",
+          "durationSec": 30.5,
+          "summary": "흑백+앤티크 골드 · 표지(지하 호수와 촛대) + 에디토리얼 5컷 · 가르니에 지하 물탱크 → 르루 1910 → 40주년·25주년 서울 시즌 → 루프 질문",
+          "outcome": "검수 대기",
+          "feedback": null
         }
       ]
     }
