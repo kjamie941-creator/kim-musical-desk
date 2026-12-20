@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>김음악 뮤지컬 연재 데스크</title>
+<meta name="description" content="김음악(@김음악7) 뮤지컬 쇼츠 연재 데스크 — 매일 04:20 콘텐츠 구성·제작, 오전 검수 후 배포 (auto_upload: false).">
+<meta name="theme-color" content="#A31621">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@600;700&family=JetBrains+Mono:wght@700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="masthead">
+    <div class="mast-top">
+      <span class="mast-kicker">KIM MUSICAL · DAILY SHORTS DESK</span>
+      <span class="mast-handle" id="channel-handle">@김음악7</span>
+    </div>
+    <h1>김음악 뮤지컬 연재 데스크</h1>
+    <p class="mast-sub">좋아하는 뮤지컬과 추천 명작을 모아 매일 1편씩 쇼츠로 내보내는 무대입니다. 매일 04:20 콘텐츠 구성·제작 → 오전 검수 → 승인 후 배포.</p>
+    <div class="mast-badges">
+      <span class="mode-badge" id="mode-badge">검수 후 배포 모드 · auto_upload: false</span>
+      <span class="sync-line" id="sync-note">데이터 불러오는 중…</span>
+    </div>
+  </header>
+
+  <section class="stats" aria-label="연재 현황">
+    <div class="stat">
+      <div class="stat-num" id="cnt-total">0</div>
+      <div class="stat-label">전체 큐레이션</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num" id="cnt-queue">0</div>
+      <div class="stat-label">연재 대기</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num" id="cnt-priority">0</div>
+      <div class="stat-label">오늘 우선</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num" id="cnt-done">0</div>
+      <div class="stat-label">제작 완료</div>
+    </div>
+  </section>
+
+  <div class="pipe-summary" id="pipe-summary" role="button" tabindex="0" aria-label="매일 제작 파이프라인과 제작 표준 보기">
+    <div class="pipe-head">
+      <span class="pipe-title">🎬 매일 04:20 제작 파이프라인</span>
+      <span class="pipe-more">제작 표준 보기 →</span>
+    </div>
+    <div class="pipe-flow" id="pipe-flow"></div>
+    <div class="pipe-chips" id="pipe-chips"></div>
+  </div>
+
+  <div class="controls">
+    <div class="tabs" id="tabs">
+      <button class="tab active" data-filter="all">전체</button>
+      <button class="tab" data-filter="rec">추천 큐레이션</button>
+      <button class="tab" data-filter="custom">내가 추가</button>
+      <button class="tab" data-filter="priority">오늘 우선</button>
+      <button class="tab" data-filter="done">제작 완료</button>
+      <button class="tab" data-filter="standards">🎨 제작 표준</button>
+    </div>
+    <button class="add-toggle" id="toggle-add">+ 뮤지컬 직접 추가</button>
+  </div>
+
+  <section class="add-box" id="add-box">
+    <h2 class="add-title">좋아하는 뮤지컬 연재 목록에 넣기</h2>
+    <div class="field-row">
+      <input id="in-title" type="text" placeholder="뮤지컬 제목 (예: 위키드)">
+      <input id="in-composer" type="text" placeholder="작곡·작사 / 원작 (예: 스티븐 슈워츠)">
+    </div>
+    <div class="field-row three">
+      <input id="in-category" type="text" placeholder="분류 (예: 판타지 · 우정)">
+      <input id="in-performance" type="text" placeholder="공연 정보 (예: 2026.12 공연 중 · 블루스퀘어)">
+      <label class="color-field">포인트 컬러 <input id="in-accent" type="color" value="#A31621"></label>
+    </div>
+    <input id="in-hook" type="text" placeholder="쇼츠 첫 화면 한 줄 메시지 (예: 선과 악은 이름 붙이는 쪽이 정한다)">
+    <textarea id="in-summary" placeholder="핵심 줄거리·대표 넘버 (비워두면 럭키가 정리해 채워요)"></textarea>
+    <div class="add-actions">
+      <button class="btn-save" id="btn-add-save">목록에 추가하기</button>
+      <button class="btn-ghost" id="btn-export" type="button">내 변경분 JSON 복사 (GitHub 동기화)</button>
+    </div>
+    <p class="add-help">추가한 뮤지컬과 우선순위는 이 브라우저 <code>localStorage</code>(<code>km_custom_musicals</code>·<code>km_status_&lt;id&gt;</code>)에 먼저 저장됩니다. 모든 기기에서 같게 보이려면 위 JSON을 럭키에게 보내거나 GitHub <code>data/musical-state.json</code>의 <code>customMusicals</code>·<code>status</code>에 넣고 <code>git push</code>하면 됩니다.</p>
+  </section>
+
+  <section class="standards-panel" id="standards-panel"></section>
+
+  <main class="grid" id="musical-grid"></main>
+
+  <footer class="footer-bar">
+    <div class="footer-note" id="footer-note">뮤지컬 카드의 <strong>제작 요청 문구 복사</strong>를 누르면 럭키에게 붙여넣을 요청 문구가 복사됩니다.</div>
+    <button type="button" class="footer-btn" id="copy-next">다음 1편 제작 요청 문구 복사</button>
+  </footer>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite">복사됨!</div>
+<noscript><p style="text-align:center;padding:16px;">이 페이지는 JavaScript로 GitHub의 <code>data/musical-state.json</code>을 읽어 표시합니다. 스크립트를 허용해 주세요.</p></noscript>
+<script src="app.js"></script>
+</body>
+</html>
