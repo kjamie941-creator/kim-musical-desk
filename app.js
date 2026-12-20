@@ -4,7 +4,7 @@
  */
 const DEFAULT_STATE = {
   "version": 1,
-  "updatedAt": "2026-12-20T19:40:00+09:00",
+  "updatedAt": "2026-12-20T19:30:00+09:00",
   "channel": {
     "id": "kim-music",
     "name": "김음악",

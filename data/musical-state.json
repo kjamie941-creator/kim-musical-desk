@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T19:40:00+09:00",
+  "updatedAt": "2026-12-20T19:30:00+09:00",
   "channel": {
     "id": "kim-music",
     "name": "김음악",
@@ -111,13 +111,21 @@
       "originalTitle": "Chicago",
       "composer": "존 칸더 · 프레드 엡 · 밥 포시 (1975) · 모린 왓킨스 1926년 희곡 원작",
       "posterAccent": "#E1121F",
-      "posterPalette": ["#050506", "#F5F5F5", "#E1121F"],
+      "posterPalette": [
+        "#050506",
+        "#F5F5F5",
+        "#E1121F"
+      ],
       "posterTone": "흑백 누아르 인물 패널 + 얇은 시카고 레드 구분선 + 글리터 레드 'CHICAGO' 타이포",
       "firstFrameIdea": "1924년 시카고·금주법과 재즈의 시대 → '한 재판'을 고대비 세로 카피로",
       "hook": "사실보다 화려한 쇼가 마음을 흔들 때, 우리는 무엇을 진실이라 믿는가.",
       "summary": "1924년 시카고의 한 재판에서 출발해 1926년 모린 왓킨스의 희곡, 1975년 존 칸더·프레드 엡의 뮤지컬로 이어진 작품. 금주법 시대의 재즈 'All That Jazz'와 법정을 무대로 바꾼 'Razzle Dazzle'을 통해 언론·쇼·진실의 의미를 묻습니다.",
       "whyNow": "1996년 브로드웨이 리바이벌 30주년이자 아이비가 한국인 최초로 브로드웨이 〈시카고〉 록시 하트 역에 오른 해. 2026.12.5~2027.3.14 LG아트센터 서울 LG SIGNATURE 홀 공연 중.",
-      "signatureNumbers": ["All That Jazz", "Razzle Dazzle", "Cell Block Tango"],
+      "signatureNumbers": [
+        "All That Jazz",
+        "Razzle Dazzle",
+        "Cell Block Tango"
+      ],
       "performance": {
         "status": "공연 중",
         "statusTone": "live",
@@ -151,13 +159,21 @@
       "originalTitle": "The Phantom of the Opera",
       "composer": "앤드루 로이드 웨버 · 찰스 하트 · 가스턴 르루 원작",
       "posterAccent": "#C9A227",
-      "posterPalette": ["#0B0B0C", "#F5F1E6", "#C9A227"],
+      "posterPalette": [
+        "#0B0B0C",
+        "#F5F1E6",
+        "#C9A227"
+      ],
       "posterTone": "흑백 가면·촛대 실루엣 + 앤티크 골드 포인트 1색",
       "firstFrameIdea": "가면과 촛대가 떠 있는 지하 호수 — '가면 뒤의 천재' 질문 카피",
       "hook": "가면 뒤의 천재는 왜 사랑 대신 음악을 택했는가.",
       "summary": "19세기 파리 오페라하우스 지하에 숨어 사는 '유령'과 그의 음악으로 성장하는 크리스틴, 그리고 라울의 이야기. 1톤 규모의 샹들리에와 지하 호수 무대, 'The Music of the Night'·'All I Ask of You'로 40년 넘게 사랑받은 대표작입니다.",
       "whyNow": "세계 초연 40주년·한국 초연 25주년 스페셜 시즌. 2026.12.22 개막(프리뷰 12.18~20), 2027.2.28까지 블루스퀘어 우리은행홀. 팬텀 최재림·전동석·박강현 / 크리스틴 이해원·최선호 / 라울 송원근·김성식.",
-      "signatureNumbers": ["The Phantom of the Opera", "The Music of the Night", "All I Ask of You"],
+      "signatureNumbers": [
+        "The Phantom of the Opera",
+        "The Music of the Night",
+        "All I Ask of You"
+      ],
       "performance": {
         "status": "개막 임박 · 12.22",
         "statusTone": "wait",
@@ -191,13 +207,21 @@
       "originalTitle": "Les Misérables",
       "composer": "클로드-미셸 쇤베르크 · 알랭 부블릴 · 빅토르 위고 원작",
       "posterAccent": "#8C1D18",
-      "posterPalette": ["#0B0B0C", "#EFE9DD", "#8C1D18"],
+      "posterPalette": [
+        "#0B0B0C",
+        "#EFE9DD",
+        "#8C1D18"
+      ],
       "posterTone": "흑백 바리케이드 실루엣 + 깊은 혁명 레드 포인트 1색",
       "firstFrameIdea": "어두운 거리 위 깃발과 촛불 — '용서와 선택' 질문 카피",
       "hook": "용서받지 못한 과거도 한 사람의 선한 선택으로 바뀔 수 있는가.",
       "summary": "빵 한 덩이를 위해 감옥에 갇힌 장발장이 주교의 용서를 만나 새 삶을 사는 이야기. 자베르와의 추격, 코제트·마리우스, 1832년 파리의 바리케이드까지 — 'I Dreamed a Dream'·'One Day More'·'Do You Hear the People Sing?'으로 이어지는 서사 뮤지컬의 정점입니다.",
       "whyNow": "2024년 세 번째 시즌 이후 2028년 5~8월 네 번째 한국 시즌(블루스퀘어) 개막이 확정됐습니다(2026-11-02 발표). 지금 파리 테아트르 뒤 샤틀레에서는 프랑스어 프로덕션(2026.11.11~2027.1.10)이 공연 중입니다.",
-      "signatureNumbers": ["I Dreamed a Dream", "One Day More", "Do You Hear the People Sing?"],
+      "signatureNumbers": [
+        "I Dreamed a Dream",
+        "One Day More",
+        "Do You Hear the People Sing?"
+      ],
       "performance": {
         "status": "차기 시즌 예고 · 2028",
         "statusTone": "wait",
@@ -227,13 +251,21 @@
       "originalTitle": "Wicked",
       "composer": "스티븐 슈워츠 · 위니 홀즈만 원작",
       "posterAccent": "#2E8B57",
-      "posterPalette": ["#0B0B0C", "#F3F1E8", "#2E8B57"],
+      "posterPalette": [
+        "#0B0B0C",
+        "#F3F1E8",
+        "#2E8B57"
+      ],
       "posterTone": "흑백 두 마녀 실루엣 + 에메랄드 그린 포인트 1색",
       "firstFrameIdea": "초록 모자와 마법사 모자 그림자 — '선과 악의 이름표' 질문 카피",
       "hook": "선과 악은 타고나는 걸까, 이름 붙이는 쪽이 정하는 걸까.",
       "summary": "초록 마녀 엘파바와 금발 마녀 글린다의 우정과 갈림을 그린 《오즈의 마법사》 프리퀄. 'Defying Gravity'·'Popular'로, 착한 아이와 나쁜 아이의 이름표가 누가 붙인 것인지 되묻습니다.",
       "whyNow": "브로드웨이 초연 20주년 월드투어가 2025.7 서울을 시작으로 2026.1 부산, 2026.3.1 대구까지 한국을 찾았고, 2026년 12월 현재 국내 공연 예정은 없습니다. 차기 내한·라이선스 발표 시 우선 편성합니다.",
-      "signatureNumbers": ["Defying Gravity", "Popular", "For Good"],
+      "signatureNumbers": [
+        "Defying Gravity",
+        "Popular",
+        "For Good"
+      ],
       "performance": {
         "status": "명작 아카이브",
         "statusTone": "idle",
@@ -263,13 +295,21 @@
       "originalTitle": "Jekyll & Hyde",
       "composer": "프랭크 와일드혼 · 레슬리 브리커스 · R.L. 스티븐슨 원작",
       "posterAccent": "#6E1B2E",
-      "posterPalette": ["#0B0B0C", "#EFE9DD", "#6E1B2E"],
+      "posterPalette": [
+        "#0B0B0C",
+        "#EFE9DD",
+        "#6E1B2E"
+      ],
       "posterTone": "흑백 이중 노출 인물 + 짙은 와인 레드 포인트 1색",
       "firstFrameIdea": "한 얼굴이 둘로 갈라지는 이중 노출 — '선 하나' 질문 카피",
       "hook": "선과 악을 가르는 선 하나가 무너질 때, 남는 것은 누구인가.",
       "summary": "자신의 이론을 사람에게 시험하려는 지킬 박사가 또 다른 자아 '하이드'로 갈라지는 이야기. 'This Is the Moment(지금 이 순간)'과 'Confrontation'의 이중창이 선과 악이 한 몸에 공존하는 인간의 얼굴을 보여줍니다.",
       "whyNow": "국내 라이선스 뮤지컬은 2024~25년 20주년 시즌(블루스퀘어 신한카드홀·전국 투어) 이후 2026년 12월 현재 다음 시즌 일정이 없습니다. 2026년 상반기에는 같은 원작의 연극 〈지킬앤하이드〉(게리 맥네어 각색, 3~8월 링크더스페이스)가 공연되며 이중성 테마가 다시 회자됐습니다.",
-      "signatureNumbers": ["This Is the Moment", "Confrontation", "Take Me as I Am"],
+      "signatureNumbers": [
+        "This Is the Moment",
+        "Confrontation",
+        "Take Me as I Am"
+      ],
       "performance": {
         "status": "명작 아카이브",
         "statusTone": "idle",
@@ -299,13 +339,21 @@
       "originalTitle": "Hadestown",
       "composer": "아나이스 미첼 (음악·가사·극본)",
       "posterAccent": "#C26A3A",
-      "posterPalette": ["#0B0B0C", "#F4EBDD", "#C26A3A"],
+      "posterPalette": [
+        "#0B0B0C",
+        "#F4EBDD",
+        "#C26A3A"
+      ],
       "posterTone": "흑백 지하 통로와 꽃 실루엣 + 앰버·로즈 포인트 1색",
       "firstFrameIdea": "어두운 계단 끝의 작은 꽃 — '돌아보지 말라는 조건' 질문 카피",
       "hook": "돌아보지 말라는 조건을 어긴 것은 믿음이 부족해서였을까, 사랑해서였을까.",
       "summary": "오르페우스와 에우리디케의 신화를 지하세계 광산과 '계약'이라는 현대적 언어로 다시 쓴 작품. 재즈·포크·블루스가 섞인 음악과 'Wait for Me'·'Way Down Hadestown'이 사랑과 의심, 계절의 순환을 노래합니다.",
       "whyNow": "2021년 초연·2024년 재연(샤롯데씨어터) 이후 2026년 12월 현재 국내 일정은 없습니다. 웨스트엔드 리릭 극장에서 2024년 개막 후 장기 공연 중이며 2026년 9월 새 캐스트로 세대 교체, 2026년에는 오리지널 캐스트 공연 실황 영화도 개봉했습니다.",
-      "signatureNumbers": ["Wait for Me", "Way Down Hadestown", "Epic III"],
+      "signatureNumbers": [
+        "Wait for Me",
+        "Way Down Hadestown",
+        "Epic III"
+      ],
       "performance": {
         "status": "명작 아카이브",
         "statusTone": "idle",
@@ -335,13 +383,21 @@
       "originalTitle": "Notre-Dame de Paris",
       "composer": "뤼크 플라몽동 · 알랭 부블릴 · 빅토르 위고 원작",
       "posterAccent": "#2C4C7C",
-      "posterPalette": ["#0B0B0C", "#EDE9E1", "#2C4C7C"],
+      "posterPalette": [
+        "#0B0B0C",
+        "#EDE9E1",
+        "#2C4C7C"
+      ],
       "posterTone": "흑백 대성당 실루엣 + 스테인드글라스 블루 포인트 1색",
       "firstFrameIdea": "대성당 장미창 빛과 종탑 그림자 — '운명에 맞선 열정' 질문 카피",
       "hook": "운명에 맞선 인간의 열정은 어디까지 아름다울 수 있는가.",
       "summary": "15세기 파리 노트르담 대성당을 배경으로 집시 에스메랄다와 콰지모도, 프롤로, 페뷔스의 운명을 그린 프랑스 뮤지컬. 'Belle'·'대성당들의 시대(Le Temps des cathédrales)'·'Danse mon Esmeralda'가 성대한 군무와 함께 운명의 무게를 노래합니다.",
       "whyNow": "2025년 9월 프렌치 오리지널 내한(세종문화회관) 이후, 2027년 3~5월 한국어 라이선스 일정이 블루스퀘어 우리은행홀에서 예고되어 있습니다(공연 일정 목록 기준 — 제작사·극장 공식 예매 공지는 확인 대기). 2027년은 한국어 버전 20주년입니다.",
-      "signatureNumbers": ["Belle", "대성당들의 시대", "Danse mon Esmeralda"],
+      "signatureNumbers": [
+        "Belle",
+        "대성당들의 시대",
+        "Danse mon Esmeralda"
+      ],
       "performance": {
         "status": "차기 시즌 예고 · 2027",
         "statusTone": "wait",
@@ -406,7 +462,13 @@
         "sha256_16": "8d8b8505a6fa8759",
         "faststart": true
       },
-      "hashtags": ["#뮤지컬시카고", "#시카고뮤지컬", "#AllThatJazz", "#RazzleDazzle", "#뮤지컬해설"],
+      "hashtags": [
+        "#뮤지컬시카고",
+        "#시카고뮤지컬",
+        "#AllThatJazz",
+        "#RazzleDazzle",
+        "#뮤지컬해설"
+      ],
       "pinnedComment": "진실과 쇼 사이에서, 당신은 어느 쪽을 믿나요? ① 사실(Fact) ② 화려한 쇼(Show) ③ 쇼인 줄 알면서 본다",
       "checks": {
         "durationInRange27to32": true,

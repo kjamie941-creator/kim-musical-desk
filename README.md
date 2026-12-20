@@ -59,7 +59,7 @@ GitHub Pages(및 연결 후 Vercel)가 자동으로 새 커밋을 배포합니�
 ```json
 {
   "version": 1,
-  "updatedAt": "2026-12-20T19:40:00+09:00",
+  "updatedAt": "2026-12-20T19:30:00+09:00",
   "channel": { "id": "kim-music", "name": "김음악", "handle": "@김음악7", "role": "..." },
   "mode": {
     "key": "review_then_publish",
