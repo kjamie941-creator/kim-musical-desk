@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T04:29:10+09:00",
+  "updatedAt": "2026-12-21T20:32:18+09:00",
   "channel": {
     "id": "kim-musical",
     "name": "김뮤지컬",
@@ -154,7 +154,7 @@
       "id": "kinky-boots",
       "ep": "EP.02",
       "source": "series",
-      "sourceLabel": "EP.02 검수 승인 · v3 공개 업로드 대기",
+      "sourceLabel": "EP.02 검수 승인 · v3 공개 업로드 완료",
       "category": "실화 · 브로드웨이 팝",
       "title": "킹키부츠",
       "originalTitle": "Kinky Boots",
@@ -617,11 +617,13 @@
         "at": "2026-12-20"
       },
       "finalVersion": "v3",
-      "uploaded": false,
-      "uploadState": "pending_upload",
-      "videoId": null,
-      "youtubeUrl": null,
-      "uploadNote": "2026-12-21 04:08~04:12 KST v3 공개 업로드 재시도 — YouTube Studio '일일 업로드 한도 도달' 차단(일회성 전화번호 인증 또는 24시간 대기 안내; 010-7197-5878 인증 연 2계정 한도 소진으로 인증 불가). 업로드본 생성 안 됨(영상 ID 없음) — uploaded=false·pending_upload 유지. 04:12 KST 미완성 v2 초안 KNkQFgQG6EA 완전 삭제 완료(Shorts 목록 7→6개 확인). 한도 해제 후(가장 이른 2026-12-21 17:00 KST 추정) v3 업로드 재개 필요 — 제목·설명(2,952자)·태그·썸네일 1번·en_v3.srt·댓글 문구 준비됨.",
+      "uploaded": true,
+      "uploadState": "published",
+      "videoId": "HUY_PB6kgwc",
+      "youtubeUrl": "https://youtube.com/shorts/HUY_PB6kgwc",
+      "watchUrl": "https://www.youtube.com/watch?v=HUY_PB6kgwc",
+      "channel": "김뮤지컬 @김뮤지컬7 (UCani8hP5B_zaeZqzGtCmaFA)",
+      "uploadNote": "2026-12-21 20:25 KST v3 공개 게시 완료 — https://youtube.com/shorts/HUY_PB6kgwc (Studio 게시일 2026. 12. 21. · 조회 1 · 댓글 1). 제목 '킹키부츠 14만 관객 | 편견을 딛고 세상이 바뀔 때', 설명 2,952자(desc.txt 원문 해시 일치), 카테고리 엔터테인먼트, 아동용 아니요, 유료 프로모션 아니요, AI 사용(변형 콘텐츠) 예, Shorts 리믹스 허용 ON, 퍼가기 ON, 동영상 언어 한국어, 댓글 켜짐/검토 기본/모든 사용자, 태그 10개, 썸네일 자동 생성 미리보기 이미지 1(KINKY BOOTS 커버). 영문 자막 en_v3.srt(5큐) 업로드 후 게시됨(2026. 12. 21.). 질문 댓글 등록(@김뮤지컬7 20:29 KST) — 고정 시도 시 전화번호 인증 팝업이 떠 취소, 일반 댓글로 둠. v2 초안 KNkQFgQG6EA는 2026-12-21 04:12 KST에 완전 삭제됨(Shorts 목록 7개에 초안 없음). 참고: 게시 직후 재로드에서 설명이 1,185자로 잘린 이전 저장본이 남아 있어 공개 후 편집 페이지에서 원문 전체로 재입력·저장하고 해시 일치로 확인함.",
       "deliverables": {
         "video": "work/musical_shorts/ep02_kinky_boots/kinky_boots_v3.mp4",
         "coverCheck": "work/musical_shorts/ep02_kinky_boots/cover_v3_check.png",
