@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T20:54:34+09:00",
+  "updatedAt": "2026-12-23T04:30:00+09:00",
   "channel": {
     "id": "kim-musical",
     "name": "김뮤지컬",
@@ -298,35 +298,37 @@
     {
       "id": "wicked",
       "ep": "EP.05",
-      "source": "rec",
-      "sourceLabel": "추천 · 명작 아카이브",
+      "source": "series",
+      "sourceLabel": "EP.05 검수본 제작 완료 · 2026-12-23",
       "category": "판타지 · 우정",
       "title": "위키드",
       "originalTitle": "Wicked",
-      "composer": "스티븐 슈워츠 · 위니 홀즈만 원작",
+      "composer": "스티븐 슈워츠 (음악·가사) · 위니 홀즈만 (극본) · 그레고리 매과이어 1995년 소설 원작",
       "posterAccent": "#2E8B57",
       "posterPalette": [
-        "#0B0B0C",
-        "#F3F1E8",
-        "#2E8B57"
+        "#07140F",
+        "#0E241B",
+        "#2E8B57",
+        "#D9A441",
+        "#F5CD78"
       ],
-      "posterTone": "흑백 두 마녀 실루엣 + 에메랄드 그린 포인트 1색",
-      "firstFrameIdea": "초록 모자와 마법사 모자 그림자 — '선과 악의 이름표' 질문 카피",
-      "hook": "선과 악은 타고나는 걸까, 이름 붙이는 쪽이 정하는 걸까.",
-      "summary": "초록 마녀 엘파바와 금발 마녀 글린다의 우정과 갈림을 그린 《오즈의 마법사》 프리퀄. 'Defying Gravity'·'Popular'로, 착한 아이와 나쁜 아이의 이름표가 누가 붙인 것인지 되묻습니다.",
-      "whyNow": "브로드웨이 초연 20주년 월드투어가 2025.7 서울을 시작으로 2026.1 부산, 2026.3.1 대구까지 한국을 찾았고, 2026년 12월 현재 국내 공연 예정은 없습니다. 차기 내한·라이선스 발표 시 우선 편성합니다.",
+      "posterTone": "딥 포레스트 블랙·에메랄드 그린 + 길디드 골드 광선 + 검은 모자와 망토의 두 마녀 실루엣 + 에메랄드 시티 (전체 포스터)",
+      "firstFrameIdea": "화면 전체가 한 장의 포스터 — 제목 위 에센셜 메시지 '초록 피부 마녀를, 누가 악이라 불렀는가', 중앙 'WICKED' (WICK 골드 · ED 에메랄드)",
+      "hook": "초록 피부 마녀를 누가 악이라 불렀는가 — 선과 악은 타고나는 걸까, 이름 붙이는 쪽이 정하는 걸까.",
+      "summary": "초록 피부의 엘파바와 금발의 글린다, 《오즈의 마법사》 프리퀄. 1995년 그레고리 매과이어의 소설을 원작으로 스티븐 슈워츠가 음악·가사를, 위니 홀즈만이 극본을 써 2003년 브로드웨이 거슈윈 극장에 올랐습니다. 'Defying Gravity'·'Popular'·'For Good'으로 착한 아이와 나쁜 아이의 이름표가 누가 붙인 것인지 되묻습니다.",
+      "whyNow": "브로드웨이 2003년 개막 이후 23년·9,000회 이상(거슈윈 극장, 2026-12-18 기준), 웨스트엔드 아폴로 빅토리아 2006년 개막 20주년(2027.12.11까지 예매 연장, 2026-12-17 발표). 2024년 〈위키드〉 1부·2025년 2부 〈위키드: 포 굿〉 두 영화가 전 세계에서 개봉해 두 편 합계 약 13억 달러를 기록했습니다. 한국은 20주년 인터내셔널 투어 내한(서울 2025.07.12~10.26 → 부산 2025.11.13~2026.01.18 → 대구 2026.02.05~03.01)이 2026년 3월 1일 막을 내렸고, 2026년 12월 23일 현재 국내 공연·차기 일정은 없습니다.",
       "signatureNumbers": [
         "Defying Gravity",
         "Popular",
         "For Good"
       ],
       "performance": {
-        "status": "명작 아카이브",
+        "status": "명작 아카이브 · 브로드웨이 23년",
         "statusTone": "idle",
-        "period": "2025.07.12 ~ 2026.03.01 (20주년 월드투어 내한 종료)",
-        "venue": "블루스퀘어 신한카드홀 → 드림씨어터(부산) → 계명아트센터(대구)",
-        "cast": "엘파바 셰리든 아담스 / 글린다 코트니 몬스마 (내한 캐스트)",
-        "note": "170분 · 만 8세 이상 · 2026년 12월 현재 국내 일정 없음"
+        "period": "국내 공연 없음 · 내한 2025.07.12~2026.03.01 종료 · 브로드웨이 2003~현재 · 웨스트엔드 2006~현재",
+        "venue": "블루스퀘어 신한카드홀 → 드림씨어터(부산) → 계명아트센터(대구) · Gershwin Theatre(뉴욕) · Apollo Victoria Theatre(런던)",
+        "cast": "내한 캐스트: 엘파바 셰리든 아담스 / 글린다 코트니 몬스마 · 브로드웨이(2026-12): 엘파바 케리 르네 풀러 / 글린다 엠마 플린",
+        "note": "170분 · 만 8세 이상 · 2025.09.06 한국 누적 관객 100만 돌파 · 2004 토니상 3관왕(여우주연상·의상상·무대디자인상) · 2026.12 현재 국내 일정 없음"
       },
       "sources": [
         {
@@ -334,8 +336,24 @@
           "url": "https://www.wickedthemusical.co.kr/Tickets/TourList"
         },
         {
-          "name": "더뮤지컬 2025-05-16 「\"판단 아닌 사랑을\"…13년 만에 돌아온 〈위키드〉 내한」",
-          "url": "https://www.themusical.co.kr/News/Detail?num=14396"
+          "name": "From Broadway 2026-12-18 — Guide to Wicked on Broadway",
+          "url": "https://news.frombroadway.com/post/guide-to-wicked-on-broadway"
+        },
+        {
+          "name": "British Theatre 2026-12-17 — Wicked extends West End booking to December 2027",
+          "url": "https://www.britishtheatre.com/posts/wicked-extends-west-end-booking-december-2027"
+        },
+        {
+          "name": "이데일리 2025-09-08 — 뮤지컬 ‘위키드’ 누적 관객 100만 돌파",
+          "url": "https://www2.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02771606642298152"
+        },
+        {
+          "name": "Box Office Mojo — Wicked franchise (Worldwide)",
+          "url": "https://www.boxofficemojo.com/franchise/fr3661991685/?area=XWW"
+        },
+        {
+          "name": "musicalsofkorea.com — 현재 공연 중인 한국 뮤지컬 일정표 (2026-12-21 확인)",
+          "url": "https://www.musicalsofkorea.com/k-musical-timetable-current"
         }
       ]
     },
@@ -938,6 +956,98 @@
       "watchUrl": "https://www.youtube.com/watch?v=_OoUwPFvFT4",
       "channel": "김뮤지컬 @김뮤지컬7 (UCani8hP5B_zaeZqzGtCmaFA)",
       "publishedAt": "2026-12-22T20:47:00+09:00"
+    },
+    {
+      "ep": "EP.05",
+      "id": "wicked",
+      "title": "위키드",
+      "essentialMessage": "초록 피부 마녀를 누가 악이라 불렀는가",
+      "youtubeTitle": "23년 브로드웨이 위키드 | 누가 악이라 불렀나",
+      "status": "ready_for_review",
+      "approval": {
+        "state": "pending",
+        "label": "검수 대기 · 검수본 v1",
+        "by": null,
+        "quote": null,
+        "at": null
+      },
+      "finalVersion": "v1",
+      "uploaded": false,
+      "uploadState": "pending_review",
+      "videoId": null,
+      "youtubeUrl": null,
+      "uploadNote": "검수본 v1 — 유튜브 업로드 안 함(auto_upload: false). Mk 검수 승인 후 @김뮤지컬7 업로드 대기.",
+      "deliverables": {
+        "video": "work/musical_shorts/ep05_wicked/short.mp4",
+        "coverCheck": "work/musical_shorts/ep05_wicked/cover_check.png",
+        "storyboard": "work/musical_shorts/ep05_wicked/preview_storyboard.png",
+        "subtitlesEn": "work/musical_shorts/ep05_wicked/en.srt",
+        "meta": "work/musical_shorts/ep05_wicked/meta.json",
+        "topic": "work/musical_shorts/ep05_wicked/topic.json",
+        "buildScript": "work/musical_shorts/ep05_wicked/build_wicked.py"
+      },
+      "spec": {
+        "durationSec": 28.8,
+        "width": 1080,
+        "height": 1920,
+        "fps": 30,
+        "videoCodec": "h264 High / yuv420p",
+        "audioCodec": "aac 48000Hz 2ch",
+        "narrationTempo": 1.2,
+        "meanVolumeDb": -18.6,
+        "maxVolumeDb": -3.1,
+        "bgmVsNarrationDb": -17.2,
+        "sizeBytes": 21544199,
+        "sha256_16": "0d680e61fd30d346",
+        "faststart": true
+      },
+      "hashtags": [
+        "#뮤지컬위키드",
+        "#위키드",
+        "#Wicked",
+        "#DefyingGravity",
+        "#뮤지컬해설"
+      ],
+      "pinnedComment": "〈위키드〉에서 가장 좋아하는 순간은 어느 쪽인가요? ① 'Defying Gravity'의 비상 ② 'Popular'의 발랄한 멜로디 ③ 'For Good'의 우정",
+      "checks": {
+        "resolution": "1080x1920",
+        "fps": "30/1",
+        "videoCodec": "h264 High / yuv420p",
+        "audioCodec": "aac 48000Hz 2ch",
+        "durationSec": 28.8,
+        "durationInRange27to32": true,
+        "faststart": true,
+        "tempo": 1.2,
+        "bgmVsNarrationDb": -17.2,
+        "bgmPresenceMinus16to18": true,
+        "meanVolumeDb": -18.6,
+        "maxVolumeDb": -3.1,
+        "noClippingOver0dB": true,
+        "titleUnder35": true,
+        "hashtagsCount": 5,
+        "bannedWordsScan": {
+          "scope": "대본·화면자막·커버·제목·설명란·고정댓글·타임스탬프·영문자막·메타 카피 전수",
+          "hits": 0,
+          "passed": true
+        },
+        "noOneGajiPhrasing": true,
+        "coverNoOldPosterDates": true,
+        "fullPosterCover": true,
+        "uniqueWickedTone": true,
+        "posterNotReused": true,
+        "englishAboveKoreanOnScreen": true,
+        "koreanPerformanceToday": "없음 (2026-12-23 위키드 공식 홈페이지·musicalsofkorea·에스앤코 HISTORY 기준 — 2026.03.01 내한 종료, 차기 일정 미발표)"
+      },
+      "reviewHistory": [
+        {
+          "version": "v1",
+          "at": "2026-12-23 04:29",
+          "durationSec": 28.8,
+          "summary": "검수본 v1 — 〈위키드〉 고유 전체 포스터 톤(딥 포레스트 블랙·에메랄드 그린·길디드 골드, 두 마녀 실루엣과 에메랄드 시티) · 제목 위 에센셜 메시지 '초록 피부 마녀를, 누가 악이라 불렀는가' · 1900 〈오즈의 마법사〉 → 1995 그레고리 매과이어 소설 → 2003 브로드웨이 거슈윈 극장(23년·9,000회 이상) → 'Defying Gravity'·'Popular' → 2026 브로드웨이 23년·런던 20년·영화 2편·한국 내한(2026.03.01 종료) → 에센셜 메시지 루프. 내레이션 1.2배속, BGM=브로드웨이 오케스트럴 오리지널 인스트루멘탈(-17.2dB), 자극적 단어 0건, 커버 공연 일시·장소 없음",
+          "outcome": "검수 대기",
+          "feedback": null
+        }
+      ]
     }
   ]
 }
