@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T09:31:00+09:00",
+  "updatedAt": "2026-12-22T20:54:34+09:00",
   "channel": {
     "id": "kim-musical",
     "name": "김뮤지컬",
@@ -501,7 +501,8 @@
   "customMusicals": [],
   "status": {
     "chicago": "done",
-    "kinky-boots": "done"
+    "kinky-boots": "done",
+    "lesmis": "done"
   },
   "selectedMusical": null,
   "episodes": [
@@ -848,7 +849,7 @@
       "title": "레미제라블",
       "essentialMessage": "어둠이 가장 깊을 때, 내일은 반드시 온다",
       "youtubeTitle": "40년 웨스트엔드 최장기 | 레미제라블 2028 한국 귀환",
-      "status": "upload_blocked_retry",
+      "status": "done",
       "approval": {
         "state": "approved",
         "label": "검수 승인",
@@ -857,11 +858,11 @@
         "at": "2026-12-22"
       },
       "finalVersion": "v1",
-      "uploaded": false,
-      "uploadState": "upload_blocked_retry",
-      "videoId": null,
-      "youtubeUrl": null,
-      "uploadNote": "2026-12-22 09:27~09:29 KST @김뮤지컬7(UCani8hP5B_zaeZqzGtCmaFA) Studio에서 공개 업로드 시도 — 업로드 대화상자 하단에 빨간 배너 '일일 업로드 한도 도달 — 일회성 인증을 통해 하루에 더 많은 동영상을 업로드하거나 24시간을 기다리세요. 인증하기'가 떠 브리프 지침대로 반복 시도·전화 인증 없이 중단. 업로드본·초안 미생성(Shorts 목록 7개 그대로, 새 항목 없음). 채널 내 최근 24시간 업로드는 2026-12-21 20:25 KST 〈킹키부츠〉 v3(HUY_PB6kgwc) 1편. 재시도 추정: 2026-12-22 16:00 KST(태평양 자정) 이후 또는 늦어도 20:25 KST 이후(화면에 해제 시각 표시 없음). 제목·설명·해시태그·태그·영문 자막(en.srt)·질문 댓글 문구는 work/musical_shorts/ep04_lesmis/_upload/에 준비 완료.",
+      "uploaded": true,
+      "uploadState": "published",
+      "videoId": "_OoUwPFvFT4",
+      "youtubeUrl": "https://youtube.com/shorts/_OoUwPFvFT4",
+      "uploadNote": "2026-12-22 20:47 KST v1 공개 게시 완료(재시도 성공) — https://youtube.com/shorts/_OoUwPFvFT4 (Studio 게시일 2026. 12. 22.). 09:29 KST 일일 업로드 한도로 차단됐던 건을 20:40 재시도에서 한도 해제 상태로 정상 업로드·즉시 공개 게시함. 제목 '40년 웨스트엔드 최장기 | 레미제라블 2028 한국 귀환'(32자), 설명 원문 1,616자(desc.txt와 FNV-1a 1199896185 · UTF-16 1,618 units 일치), 카테고리 엔터테인먼트, 아동용 아니요, 유료 프로모션 아니요, AI 사용(변형 콘텐츠) 예, Shorts 리믹스 허용(동영상 및 오디오) ON, 퍼가기 ON, 동영상 언어 한국어, 댓글 켜짐/검토 기본/모든 사용자, 태그 10개, 썸네일 자동 생성 미리보기 이미지 1(첫 프레임 포스터 커버). 영문 자막 en.srt(5큐) 업로드 후 게시됨(2026. 12. 22.). 질문 댓글 등록(@김뮤지컬7 20:53 KST) — 고정 시도 시 '댓글을 고정하려면 전화번호를 인증하세요' 팝업이 떠 취소, 일반 댓글로 유지.",
       "deliverables": {
         "video": "work/musical_shorts/ep04_lesmis/short.mp4",
         "coverCheck": "work/musical_shorts/ep04_lesmis/cover_check.png",
@@ -933,7 +934,10 @@
           "feedback": "Mk \"훌륭그대로\" — v1 그대로 공개 업로드 지시(2026-12-22 09:25 KST). 업로드는 일일 한도로 차단되어 재시도 대기."
         }
       ],
-      "uploadRecord": "deliverables/lesmis_ep04_upload/upload_record.json"
+      "uploadRecord": "deliverables/lesmis_ep04_upload/upload_record.json",
+      "watchUrl": "https://www.youtube.com/watch?v=_OoUwPFvFT4",
+      "channel": "김뮤지컬 @김뮤지컬7 (UCani8hP5B_zaeZqzGtCmaFA)",
+      "publishedAt": "2026-12-22T20:47:00+09:00"
     }
   ]
 }
