@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T04:30:00+09:00",
+  "updatedAt": "2026-12-22T09:31:00+09:00",
   "channel": {
     "id": "kim-musical",
     "name": "김뮤지컬",
@@ -848,20 +848,20 @@
       "title": "레미제라블",
       "essentialMessage": "어둠이 가장 깊을 때, 내일은 반드시 온다",
       "youtubeTitle": "40년 웨스트엔드 최장기 | 레미제라블 2028 한국 귀환",
-      "status": "ready_for_review",
+      "status": "upload_blocked_retry",
       "approval": {
-        "state": "pending",
-        "label": "검수 대기 · 검수본 v1",
-        "by": null,
-        "quote": null,
-        "at": null
+        "state": "approved",
+        "label": "검수 승인",
+        "by": "Mk",
+        "quote": "훌륭그대로",
+        "at": "2026-12-22"
       },
       "finalVersion": "v1",
       "uploaded": false,
-      "uploadState": "pending_review",
+      "uploadState": "upload_blocked_retry",
       "videoId": null,
       "youtubeUrl": null,
-      "uploadNote": "검수본 v1 — 유튜브 업로드 안 함(auto_upload: false). Mk 검수 승인 후 @김뮤지컬7 업로드 대기.",
+      "uploadNote": "2026-12-22 09:27~09:29 KST @김뮤지컬7(UCani8hP5B_zaeZqzGtCmaFA) Studio에서 공개 업로드 시도 — 업로드 대화상자 하단에 빨간 배너 '일일 업로드 한도 도달 — 일회성 인증을 통해 하루에 더 많은 동영상을 업로드하거나 24시간을 기다리세요. 인증하기'가 떠 브리프 지침대로 반복 시도·전화 인증 없이 중단. 업로드본·초안 미생성(Shorts 목록 7개 그대로, 새 항목 없음). 채널 내 최근 24시간 업로드는 2026-12-21 20:25 KST 〈킹키부츠〉 v3(HUY_PB6kgwc) 1편. 재시도 추정: 2026-12-22 16:00 KST(태평양 자정) 이후 또는 늦어도 20:25 KST 이후(화면에 해제 시각 표시 없음). 제목·설명·해시태그·태그·영문 자막(en.srt)·질문 댓글 문구는 work/musical_shorts/ep04_lesmis/_upload/에 준비 완료.",
       "deliverables": {
         "video": "work/musical_shorts/ep04_lesmis/short.mp4",
         "coverCheck": "work/musical_shorts/ep04_lesmis/cover_check.png",
@@ -929,10 +929,11 @@
           "at": "2026-12-22 04:28",
           "durationSec": 34.6,
           "summary": "검수본 v1 — 〈레미제라블〉 고유 전체 포스터 톤(미드나이트 인디고·혁명 크림슨·촛불 골드) · 에센셜 메시지 '어둠이 가장 깊을 때, 내일은 반드시 온다' · 빅토르 위고 주교의 은촛대 → 1985 웨스트엔드 40년 → One Day More → 2026 파리 샤틀레 공연 중 & 2028.05 한국 4연 확정 → 에센셜 메시지 루프. 내레이션 1.2배속, BGM=심포닉 행진곡 오리지널 인스트루멘탈(-17.2dB), 자극적 단어 0건, 커버 공연 일시·장소 없음",
-          "outcome": "검수 대기",
-          "feedback": null
+          "outcome": "승인",
+          "feedback": "Mk \"훌륭그대로\" — v1 그대로 공개 업로드 지시(2026-12-22 09:25 KST). 업로드는 일일 한도로 차단되어 재시도 대기."
         }
-      ]
+      ],
+      "uploadRecord": "deliverables/lesmis_ep04_upload/upload_record.json"
     }
   ]
 }
