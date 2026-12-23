@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T04:30:00+09:00",
+  "updatedAt": "2026-12-24T04:32:00+09:00",
   "channel": {
     "id": "kim-musical",
     "name": "김뮤지컬",
@@ -361,22 +361,24 @@
       "id": "jekyll-hyde",
       "ep": "EP.06",
       "source": "rec",
-      "sourceLabel": "추천 · 명작 아카이브",
+      "sourceLabel": "EP.06 검수본 제작 완료 · 2026-12-24",
       "category": "고딕 · 이중인격",
       "title": "지킬 앤 하이드",
       "originalTitle": "Jekyll & Hyde",
       "composer": "프랭크 와일드혼 · 레슬리 브리커스 · R.L. 스티븐슨 원작",
-      "posterAccent": "#6E1B2E",
+      "posterAccent": "#B72038",
       "posterPalette": [
-        "#0B0B0C",
-        "#EFE9DD",
-        "#6E1B2E"
+        "#0A0708",
+        "#4A1220",
+        "#6E1B2E",
+        "#B72038",
+        "#EFE9DD"
       ],
-      "posterTone": "흑백 이중 노출 인물 + 짙은 와인 레드 포인트 1색",
-      "firstFrameIdea": "한 얼굴이 둘로 갈라지는 이중 노출 — '선 하나' 질문 카피",
+      "posterTone": "딥 버건디·블랙의 빅토리아 고딕 + 크림슨 빛·아이보리 가스등 + 거울에 비친 두 실루엣의 대비",
+      "firstFrameIdea": "거울 앞 검은 테일코트 신사와 거울 속 크림슨 그림자 — '선과 악을 가르는 선 하나' 메시지 + 중앙 'JEKYLL & HYDE'",
       "hook": "선과 악을 가르는 선 하나가 무너질 때, 남는 것은 누구인가.",
-      "summary": "자신의 이론을 사람에게 시험하려는 지킬 박사가 또 다른 자아 '하이드'로 갈라지는 이야기. 'This Is the Moment(지금 이 순간)'과 'Confrontation'의 이중창이 선과 악이 한 몸에 공존하는 인간의 얼굴을 보여줍니다.",
-      "whyNow": "국내 라이선스 뮤지컬은 2024~25년 20주년 시즌(블루스퀘어 신한카드홀·전국 투어) 이후 2026년 12월 현재 다음 시즌 일정이 없습니다. 2026년 상반기에는 같은 원작의 연극 〈지킬앤하이드〉(게리 맥네어 각색, 3~8월 링크더스페이스)가 공연되며 이중성 테마가 다시 회자됐습니다.",
+      "summary": "자신의 이론을 사람에게 시험하려는 지킬 박사가 또 다른 자아 '하이드'로 갈라지는 이야기. '지금 이 순간(This Is the Moment)'과 '대결(Confrontation)'이 선과 악이 한 몸에 공존하는 인간의 얼굴을 보여줍니다. 1990년 휴스턴 앨리 시어터 세계 초연, 1997년 브로드웨이 플리머스 극장에서 1,543회 공연, 2004년 코엑스 오디토리움 한국 초연 이후 2024~25년 20주년 시즌까지 10번의 프로덕션.",
+      "whyNow": "국내 라이선스 뮤지컬은 2024~25년 20주년 시즌(블루스퀘어 신한카드홀 2024.11.29~2025.05.18)과 전국 11개 도시 투어(2025.05.26~08.31 천안 종료) 이후, 2026년 12월 24일 현재 국내 공연·다음 시즌 일정이 없습니다. 2026년에는 같은 원작의 연극 〈지킬앤하이드〉(게리 맥네어 각색, 링크더스페이스 2026.03.16~08.23)가 공연을 마쳤습니다.",
       "signatureNumbers": [
         "This Is the Moment",
         "Confrontation",
@@ -385,19 +387,61 @@
       "performance": {
         "status": "명작 아카이브",
         "statusTone": "idle",
-        "period": "2024.11.29 ~ 2025.08.31 (20주년 시즌·지방 투어 종료)",
-        "venue": "블루스퀘어 신한카드홀 외 11개 도시",
-        "cast": "지킬/하이드 홍광호·신성록·최재림·전동석·김성철 / 루시 윤공주·아이비·린아·김환희",
-        "note": "OD컴퍼니 · 한국 정서에 맞춘 논 레플리카 버전 · 2026년 12월 현재 다음 시즌 미정"
+        "period": "국내 공연 없음 · 20주년 시즌 2024.11.29~2025.05.18 · 전국 투어 2025.05.26~08.31 종료 · 차기 시즌 미발표",
+        "venue": "블루스퀘어 신한카드홀(20주년) · 전국 11개 도시 · 브로드웨이 플리머스 극장(1997~2001)",
+        "cast": "20주년: 지킬/하이드 홍광호·신성록·최재림·전동석·김성철 / 루시 윤공주·선민·김환희·린아·아이비 / 엠마 조정은·최수진·손지수·이지혜",
+        "note": "170분(인터미션 20분) · 만 14세 이상 · 2004.07.24 코엑스 오디토리움 한국 초연 · 서울 약 33만·객석 점유율 95%·국내 누적 215만 · 2026.12 현재 국내 공연·차기 일정 없음"
       },
       "sources": [
         {
-          "name": "나무위키 — 지킬 앤 하이드 (한국 공연·캐스팅)",
-          "url": "https://namu.wiki/w/%EC%A7%80%ED%82%AC%20%EC%95%A4%20%ED%95%98%EC%9D%B4%EB%93%9C"
+          "name": "Frank Wildhorn 공식 홈페이지 — Jekyll & Hyde",
+          "url": "https://www.frankwildhorn.com/musicaltheatreworksoffrankwildhorn/jekyll-and-hyde",
+          "note": "1990 휴스턴 앨리 시어터 세계 초연 · 1997.04.28 브로드웨이 플리머스 극장 개막 · 1,543회 · 토니상 4개 부문 후보"
         },
         {
-          "name": "더뮤지컬 2026-02-12 「연극 <지킬앤하이드> 3월 개막」",
-          "url": "https://www.themusical.co.kr/News/Detail?num=14614"
+          "name": "Wikipedia — Jekyll & Hyde (musical)",
+          "url": "https://en.wikipedia.org/wiki/Jekyll_%26_Hyde_(musical)",
+          "note": "1990.05 앨리 시어터 초연, 1997 브로드웨이, 2001.01.07 폐막(1,543회), 2013 마퀴스 리바이벌(30회)"
+        },
+        {
+          "name": "IBDB — Jekyll & Hyde (Original Broadway, 1997)",
+          "url": "https://www.ibdb.com/broadway-production/jekyll-hyde-4750",
+          "note": "개막 1997.04.28 · 폐막 2001.01.07 · 1,543회 · 프리뷰 45회"
+        },
+        {
+          "name": "Playbill 1997-05-05 — The 1997 Tony Nominations",
+          "url": "https://playbill.com/article/the-1997-tony-nominations-com-329161",
+          "note": "토니상 4개 부문 후보(남우주연 로버트 쿠치올리·극본·의상·조명)"
+        },
+        {
+          "name": "오디컴퍼니 — 지킬앤하이드 20주년",
+          "url": "https://odmusical.com/production/view?ca_id=02&idx=185",
+          "note": "2024.11.29~2025.05.18 블루스퀘어 신한카드홀 · 10번째 프로덕션 · 캐스팅"
+        },
+        {
+          "name": "이데일리 2025-05-19 — 20주년 '지킬앤하이드', 서울 공연 대장정 마무리…33만 관객 동원",
+          "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01640006642170560",
+          "note": "서울 약 33만 관객 · 누적 215만 · 객석 점유율 95% · 2025.05.26 대구부터 전국 투어"
+        },
+        {
+          "name": "연합뉴스 2025-03-04 — 뮤지컬 '지킬앤하이드' 국내 누적 200만 관객 기록",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20250304142418757",
+          "note": "2025.03.02 누적 1,818회 · 200만 관객 돌파 · 2004년 초연"
+        },
+        {
+          "name": "더뮤지컬 2026-05-11 — 연극 <지킬앤하이드> 연장 공연 돌입",
+          "url": "https://www.themusical.co.kr/News/Detail?num=14685",
+          "note": "연극 〈지킬앤하이드〉 2026.06.12~08.23 연장 · 뮤지컬과 별개 작품"
+        },
+        {
+          "name": "korshort 2026-12-21 — 뮤지컬 지킬앤하이드 2027 기다리며 짚어본 매력",
+          "url": "https://modoo.io/content/247581",
+          "note": "2026.12 현재 2027년 공연·캐스팅 발표 없음 · 20주년 서울 2024.11.29~2025.05.18"
+        },
+        {
+          "name": "musicalsofkorea.com — 현재 공연 중인 한국 뮤지컬 일정표 (2026-12-24 확인)",
+          "url": "https://www.musicalsofkorea.com/ko/k-musical-timetable-current",
+          "note": "2026~2027 국내 주요 극장 라인업에 지킬 앤 하이드 없음 — 현재 공연 없음 확인"
         }
       ]
     },
@@ -1044,6 +1088,98 @@
           "at": "2026-12-23 04:29",
           "durationSec": 28.8,
           "summary": "검수본 v1 — 〈위키드〉 고유 전체 포스터 톤(딥 포레스트 블랙·에메랄드 그린·길디드 골드, 두 마녀 실루엣과 에메랄드 시티) · 제목 위 에센셜 메시지 '초록 피부 마녀를, 누가 악이라 불렀는가' · 1900 〈오즈의 마법사〉 → 1995 그레고리 매과이어 소설 → 2003 브로드웨이 거슈윈 극장(23년·9,000회 이상) → 'Defying Gravity'·'Popular' → 2026 브로드웨이 23년·런던 20년·영화 2편·한국 내한(2026.03.01 종료) → 에센셜 메시지 루프. 내레이션 1.2배속, BGM=브로드웨이 오케스트럴 오리지널 인스트루멘탈(-17.2dB), 자극적 단어 0건, 커버 공연 일시·장소 없음",
+          "outcome": "검수 대기",
+          "feedback": null
+        }
+      ]
+    },
+    {
+      "ep": "EP.06",
+      "id": "jekyll-hyde",
+      "title": "지킬 앤 하이드",
+      "essentialMessage": "선과 악을 가르는 선 하나가 무너질 때, 남는 것은 누구인가",
+      "youtubeTitle": "1,543회의 밤 | 지킬 앤 하이드 남는 건 누구인가",
+      "status": "ready_for_review",
+      "approval": {
+        "state": "pending",
+        "label": "검수 대기 · 검수본 v1",
+        "by": null,
+        "quote": null,
+        "at": null
+      },
+      "finalVersion": "v1",
+      "uploaded": false,
+      "uploadState": "pending_review",
+      "videoId": null,
+      "youtubeUrl": null,
+      "uploadNote": "검수본 v1 — 유튜브 업로드 안 함(auto_upload: false). Mk 검수 승인 후 @김뮤지컬7 업로드 대기.",
+      "deliverables": {
+        "video": "work/musical_shorts/ep06_jekyll_hyde/short.mp4",
+        "coverCheck": "work/musical_shorts/ep06_jekyll_hyde/cover_check.png",
+        "storyboard": "work/musical_shorts/ep06_jekyll_hyde/preview_storyboard.png",
+        "subtitlesEn": "work/musical_shorts/ep06_jekyll_hyde/en.srt",
+        "meta": "work/musical_shorts/ep06_jekyll_hyde/meta.json",
+        "topic": "work/musical_shorts/ep06_jekyll_hyde/topic.json",
+        "buildScript": "work/musical_shorts/ep06_jekyll_hyde/build_jekyll_hyde.py"
+      },
+      "spec": {
+        "durationSec": 31.6,
+        "width": 1080,
+        "height": 1920,
+        "fps": 30,
+        "videoCodec": "h264 High / yuv420p",
+        "audioCodec": "aac 48000Hz 2ch",
+        "narrationTempo": 1.2,
+        "meanVolumeDb": -18.3,
+        "maxVolumeDb": -3.1,
+        "bgmVsNarrationDb": -17.2,
+        "sizeBytes": 20234521,
+        "sha256_16": "6438afab712ae79c",
+        "faststart": true
+      },
+      "hashtags": [
+        "#뮤지컬지킬앤하이드",
+        "#지킬앤하이드",
+        "#JekyllAndHyde",
+        "#ThisIsTheMoment",
+        "#뮤지컬해설"
+      ],
+      "pinnedComment": "〈지킬 앤 하이드〉에서 가장 마음이 떨리는 순간은 어느 쪽인가요? ① '지금 이 순간(This Is the Moment)'의 각오 ② '대결(Confrontation)'의 두 목소리 ③ 스무 해의 무대",
+      "checks": {
+        "resolution": "1080x1920",
+        "fps": "30/1",
+        "videoCodec": "h264 High / yuv420p",
+        "audioCodec": "aac 48000Hz 2ch",
+        "durationSec": 31.6,
+        "durationInRange27to32": true,
+        "faststart": true,
+        "tempo": 1.2,
+        "bgmVsNarrationDb": -17.2,
+        "bgmPresenceMinus16to18": true,
+        "meanVolumeDb": -18.3,
+        "maxVolumeDb": -3.1,
+        "noClippingOver0dB": true,
+        "titleUnder35": true,
+        "hashtagsCount": 5,
+        "bannedWordsScan": {
+          "scope": "대본·화면자막·커버·제목·설명란·고정댓글·타임스탬프·영문자막·메타 문구 전수",
+          "hits": 0,
+          "passed": true
+        },
+        "noOneGajiPhrasing": true,
+        "coverNoOldPosterDates": true,
+        "fullPosterCover": true,
+        "uniqueJekyllHydeTone": true,
+        "posterNotReused": true,
+        "englishAboveKoreanOnScreen": true,
+        "koreanPerformanceToday": "없음 (2026-12-24 오디컴퍼니·musicalsofkorea·korshort 2026-12-21·더뮤지컬 기준 — 2025.08.31 20주년 투어 종료, 2026년 연극 종료, 차기 뮤지컬 시즌 미발표)"
+      },
+      "reviewHistory": [
+        {
+          "version": "v1",
+          "at": "2026-12-24 04:30",
+          "durationSec": 31.6,
+          "summary": "검수본 v1 — 〈지킬 앤 하이드〉 고유 전체 포스터 톤(딥 버건디·크림슨·블랙 빅토리아 고딕, 거울에 비친 두 실루엣 대비) · 제목 위 에센셜 메시지 '선과 악을 가르는 선 하나, 무너지면 남는 건 누구인가' · 세리프 'JEKYLL & HYDE' 타이포 · 1886 스티븐슨 원작 → 1990 휴스턴 초연·1997 브로드웨이 1,543회 → '지금 이 순간'·'대결' → 2024~25 20주년 서울 33만·11개 도시 투어 종료·차기 시즌 미발표 → 에센셜 메시지 루프. 내레이션 1.2배속, BGM=빅토리아 고딕 오케스트럴 오리지널 인스트루멘탈(-17.2dB), 자극적 단어 0건, 커버 공연 일시·장소·연도 없음",
           "outcome": "검수 대기",
           "feedback": null
         }
