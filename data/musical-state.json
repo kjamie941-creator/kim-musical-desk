@@ -1134,7 +1134,7 @@
           "buildScript": "work/musical_shorts/ep05_wicked/build_wicked.py",
           "uploadPrep": "work/musical_shorts/ep05_wicked/_upload/",
           "uploadRecord": "deliverables/kimmusical_ep05_v2/upload_record.json",
-          "v1Backup": "work/musical_shorts/ep05_wicked/_v1_backup/"
+          "v1Backup": "work/musical_shorts/_archive/ep05_wicked_v1/"
         },
         "spec": {
           "durationSec": 28.833,
