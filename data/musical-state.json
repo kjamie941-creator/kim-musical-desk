@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T11:55:00+09:00",
+  "updatedAt": "2026-12-25T05:15:57+09:00",
   "channel": {
     "id": "kim-musical",
     "name": "김뮤지컬",
@@ -9,31 +9,31 @@
     "role": "뮤지컬·무대·음악 해설 쇼츠 연재 채널 (재지 톤 프로필·배너 '뮤지컬')"
   },
   "mode": {
-    "key": "review_then_publish",
-    "label": "오전 검수 후 배포",
-    "auto_upload": false,
-    "schedule": "매일 04:20 KST — 콘텐츠 구성 → 영상 제작",
+    "key": "daily_2_auto_scheduled",
+    "label": "매일 2편 자동 예약 업로드 (11:00 / 21:00 KST)",
+    "auto_upload": true,
+    "schedule": "매일 04:20 KST — 2편 제작 → 11:00 / 21:00 KST 공개 예약 업로드",
     "flow": [
       {
         "time": "04:20",
         "icon": "🌙",
         "title": "콘텐츠 구성·제작",
-        "desc": "작품 1편 선정 → 대본·포스터 톤 이미지·영상·영문 자막·메타까지 검수본 생성"
+        "desc": "작품 2편 선정 → 대본·포스터 톤 이미지·영상·영문 자막·메타 → 예약 업로드"
       },
       {
-        "time": "오전",
-        "icon": "🔎",
-        "title": "Mk 검수",
-        "desc": "첫 화면 커버·스토리보드·mp4·제목·설명란·고정댓글 확인"
-      },
-      {
-        "time": "승인 후",
+        "time": "11:00",
         "icon": "📤",
-        "title": "@김음악7 업로드",
-        "desc": "당분간은 승인 뒤 수동 배포 — 자동배포 전환 전까지 바로 올리지 않음"
+        "title": "1편 공개",
+        "desc": "당일 11:00 KST 공개 예약 (공개 6시간 이상 전 업로드)"
+      },
+      {
+        "time": "21:00",
+        "icon": "📤",
+        "title": "2편 공개",
+        "desc": "당일 21:00 KST 공개 예약"
       }
     ],
-    "autoDeployNote": "당분간은 오전 검수 후 배포 모드입니다. Mk가 자동 송출로 전환하기 전까지 유튜브에 바로 업로드하지 않습니다(전환 시 auto_upload: true)."
+    "autoDeployNote": "2026-12-24 Mk 확정으로 검수 대기 모드에서 매일 2편 자동 예약 업로드로 전환 (auto_upload: true). 표준 템플릿(EP.04·EP.05·EP.06) 고정, 공연 중이 아닌 작품은 지난 공연 내용 제외·작품 자체 집중."
   },
   "productionStandards": [
     {
@@ -566,7 +566,8 @@
     "kinky-boots": "done",
     "lesmis": "done",
     "wicked": "done",
-    "jekyll-hyde": "done"
+    "jekyll-hyde": "done",
+    "hadestown": "done"
   },
   "selectedMusical": null,
   "episodes": [
@@ -833,21 +834,21 @@
       "id": "hadestown",
       "title": "하데스타운",
       "essentialMessage": "슬픈 노래지만, 우리는 다시 노래한다",
-      "youtubeTitle": "토니상 8관왕 하데스타운 | 슬픈 노래지만 우린 다시 노래한다",
-      "status": "ready_for_review",
+      "youtubeTitle": "슬픈 노래지만 우린 다시 노래한다 | 뮤지컬 하데스타운",
+      "status": "done",
       "approval": {
-        "state": "pending",
-        "label": "검수 대기 · 검수본 v1",
-        "by": null,
+        "state": "auto",
+        "label": "자동 예약 업로드 (12-24 자동화 전환 기준)",
+        "by": "system",
         "quote": null,
-        "at": null
+        "at": "2026-12-25"
       },
-      "finalVersion": "v1",
-      "uploaded": false,
-      "uploadState": "pending_review",
-      "videoId": null,
-      "youtubeUrl": null,
-      "uploadNote": "검수본 v1 — 유튜브 업로드 안 함(auto_upload: false). Mk 검수 승인 후 @김뮤지컬7 업로드 대기.",
+      "finalVersion": "v2 (작품 중심 재제작) — 예약 공개 2026-12-25 21:00",
+      "uploaded": true,
+      "uploadState": "scheduled",
+      "videoId": "QPyHaIjCGu8",
+      "youtubeUrl": "https://youtube.com/shorts/QPyHaIjCGu8",
+      "uploadNote": "2026-12-25 05:07 KST v2(작품 중심 재제작)를 @김뮤지컬7 Studio에 예약 업로드 — 공개 예약 2026-12-25 21:00 KST (GMT+0900). https://youtube.com/shorts/QPyHaIjCGu8 · videoId QPyHaIjCGu8. v1(검수본, 12-21)에 있던 지난 한국 초연·재연·2026 실황 영화·웨스트엔드·UK 투어 언급을 12-24 Mk 원칙(공연 중이 아니면 지난 공연 내용 전면 제외, 작품 자체에 집중)에 맞춰 제거 — c4를 'Epic III · 사랑과 의심 — 신들의 마음을 움직인 노래'로 교체하고 설명란·타임스탬프·영문 자막·고정댓글을 작품 중심으로 재작성·재렌더(30.967초, 23,455,910 B, sha256_16 f6dfed8f2216342a, 평균 -18.2dB·최대 -2.5dB, BGM -17.9dB, atempo 1.20). 제목 '슬픈 노래지만 우린 다시 노래한다 | 뮤지컬 하데스타운'(30자), 설명 2,099자(desc.txt·FNV-1a(UTF-16) 461073291 일치; 해시태그 5개 포함), 카테고리 엔터테인먼트, 아동용 아니요, 유료 프로모션 아니요, AI 사용(변형 콘텐츠) 예, Shorts 리믹스 ON, 퍼가기 ON, 동영상 언어 한국어, 태그 10개(뮤지컬 하데스타운·하데스타운·Hadestown·Wait for Me·Epic III·뮤지컬 해설·아나이스 미첼·그리스 신화·브로드웨이·김뮤지컬). 영문 자막 en.srt(5큐) 게시됨(2026. 12. 25.). 질문 댓글·메인 넘버 링크 댓글(Epic III 53FHYbQhgYw)은 예약(비공개) 상태에서 댓글이 막혀(‘비공개 동영상에서는 댓글이 지원되지 않습니다.’) 공개(21:00) 후 등록 예정 — scheduled-actions/🎭-김뮤지컬-공개후-댓글-등록-12-25.",
       "deliverables": {
         "video": "work/musical_shorts/ep07_hadestown/short.mp4",
         "coverCheck": "work/musical_shorts/ep07_hadestown/cover_check.png",
@@ -855,7 +856,9 @@
         "subtitlesEn": "work/musical_shorts/ep07_hadestown/en.srt",
         "meta": "work/musical_shorts/ep07_hadestown/meta.json",
         "topic": "work/musical_shorts/ep07_hadestown/topic.json",
-        "buildScript": "work/musical_shorts/ep07_hadestown/build_hadestown.py"
+        "buildScript": "work/musical_shorts/ep07_hadestown/build_hadestown.py",
+        "uploadPrep": "work/musical_shorts/ep07_hadestown/_upload/",
+        "v1Backup": "work/musical_shorts/_archive/ep07_hadestown_v1/"
       },
       "spec": {
         "durationSec": 30.967,
@@ -865,11 +868,11 @@
         "videoCodec": "h264 High / yuv420p",
         "audioCodec": "aac 48000Hz 2ch",
         "narrationTempo": 1.2,
-        "meanVolumeDb": -18.6,
-        "maxVolumeDb": -3.0,
-        "bgmVsNarrationDb": -17.3,
-        "sizeBytes": 24500787,
-        "sha256_16": "faad3a76cb11e38f",
+        "meanVolumeDb": -18.2,
+        "maxVolumeDb": -2.5,
+        "bgmVsNarrationDb": -17.9,
+        "sizeBytes": 23455910,
+        "sha256_16": "f6dfed8f2216342a",
         "faststart": true
       },
       "hashtags": [
@@ -879,7 +882,7 @@
         "#토니상",
         "#뮤지컬해설"
       ],
-      "pinnedComment": "〈하데스타운〉은 그리스 신화의 오르페우스·에우리디케와 하데스·페르세포네 이야기를 포크·재즈·블루스 음악으로 다시 쓴 뮤지컬입니다. 2019년 브로드웨이에서 토니상 8관왕(작품상·음악상 포함)에 올랐고, 2021년 한국 초연은 제6회 한국뮤지컬어워즈에서 대상·남자주연상(박강현)·여자조연상(김선영)을 받았습니다. 2026년에는 원년 캐스트 다섯 명이 출연한 실황 영화 〈Hadestown: The Musical〉이 공개됐고, 웨스트엔드 리릭 극장에서는 2024년 개막 이후 계속 공연 중입니다. 오르페우스가 끝내 돌아보지 않았다면, 두 사람은 함께 지상으로 돌아왔을까요?",
+      "pinnedComment": "〈하데스타운〉에서 가장 좋아하는 순간은 어느 쪽인가요? ① 'Wait for Me'의 부름 ② 'Way Down Hadestown'의 함성 ③ 'Epic III'의 노래",
       "checks": {
         "durationInRange27to32": true,
         "tempo": 1.2,
@@ -894,7 +897,14 @@
         "fullPosterCover": true,
         "uniqueHadestownTone": true,
         "englishAboveKoreanOnScreen": true,
-        "koreanPerformanceToday": "없음 (2026-12-21 musicalsofkorea 기준)"
+        "koreanPerformanceToday": "없음 (2026-12-21 musicalsofkorea 기준)",
+        "durationSec": 30.967,
+        "bgmVsNarrationDb": -17.9,
+        "meanVolumeDb": -18.2,
+        "maxVolumeDb": -2.5,
+        "workFocusedNoPastTour": true,
+        "c4EpicIII": true,
+        "noPastPerformanceMentions": true
       },
       "reviewHistory": [
         {
@@ -904,8 +914,20 @@
           "summary": "검수본 v1 — 〈하데스타운〉 고유 전체 포스터 톤(딥 틸·에메랄드·앤티크 골드 아르데코·선홍 카네이션) · 제목 위 에센셜 메시지 '슬픈 노래지만, 우리는 다시 노래한다' · 그리스 신화 → 2006 버몬트 → 2019 브로드웨이 토니상 8관왕 → 뉴올리언스 포크·재즈·블루스('Wait for Me') → 오리지널 캐스트·2026 실황 영화·한국 초연(박강현·김환희) → 에센셜 메시지 루프. 내레이션 1.2배속, BGM=뉴올리언스 브라스밴드 오리지널 인스트루멘탈(-17.3dB), 자극적 단어 0건, 커버 공연 일시·장소 없음",
           "outcome": "검수 대기",
           "feedback": null
+        },
+        {
+          "version": "v2 (작품 중심 재제작)",
+          "at": "2026-12-25 05:07",
+          "durationSec": 30.967,
+          "summary": "지난 한국 초연·재연·2026 실황 영화·웨스트엔드·UK 투어 정보 제거(작품 자체 집중) — c4를 'Epic III · 사랑과 의심'으로 교체(새 오리지널 아트·새 내레이션), 설명란·타임스탬프·영문 자막·고정댓글 재작성, 커버·딥 틸/골드/선홍 카네이션 톤·BGM -17.9dB·atempo 1.20·'한 가지' 표기·자극어 0건 유지. 예약 업로드 2026-12-25 21:00 KST · videoId QPyHaIjCGu8. 영문 자막 게시.",
+          "outcome": "예약됨 — 2026-12-25 21:00 KST 공개",
+          "feedback": null
         }
-      ]
+      ],
+      "watchUrl": "https://www.youtube.com/watch?v=QPyHaIjCGu8",
+      "channel": "김뮤지컬 @김뮤지컬7 (UCani8hP5B_zaeZqzGtCmaFA)",
+      "scheduledPublishAt": "2026-12-25T21:00:00+09:00",
+      "mainNumberComment": "🎵 〈하데스타운〉 대표 넘버 'Epic III' 공식 영상 듣기\nhttps://www.youtube.com/watch?v=53FHYbQhgYw"
     },
     {
       "ep": "EP.04",
@@ -1008,7 +1030,7 @@
       "id": "wicked",
       "title": "위키드",
       "essentialMessage": "초록 피부 마녀를 누가 악이라 불렀는가",
-      "youtubeTitle": "23년 브로드웨이 위키드 | 누가 악이라 불렀나",
+      "youtubeTitle": "초록 피부 마녀를 누가 악이라 불렀나 | 뮤지컬 위키드",
       "status": "done",
       "approval": {
         "state": "approved",
@@ -1017,12 +1039,12 @@
         "quote": "브리프 확정 기준",
         "at": "2026-12-24"
       },
-      "finalVersion": "v2 (업로드 대기 · v1 공개 유지)",
+      "finalVersion": "v2 (작품 중심 재제작) — 예약 공개 2026-12-25 11:00",
       "uploaded": true,
-      "uploadState": "v2_upload_blocked_retry",
-      "videoId": "oGePcrbr45g",
-      "youtubeUrl": "https://youtube.com/shorts/oGePcrbr45g",
-      "uploadNote": "v1(oGePcrbr45g) 공개 유지 중 — 2026-12-24 09:34 KST 게시, 조회 9·댓글 1. 2026-12-24 11:49 KST @김뮤지컬7(UCani8hP5B_zaeZqzGtCmaFA) Studio에서 v2(작품 중심 재제작) 공개 업로드 시도 — 업로드 대화상자 하단에 빨간 배너 '일일 업로드 한도 도달 — 일회성 인증을 통해 하루에 더 많은 동영상을 업로드하거나 24시간을 기다리세요. 인증하기'가 떠 브리프 지침대로 반복 시도·전화 인증 없이 즉시 중단. 업로드본·초안 미생성(Shorts 목록 10개 그대로, 새 항목 없음). v1은 아직 공개 그대로 — v2 공개 성공 확인 후에만 비공개 전환한다(영구 삭제 금지). v2 완성본: work/musical_shorts/ep05_wicked/short.mp4 (deliverables/kimmusical_ep05_v2/wicked_v2_short.mp4).",
+      "uploadState": "scheduled",
+      "videoId": "u2NMRqPylQ8",
+      "youtubeUrl": "https://youtube.com/shorts/u2NMRqPylQ8",
+      "uploadNote": "2026-12-25 04:43 KST v2(작품 중심 재제작)를 @김뮤지컬7(UCani8hP5B_zaeZqzGtCmaFA) Studio에 예약 업로드 — 공개 예약 2026-12-25 11:00 KST (GMT+0900). https://youtube.com/shorts/u2NMRqPylQ8 · videoId u2NMRqPylQ8. 12-24 11:49 일일 업로드 한도로 차단됐던 건의 재시도(당일 17:21 자동 재시도는 실행되지 않아 v2 미업로드 상태였음). 제목 '초록 피부 마녀를 누가 악이라 불렀나 | 뮤지컬 위키드'(30자), 설명 2,088자(desc.txt·FNV-1a(UTF-16) 278268254 일치; 해시태그 5개 포함), 카테고리 엔터테인먼트, 아동용 아니요, 유료 프로모션 아니요, AI 사용(변형 콘텐츠) 예, Shorts 리믹스(동영상 및 오디오) ON, 퍼가기 ON, 동영상 언어 한국어, 태그 10개(뮤지컬 위키드·위키드·Wicked·Defying Gravity·뮤지컬 해설·엘파바·글린다·스티븐 슈워츠·브로드웨이·김뮤지컬). 영문 자막 en.srt(5큐) 게시됨(2026. 12. 25.). 질문 댓글·메인 넘버 링크 댓글(Defying Gravity l0Bs_eaXaCo)은 예약(비공개) 상태에서 YouTube가 댓글을 막아('비공개 동영상에서는 댓글이 지원되지 않습니다.') 공개(11:00) 후 등록하도록 예약 액션으로 넘김 — scheduled-actions/🎭-김뮤지컬-공개후-댓글-등록-12-25. v1(oGePcrbr45g)은 2026-12-25 05:09 KST 비공개(Private) 전환 완료(영구 삭제 없음, 전환 시 조회 52).",
       "deliverables": {
         "video": "work/musical_shorts/ep05_wicked/short.mp4",
         "coverCheck": "work/musical_shorts/ep05_wicked/cover_check.png",
@@ -1100,16 +1122,24 @@
           "summary": "v1 피드백 반영 작품 중심 재제작 — c4를 For Good·두 마녀의 우정과 선택으로 교체, 지난 공연·투어·종료 날짜 정보 제거(설명란·타임스탬프·영문 자막·제목·출처), 커버·톤·BGM -17.2dB·atempo 1.2·한 가지 표기·자극어 0건 유지",
           "outcome": "업로드 차단 — 일일 업로드 한도 도달로 중단, 한도 해제 후 재시도 대기",
           "feedback": null
+        },
+        {
+          "version": "v2 (예약 업로드)",
+          "at": "2026-12-25 04:43",
+          "durationSec": 28.833,
+          "summary": "v2 작품 중심 재제작본을 예약 업로드 — 공개 예약 2026-12-25 11:00 KST, videoId u2NMRqPylQ8. 영문 자막 게시. v1(oGePcrbr45g) 비공개 전환.",
+          "outcome": "예약됨 — 2026-12-25 11:00 KST 공개",
+          "feedback": null
         }
       ],
-      "watchUrl": "https://www.youtube.com/watch?v=oGePcrbr45g",
+      "watchUrl": "https://www.youtube.com/watch?v=u2NMRqPylQ8",
       "channel": "김뮤지컬 @김뮤지컬7 (UCani8hP5B_zaeZqzGtCmaFA)",
       "publishedAt": "2026-12-24T09:34:00+09:00",
       "pendingV2": {
         "version": "v2 (작품 중심 재제작)",
-        "status": "upload_blocked_retry",
-        "uploaded": false,
-        "uploadState": "upload_blocked_retry",
+        "status": "scheduled_publish",
+        "uploaded": true,
+        "uploadState": "scheduled_publish",
         "preparedAt": "2026-12-24 11:48 KST",
         "revisionNote": "v1 피드백(`위키드 이미지난 공연내용은 빼야지 작품그대로`) 반영 — c4를 For Good·두 마녀의 우정과 선택으로 교체, 지난 공연·투어·종료 날짜 정보 전면 제거. 커버·딥 포레스트/에메랄드/골드 톤·BGM -17.2dB·atempo 1.20·`한 가지` 표기·자극적 단어 0건 유지.",
         "youtubeTitle": "초록 피부 마녀를 누가 악이라 불렀나 | 뮤지컬 위키드",
@@ -1183,8 +1213,20 @@
             "summary": "v1 피드백 반영 작품 중심 재제작 — c4를 'FOR GOOD · 우정과 선택 / 서로를 바꿔 놓은 두 마녀의 우정'(두 마녀가 함께 서 있는 오리지널 아트, For Good 가사 인용)으로 교체. 타임스탬프·설명란(작품 깊이 읽기)·영문 자막·영문 설명·제목('초록 피부 마녀를 누가 악이라 불렀나 | 뮤지컬 위키드')·출처를 작품 자체 중심으로 다시 씀. 한국 내한·지난 투어·종료 날짜·영화 정보 전면 제거. 커버·톤·BGM(-17.2dB)·atempo 1.2·한 가지 표기·자극적 단어 0건 유지.",
             "outcome": "업로드 차단 — 일일 업로드 한도 도달로 중단, 한도 해제 후 재시도 대기"
           }
-        ]
-      }
+        ],
+        "videoId": "u2NMRqPylQ8",
+        "scheduledPublishAt": "2026-12-25T11:00:00+09:00",
+        "uploadedAt": "2026-12-25 04:43 KST",
+        "note": "2026-12-25 04:43 KST 예약 업로드 완료 — 11:00 공개 예약. 영문 자막 게시 완료. 댓글 2종은 공개 후 등록 예정."
+      },
+      "scheduledPublishAt": "2026-12-25T11:00:00+09:00",
+      "previousVersion": {
+        "version": "v1",
+        "videoId": "oGePcrbr45g",
+        "visibility": "비공개 (2026-12-25 05:09 KST 전환)",
+        "viewsAtSwitch": 52
+      },
+      "mainNumberComment": "🎵 〈위키드〉 대표 넘버 'Defying Gravity' 공식 영상 듣기\nhttps://www.youtube.com/watch?v=l0Bs_eaXaCo"
     },
     {
       "ep": "EP.06",
