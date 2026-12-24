@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T05:15:57+09:00",
+  "updatedAt": "2026-12-25T08:55:04+09:00",
   "channel": {
     "id": "kim-musical",
     "name": "김뮤지컬",
@@ -516,8 +516,77 @@
       ]
     },
     {
-      "id": "notre-dame-paris",
+      "id": "hamilton",
       "ep": "EP.08",
+      "source": "series",
+      "sourceLabel": "EP.08 검수본 제작 완료 · 2026-12-25 (Mk 최우선 지정)",
+      "category": "힙합 · 역사",
+      "title": "해밀턴",
+      "originalTitle": "Hamilton",
+      "composer": "린마누엘 미란다 (극본·음악·가사) · 론 처나우 평전 원작",
+      "posterAccent": "#CDA44A",
+      "posterPalette": [
+        "#0B0A09",
+        "#1E1A16",
+        "#CDA44A",
+        "#F0CD78",
+        "#F5ECD6"
+      ],
+      "posterTone": "차콜 블랙·빈티지 파치먼트 바탕 + 텍스처 살아 있는 거대한 황금 별 + 별의 윗점 자리에 한 팔을 하늘로 치켜든 18세기 프록코트 실루엣 + 18세기 뉴욕 항구 스카이라인 + 호박빛 새벽 광채 (전체 포스터)",
+      "firstFrameIdea": "화면 전체가 한 장의 포스터 — 제목 위 에센셜 메시지 '누가 당신의 이야기를 들려줄 것인가', 중앙 'HAMILTON' (세리프, HAMIL 파치먼트골드 · TON 웜 골드)",
+      "hook": "누가 당신의 이야기를 들려줄 것인가 — 기회를 붙잡는 야망과 오늘의 선택이 남는 이야기를 만든다.",
+      "summary": "린마누엘 미란다가 극본·음악·가사를 쓰고 론 처나우의 평전 《알렉산더 해밀턴》을 원작으로 만든 뮤지컬. 카리브해의 고아 소년이 뉴욕에 닿아 글과 말로 운명을 다시 쓰고, 워싱턴의 부관과 초대 재무장관을 거치며 《연방주의자 논고》를 남기기까지의 일생을 힙합·R&B·재즈·브로드웨이 사운드로 풀어냅니다. 'My Shot'·'The Room Where It Happens'·'History Has Its Eyes on You'·'Who Lives, Who Dies, Who Tells Your Story'가 야망과 선택, 그리고 이야기의 주인을 묻습니다.",
+      "whyNow": "Mk가 2026-12-24 최우선 지정한 차기 작품. 2026-12-25 기준 국내 공연 일정이 확인되지 않아 지난 공연·날짜·극장 정보 없이 작품 자체에만 집중했습니다. 로컬 검수본 제작(업로드·예약·Studio 접속 없음).",
+      "signatureNumbers": [
+        "My Shot",
+        "The Room Where It Happens",
+        "History Has Its Eyes on You",
+        "Who Lives, Who Dies, Who Tells Your Story"
+      ],
+      "performance": {
+        "status": "명작 아카이브 · 작품 집중",
+        "statusTone": "idle",
+        "period": "국내 공연 일정 없음 (2026-12-25 기준)",
+        "venue": "—",
+        "cast": "—",
+        "note": "브로드웨이 초연 · 토니상 16개 부문 후보·11관왕(작품상 포함) · 2016 퓰리처 드라마상 · 그래미 최우수 뮤지컬 앨범상 · 'America then, told by America now'"
+      },
+      "sources": [
+        {
+          "name": "Hamilton (musical) — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hamilton_(musical)",
+          "note": "린마누엘 미란다 극본·음악·가사, 론 처나우 평전 원작, 힙합·R&B·팝·소울, 토니상 16개 부문 후보·11관왕, 2016 퓰리처 드라마상, 'America then, told by America now', 악기 편성(키보드 2·베이스·기타·드럼·퍼커션·바이올린 3·첼로)"
+        },
+        {
+          "name": "V&A Collections — Hamilton poster (SpotCo, 2015)",
+          "url": "https://collections.vam.ac.uk/item/O1500014/hamilton-poster-spotco/",
+          "note": "검은 별 + 골드 배경 + 별의 윗점 자리에 한 팔을 올린 실루엣 — 톤 참고용"
+        },
+        {
+          "name": "Natasha Visosky — Hamilton: Superstar, A Semiotic Poster Analysis (Medium, 2020-11-19)",
+          "url": "https://natashavisosky.medium.com/hamilton-superstar-a-semiotic-poster-analysis-b5a021bcbf93",
+          "note": "18세기 오버코트·부츠 실루엣, 금빛 단추 세 개, 한 팔을 위로 가리키는 자세, 'AN AMERICAN MUSICAL' 태그라인 — 톤 참고용"
+        },
+        {
+          "name": "Salon 2015-11-27 — The man behind the Hamilton sound (Alex Lacamoire 인터뷰)",
+          "url": "https://www.salon.com/2015/11/27/the_man_behind_the_hamilton_sound_hidden_beatles_references_the_hip_hop_horse_sample_and_why_if_its_all_computerized_theres_no_heart_to_it/",
+          "note": "팝 리듬 섹션(드럼·퍼커션·기타·베이스·키보드 2) + 현악 4중주(바이올린 3·첼로) 편성"
+        },
+        {
+          "name": "Disney+ Press — Hamilton media kit",
+          "url": "https://press.disneyplus.com/media-kits/hamilton",
+          "note": "극본·음악·가사 린마누엘 미란다, 연출 토마스 케일, 원작 론 처나우, 11개 토니상·그래미·퓰리처상 수상"
+        },
+        {
+          "name": "SongBPM — My Shot (Lin-Manuel Miranda)",
+          "url": "https://songbpm.com/@lin-manuel-miranda/my-shot",
+          "note": "180 BPM(하프타임 90 BPM), A♭ 장조 — BGM 템포 참고"
+        }
+      ]
+    },
+    {
+      "id": "notre-dame-paris",
+      "ep": "추천",
       "source": "rec",
       "sourceLabel": "추천 · 차기 시즌 예고",
       "category": "프랑스 뮤지컬 · 운명",
@@ -1322,6 +1391,88 @@
       "watchUrl": "https://www.youtube.com/watch?v=LB372sKv2N0",
       "channel": "김뮤지컬 @김뮤지컬7 (UCani8hP5B_zaeZqzGtCmaFA)",
       "publishedAt": "2026-12-24T11:02:00+09:00"
+    },
+    {
+      "ep": "EP.08",
+      "id": "hamilton",
+      "title": "해밀턴",
+      "essentialMessage": "누가 당신의 이야기를 들려줄 것인가",
+      "youtubeTitle": "누가 당신의 이야기를 들려줄 것인가 | 뮤지컬 해밀턴",
+      "status": "ready_for_review",
+      "approval": {
+        "state": "pending",
+        "label": "검수 대기",
+        "by": null,
+        "quote": null,
+        "at": null
+      },
+      "finalVersion": "v1",
+      "uploaded": false,
+      "uploadState": "pending_review",
+      "videoId": null,
+      "youtubeUrl": null,
+      "uploadNote": "2026-12-25 로컬 검수본 v1 제작 완료 — 업로드·예약·YouTube Studio 접속 없음(다른 업로드 작업과 충돌 방지). Mk 검수 승인 뒤 @김뮤지컬7 업로드.",
+      "deliverables": {
+        "video": "work/musical_shorts/ep08_hamilton/short.mp4",
+        "coverCheck": "work/musical_shorts/ep08_hamilton/cover_check.png",
+        "storyboard": "work/musical_shorts/ep08_hamilton/preview_storyboard.png",
+        "subtitlesEn": "work/musical_shorts/ep08_hamilton/en.srt",
+        "meta": "work/musical_shorts/ep08_hamilton/meta.json",
+        "topic": "work/musical_shorts/ep08_hamilton/topic.json",
+        "buildScript": "work/musical_shorts/ep08_hamilton/build_hamilton.py",
+        "uploadPrep": "work/musical_shorts/ep08_hamilton/_upload/"
+      },
+      "spec": {
+        "durationSec": 30.7,
+        "width": 1080,
+        "height": 1920,
+        "fps": 30,
+        "videoCodec": "h264 High / yuv420p",
+        "audioCodec": "aac 48000Hz 2ch",
+        "narrationTempo": 1.2,
+        "meanVolumeDb": -17.7,
+        "maxVolumeDb": -3.1,
+        "bgmVsNarrationDb": -17.2,
+        "sizeBytes": 20398136,
+        "sha256_16": "e0db6505c4afa121",
+        "faststart": true
+      },
+      "hashtags": [
+        "#뮤지컬해밀턴",
+        "#해밀턴",
+        "#Hamilton",
+        "#MyShot",
+        "#뮤지컬해설"
+      ],
+      "pinnedComment": "〈해밀턴〉에서 가장 좋아하는 순간은 어느 쪽인가요? ① 'My Shot'의 선언 ② 'The Room Where It Happens'의 반전 ③ 'Who Lives, Who Dies, Who Tells Your Story'의 마지막",
+      "mainNumberComment": "🎵 〈해밀턴〉 대표 넘버 'My Shot' 공식 영상 듣기\nhttps://www.youtube.com/watch?v=lZ4UmlFNdSI",
+      "checks": {
+        "durationInRange27to32": true,
+        "tempo": 1.2,
+        "bannedWordsHits": 0,
+        "englishSrt": true,
+        "titleUnder35": true,
+        "hashtagsCount": 5,
+        "posterNotReused": true,
+        "bgmPresenceMinus16to18": true,
+        "noOneGajiPhrasing": true,
+        "coverNoOldPosterDates": true,
+        "fullPosterCover": true,
+        "uniqueHamiltonTone": true,
+        "englishAboveKoreanOnScreen": true,
+        "workFocusedNoPastTour": true,
+        "koreanPerformanceToday": "없음 (2026-12-25 기준 — 국내 공연·투어 일정 미확인, 작품 자체 집중)"
+      },
+      "reviewHistory": [
+        {
+          "version": "v1",
+          "at": "2026-12-25 08:55",
+          "durationSec": 30.7,
+          "summary": "검수본 v1 — 〈해밀턴〉 고유 전체 포스터 톤(차콜 블랙·웜 골드 별·빈티지 파치먼트·앰버, 한 팔을 하늘로 든 18세기 실루엣) · 제목 위 에센셜 메시지 '누가 당신의 이야기를 들려줄 것인가' · 카리브해의 고아 → 뉴욕 → 린마누엘 미란다의 힙합×뮤지컬 → 'My Shot'의 야망 → 'History Has Its Eyes on You'의 선택 → 에센셜 메시지 루프. 내레이션 1.2배속, BGM=힙합 뮤지컬 오리지널 인스트루멘탈(-17.2dB·180 BPM 그루브·피아노/현악 4중주), 자극적 단어 0건, 지난 공연·날짜·극장 문구 0건, 커버 공연 일시·장소 없음",
+          "outcome": "검수 대기",
+          "feedback": null
+        }
+      ]
     }
   ]
 }
