@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T11:27:15+09:00",
+  "updatedAt": "2026-12-24T11:55:00+09:00",
   "channel": {
     "id": "kim-musical",
     "name": "김뮤지컬",
@@ -299,7 +299,7 @@
       "id": "wicked",
       "ep": "EP.05",
       "source": "series",
-      "sourceLabel": "EP.05 검수본 제작 완료 · 2026-12-23",
+      "sourceLabel": "EP.05 v2 작품 중심 재제작 완료 · 업로드 일일 한도 차단 (v1 공개 유지)",
       "category": "판타지 · 우정",
       "title": "위키드",
       "originalTitle": "Wicked",
@@ -1017,12 +1017,12 @@
         "quote": "브리프 확정 기준",
         "at": "2026-12-24"
       },
-      "finalVersion": "v1",
+      "finalVersion": "v2 (업로드 대기 · v1 공개 유지)",
       "uploaded": true,
-      "uploadState": "published",
+      "uploadState": "v2_upload_blocked_retry",
       "videoId": "oGePcrbr45g",
       "youtubeUrl": "https://youtube.com/shorts/oGePcrbr45g",
-      "uploadNote": "2026-12-24 09:34 KST v1 공개 게시 완료 — https://youtube.com/shorts/oGePcrbr45g (Studio 게시일 2026. 12. 24., 조회수 8·댓글 1 기준). 업로드 전 Shorts 목록에서 위키드·지킬앤하이드 중복 없음 확인(중복 정리 대상 없음). 제목 '23년 브로드웨이 위키드 | 누가 악이라 불렀나'(26자), 설명 2,391자(desc.txt와 FNV-1a 1677417460 일치 — 게시 후 편집 페이지 해시 확인), 카테고리 엔터테인먼트, 아동용 아니요, 유료 프로모션 아니요, AI 사용(변형 콘텐츠) 예, Shorts 리믹스 허용(동영상 및 오디오) ON, 퍼가기 ON, 동영상 언어 한국어, 댓글 켜짐/검토 기본/모든 사용자, 태그 10개(뮤지컬 위키드·위키드·Wicked·Defying Gravity·뮤지컬 해설·엘파바·글린다·스티븐 슈워츠·브로드웨이·김뮤지컬), 썸네일 자동 생성 미리보기 이미지 1(첫 프레임 WICKED 포스터 커버). 영문 자막 en.srt(5큐) 게시됨(2026. 12. 24.). 질문 댓글 등록(@김뮤지컬7 11:26 KST) — 고정 시도 시 전화번호 인증 팝업 문제로 일반 댓글로 유지(기존 채널 표준과 동일).",
+      "uploadNote": "v1(oGePcrbr45g) 공개 유지 중 — 2026-12-24 09:34 KST 게시, 조회 9·댓글 1. 2026-12-24 11:49 KST @김뮤지컬7(UCani8hP5B_zaeZqzGtCmaFA) Studio에서 v2(작품 중심 재제작) 공개 업로드 시도 — 업로드 대화상자 하단에 빨간 배너 '일일 업로드 한도 도달 — 일회성 인증을 통해 하루에 더 많은 동영상을 업로드하거나 24시간을 기다리세요. 인증하기'가 떠 브리프 지침대로 반복 시도·전화 인증 없이 즉시 중단. 업로드본·초안 미생성(Shorts 목록 10개 그대로, 새 항목 없음). v1은 아직 공개 그대로 — v2 공개 성공 확인 후에만 비공개 전환한다(영구 삭제 금지). v2 완성본: work/musical_shorts/ep05_wicked/short.mp4 (deliverables/kimmusical_ep05_v2/wicked_v2_short.mp4).",
       "deliverables": {
         "video": "work/musical_shorts/ep05_wicked/short.mp4",
         "coverCheck": "work/musical_shorts/ep05_wicked/cover_check.png",
@@ -1092,11 +1092,99 @@
           "summary": "검수본 v1 — 〈위키드〉 고유 전체 포스터 톤(딥 포레스트 블랙·에메랄드 그린·길디드 골드, 두 마녀 실루엣과 에메랄드 시티) · 제목 위 에센셜 메시지 '초록 피부 마녀를, 누가 악이라 불렀는가' · 1900 〈오즈의 마법사〉 → 1995 그레고리 매과이어 소설 → 2003 브로드웨이 거슈윈 극장(23년·9,000회 이상) → 'Defying Gravity'·'Popular' → 2026 브로드웨이 23년·런던 20년·영화 2편·한국 내한(2026.03.01 종료) → 에센셜 메시지 루프. 내레이션 1.2배속, BGM=브로드웨이 오케스트럴 오리지널 인스트루멘탈(-17.2dB), 자극적 단어 0건, 커버 공연 일시·장소 없음",
           "outcome": "검수 대기",
           "feedback": null
+        },
+        {
+          "version": "v2",
+          "at": "2026-12-24 11:48",
+          "durationSec": 28.833,
+          "summary": "v1 피드백 반영 작품 중심 재제작 — c4를 For Good·두 마녀의 우정과 선택으로 교체, 지난 공연·투어·종료 날짜 정보 제거(설명란·타임스탬프·영문 자막·제목·출처), 커버·톤·BGM -17.2dB·atempo 1.2·한 가지 표기·자극어 0건 유지",
+          "outcome": "업로드 차단 — 일일 업로드 한도 도달로 중단, 한도 해제 후 재시도 대기",
+          "feedback": null
         }
       ],
       "watchUrl": "https://www.youtube.com/watch?v=oGePcrbr45g",
       "channel": "김뮤지컬 @김뮤지컬7 (UCani8hP5B_zaeZqzGtCmaFA)",
-      "publishedAt": "2026-12-24T09:34:00+09:00"
+      "publishedAt": "2026-12-24T09:34:00+09:00",
+      "pendingV2": {
+        "version": "v2 (작품 중심 재제작)",
+        "status": "upload_blocked_retry",
+        "uploaded": false,
+        "uploadState": "upload_blocked_retry",
+        "preparedAt": "2026-12-24 11:48 KST",
+        "revisionNote": "v1 피드백(`위키드 이미지난 공연내용은 빼야지 작품그대로`) 반영 — c4를 For Good·두 마녀의 우정과 선택으로 교체, 지난 공연·투어·종료 날짜 정보 전면 제거. 커버·딥 포레스트/에메랄드/골드 톤·BGM -17.2dB·atempo 1.20·`한 가지` 표기·자극적 단어 0건 유지.",
+        "youtubeTitle": "초록 피부 마녀를 누가 악이라 불렀나 | 뮤지컬 위키드",
+        "youtubeTitleLength": 30,
+        "essentialMessage": "초록 피부 마녀를 누가 악이라 불렀는가",
+        "hashtags": [
+          "#뮤지컬위키드",
+          "#위키드",
+          "#Wicked",
+          "#DefyingGravity",
+          "#뮤지컬해설"
+        ],
+        "pinnedComment": "〈위키드〉에서 가장 좋아하는 순간은 어느 쪽인가요? ① 'Defying Gravity'의 비상 ② 'Popular'의 발랄한 멜로디 ③ 'For Good'의 우정",
+        "deliverables": {
+          "video": "work/musical_shorts/ep05_wicked/short.mp4",
+          "videoCopy": "deliverables/kimmusical_ep05_v2/wicked_v2_short.mp4",
+          "coverCheck": "work/musical_shorts/ep05_wicked/cover_check.png",
+          "storyboard": "work/musical_shorts/ep05_wicked/preview_storyboard.png",
+          "subtitlesEn": "work/musical_shorts/ep05_wicked/en.srt",
+          "meta": "work/musical_shorts/ep05_wicked/meta.json",
+          "topic": "work/musical_shorts/ep05_wicked/topic.json",
+          "buildScript": "work/musical_shorts/ep05_wicked/build_wicked.py",
+          "uploadPrep": "work/musical_shorts/ep05_wicked/_upload/",
+          "uploadRecord": "deliverables/kimmusical_ep05_v2/upload_record.json",
+          "v1Backup": "work/musical_shorts/ep05_wicked/_v1_backup/"
+        },
+        "spec": {
+          "durationSec": 28.833,
+          "width": 1080,
+          "height": 1920,
+          "fps": 30,
+          "videoCodec": "h264 High / yuv420p",
+          "audioCodec": "aac 48000Hz 2ch",
+          "narrationTempo": 1.2,
+          "bgmVsNarrationDb": -17.2,
+          "meanVolumeDb": -18.1,
+          "maxVolumeDb": -3.1,
+          "sizeBytes": 19815727,
+          "sha256_16": "bde51c3bd210eaa9",
+          "faststart": true
+        },
+        "checks": {
+          "durationInRange27to32": true,
+          "tempo": 1.2,
+          "bgmVsNarrationDb": -17.2,
+          "bannedWordsHits": 0,
+          "noOneGajiPhrasing": true,
+          "coverNoOldPosterDates": true,
+          "coverUnchangedFromV1": true,
+          "workFocusedNoPastTour": true,
+          "c4WorkFocused": true,
+          "englishAboveKoreanOnScreen": true,
+          "titleUnder35": true,
+          "hashtagsCount": 5,
+          "koreanPastTourRemoved": "내한·블루스퀘어·드림씨어터·계명·100만·2025·2026.03·런던·웨스트엔드·영화·13억 — 설명란·타임스탬프·영문자막·컷·커버에서 0건"
+        },
+        "uploadBlock": {
+          "at": "2026-12-24 11:49 KST",
+          "channel": "김뮤지컬 @김뮤지컬7 (UCani8hP5B_zaeZqzGtCmaFA)",
+          "banner": "일일 업로드 한도 도달 — 일회성 인증을 통해 하루에 더 많은 동영상을 업로드하거나 24시간을 기다리세요. 인증하기",
+          "action": "브리프 지침대로 즉시 중단 — 반복 시도 없음, 전화 인증 없음. 대화상자 닫음. 업로드본·초안 미생성(Shorts 목록 10개 그대로).",
+          "v1Visibility": "공개 유지 (v2 공개 성공 후에만 비공개 전환)",
+          "evidence": "deliverables/kimmusical_ep05_v2/screenshots/01_upload_daily_limit_banner-2026-12-24-114943.png",
+          "retryNote": "화면에 해제 시각 표시 없음. 유튜브 일일 한도는 태평양 자정(2026-12-25 00:00 PT = 2026-12-25 17:00 KST, 서머타임 아님) 리셋으로 알려져 있으나 미확인이므로 2026-12-24 16:00 KST 이후 또는 24시간 경과 후 재시도 판단 필요."
+        },
+        "reviewHistory": [
+          {
+            "version": "v2",
+            "at": "2026-12-24 11:48",
+            "durationSec": 28.833,
+            "summary": "v1 피드백 반영 작품 중심 재제작 — c4를 'FOR GOOD · 우정과 선택 / 서로를 바꿔 놓은 두 마녀의 우정'(두 마녀가 함께 서 있는 오리지널 아트, For Good 가사 인용)으로 교체. 타임스탬프·설명란(작품 깊이 읽기)·영문 자막·영문 설명·제목('초록 피부 마녀를 누가 악이라 불렀나 | 뮤지컬 위키드')·출처를 작품 자체 중심으로 다시 씀. 한국 내한·지난 투어·종료 날짜·영화 정보 전면 제거. 커버·톤·BGM(-17.2dB)·atempo 1.2·한 가지 표기·자극적 단어 0건 유지.",
+            "outcome": "업로드 차단 — 일일 업로드 한도 도달로 중단, 한도 해제 후 재시도 대기"
+          }
+        ]
+      }
     },
     {
       "ep": "EP.06",
