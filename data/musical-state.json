@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T04:32:00+09:00",
+  "updatedAt": "2026-12-24T11:27:15+09:00",
   "channel": {
     "id": "kim-musical",
     "name": "김뮤지컬",
@@ -564,7 +564,9 @@
   "status": {
     "chicago": "done",
     "kinky-boots": "done",
-    "lesmis": "done"
+    "lesmis": "done",
+    "wicked": "done",
+    "jekyll-hyde": "done"
   },
   "selectedMusical": null,
   "episodes": [
@@ -1007,20 +1009,20 @@
       "title": "위키드",
       "essentialMessage": "초록 피부 마녀를 누가 악이라 불렀는가",
       "youtubeTitle": "23년 브로드웨이 위키드 | 누가 악이라 불렀나",
-      "status": "ready_for_review",
+      "status": "done",
       "approval": {
-        "state": "pending",
-        "label": "검수 대기 · 검수본 v1",
-        "by": null,
-        "quote": null,
-        "at": null
+        "state": "approved",
+        "label": "업로드 지시 실행(브리프 승인 기준)",
+        "by": "Mk",
+        "quote": "브리프 확정 기준",
+        "at": "2026-12-24"
       },
       "finalVersion": "v1",
-      "uploaded": false,
-      "uploadState": "pending_review",
-      "videoId": null,
-      "youtubeUrl": null,
-      "uploadNote": "검수본 v1 — 유튜브 업로드 안 함(auto_upload: false). Mk 검수 승인 후 @김뮤지컬7 업로드 대기.",
+      "uploaded": true,
+      "uploadState": "published",
+      "videoId": "oGePcrbr45g",
+      "youtubeUrl": "https://youtube.com/shorts/oGePcrbr45g",
+      "uploadNote": "2026-12-24 09:34 KST v1 공개 게시 완료 — https://youtube.com/shorts/oGePcrbr45g (Studio 게시일 2026. 12. 24., 조회수 8·댓글 1 기준). 업로드 전 Shorts 목록에서 위키드·지킬앤하이드 중복 없음 확인(중복 정리 대상 없음). 제목 '23년 브로드웨이 위키드 | 누가 악이라 불렀나'(26자), 설명 2,391자(desc.txt와 FNV-1a 1677417460 일치 — 게시 후 편집 페이지 해시 확인), 카테고리 엔터테인먼트, 아동용 아니요, 유료 프로모션 아니요, AI 사용(변형 콘텐츠) 예, Shorts 리믹스 허용(동영상 및 오디오) ON, 퍼가기 ON, 동영상 언어 한국어, 댓글 켜짐/검토 기본/모든 사용자, 태그 10개(뮤지컬 위키드·위키드·Wicked·Defying Gravity·뮤지컬 해설·엘파바·글린다·스티븐 슈워츠·브로드웨이·김뮤지컬), 썸네일 자동 생성 미리보기 이미지 1(첫 프레임 WICKED 포스터 커버). 영문 자막 en.srt(5큐) 게시됨(2026. 12. 24.). 질문 댓글 등록(@김뮤지컬7 11:26 KST) — 고정 시도 시 전화번호 인증 팝업 문제로 일반 댓글로 유지(기존 채널 표준과 동일).",
       "deliverables": {
         "video": "work/musical_shorts/ep05_wicked/short.mp4",
         "coverCheck": "work/musical_shorts/ep05_wicked/cover_check.png",
@@ -1091,7 +1093,10 @@
           "outcome": "검수 대기",
           "feedback": null
         }
-      ]
+      ],
+      "watchUrl": "https://www.youtube.com/watch?v=oGePcrbr45g",
+      "channel": "김뮤지컬 @김뮤지컬7 (UCani8hP5B_zaeZqzGtCmaFA)",
+      "publishedAt": "2026-12-24T09:34:00+09:00"
     },
     {
       "ep": "EP.06",
@@ -1099,20 +1104,20 @@
       "title": "지킬 앤 하이드",
       "essentialMessage": "선과 악을 가르는 선 하나가 무너질 때, 남는 것은 누구인가",
       "youtubeTitle": "1,543회의 밤 | 지킬 앤 하이드 남는 건 누구인가",
-      "status": "ready_for_review",
+      "status": "done",
       "approval": {
-        "state": "pending",
-        "label": "검수 대기 · 검수본 v1",
-        "by": null,
-        "quote": null,
-        "at": null
+        "state": "approved",
+        "label": "업로드 지시 실행(브리프 승인 기준)",
+        "by": "Mk",
+        "quote": "브리프 확정 기준",
+        "at": "2026-12-24"
       },
       "finalVersion": "v1",
-      "uploaded": false,
-      "uploadState": "pending_review",
-      "videoId": null,
-      "youtubeUrl": null,
-      "uploadNote": "검수본 v1 — 유튜브 업로드 안 함(auto_upload: false). Mk 검수 승인 후 @김뮤지컬7 업로드 대기.",
+      "uploaded": true,
+      "uploadState": "published",
+      "videoId": "LB372sKv2N0",
+      "youtubeUrl": "https://youtube.com/shorts/LB372sKv2N0",
+      "uploadNote": "2026-12-24 11:02 KST v1 공개 게시 완료 — https://youtube.com/shorts/LB372sKv2N0 (Studio 게시일 2026. 12. 24., 조회수 6·댓글 1 기준). 업로드 전 Shorts 목록에서 위키드·지킬앤하이드 중복 없음 확인(중복 정리 대상 없음). 제목 '1,543회의 밤 | 지킬 앤 하이드 남는 건 누구인가'(30자), 설명 2,925자(desc.txt 원문 2,923자 대비 개행 공백 2자 차이 허용 — 핵심 내용·타임스탬프·출처·해시태그 전부 포함, FNV-1a 3110915508), 카테고리 엔터테인먼트, 아동용 아니요, 유료 프로모션 아니요, AI 사용(변형 콘텐츠) 예, Shorts 리믹스 허용(동영상 및 오디오) ON, 퍼가기 ON, 동영상 언어 한국어, 댓글 켜짐/검토 기본/모든 사용자, 태그 10개(뮤지컬 지킬앤하이드·지킬앤하이드·Jekyll and Hyde·This Is the Moment·뮤지컬 해설·프랭크 와일드혼·홍광호·브로드웨이·김뮤지컬 +1), 썸네일 자동 생성 미리보기 이미지 1(첫 프레임 JEKYLL & HYDE 포스터 커버). 영문 자막 en.srt(5큐) 게시됨(2026. 12. 24.). 질문 댓글 등록(@김뮤지컬7 11:22 KST) — 고정 시도 시 전화번호 인증 문제로 일반 댓글로 유지.",
       "deliverables": {
         "video": "work/musical_shorts/ep06_jekyll_hyde/short.mp4",
         "coverCheck": "work/musical_shorts/ep06_jekyll_hyde/cover_check.png",
@@ -1183,7 +1188,10 @@
           "outcome": "검수 대기",
           "feedback": null
         }
-      ]
+      ],
+      "watchUrl": "https://www.youtube.com/watch?v=LB372sKv2N0",
+      "channel": "김뮤지컬 @김뮤지컬7 (UCani8hP5B_zaeZqzGtCmaFA)",
+      "publishedAt": "2026-12-24T11:02:00+09:00"
     }
   ]
 }
