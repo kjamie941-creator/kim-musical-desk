@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T05:00:25+09:00",
+  "updatedAt": "2026-12-27T04:45:12+09:00",
   "channel": {
     "id": "kim-musical",
     "name": "김뮤지컬",
@@ -654,6 +654,146 @@
           "note": "원조 그랭구아르 브뤼노 펠르티에의 공식 채널 영상 (@BrunoPelletierOfficiel) — 메인 넘버 링크"
         }
       ]
+    },
+    {
+      "id": "rebecca",
+      "ep": "EP.10",
+      "source": "series",
+      "sourceLabel": "EP.10 제작 완료 · 2026-12-27 예약 업로드 (11:00)",
+      "category": "고딕 미스터리 · 로맨스",
+      "title": "레베카",
+      "originalTitle": "Rebecca",
+      "composer": "미하엘 쿤체 (극본·가사) · 실베스터 르베이 (음악) · 다프니 뒤 모리에 원작",
+      "posterAccent": "#B5122A",
+      "posterPalette": [
+        "#070C16",
+        "#0E1A2B",
+        "#1E3350",
+        "#6E88A6",
+        "#B5122A",
+        "#E23B4E",
+        "#C99A3E",
+        "#F1ECE2"
+      ],
+      "posterTone": "한밤의 바다 네이비·블랙 + 안개빛 슬레이트 블루 + 아이보리 달빛 + 단 하나의 크림슨 레드 — 안개 낀 절벽 위 저택 맨덜리, 붉은 실크 스카프와 장미, 새 안주인의 실루엣 (전체 포스터)",
+      "firstFrameIdea": "화면 전체가 한 장의 포스터 — 제목 위 에센셜 메시지 '없는 사람이 가장 크게 존재한다', 중앙 'REBECCA'(세리프, 크림슨 레드) + 레베카 · ICH HAB GETRÄUMT VON MANDERLEY + DAPHNE DU MAURIER · MICHAEL KUNZE · SYLVESTER LEVAY",
+      "hook": "없는 사람이 가장 크게 존재한다 — 사라진 그 이름이 맨덜리의 모든 문을 지배할 때.",
+      "summary": "다프니 뒤 모리에의 소설 《레베카》(1938)를 원작으로, 미하엘 쿤체가 극본·가사를 쓰고 실베스터 르베이가 음악을 맡은 고딕 뮤지컬. 코른월의 저택 맨덜리로 시집온 이름조차 없는 새 안주인 '나'는 떠난 뒤에도 집을 가득 채운 첫 안주인 '레베카'의 이름과 마주합니다. 댄버스 부인의 '레베카', 프롤로그와 피날레를 감싸는 '어젯밤 꿈속 맨덜리', 듀엣 '하루 또 하루'가 대표 넘버입니다.",
+      "whyNow": "2026-12-27 현재 공연 중 — 2026.11.24~2027.03.14 충무아트센터 대극장. 현재 시즌 정보만 반영하고 지난 시즌·이전 프로덕션·투어 정보는 넣지 않았습니다.",
+      "signatureNumbers": [
+        "레베카 (Rebecca)",
+        "어젯밤 꿈속 맨덜리 (Ich hab geträumt von Manderley)",
+        "하루 또 하루 (Hilf mir durch die Nacht)"
+      ],
+      "performance": {
+        "status": "공연 중",
+        "statusTone": "live",
+        "period": "2026.11.24 ~ 2027.03.14",
+        "venue": "충무아트센터 대극장",
+        "cast": "막심 드 윈터 김우형·테이·민우혁 / 댄버스 부인 신영숙·옥주현·이아름솔 / 나 이봄소리·이지수·유연정 / 잭 파벨 최민철·임정모",
+        "note": "170분(인터미션 20분) · 만 8세 이상 · VIP 18만~A 9만 원 · EMK뮤지컬컴퍼니 제작 · 댄버스 부인 신영숙 전 시즌 연속 출연"
+      },
+      "sources": [
+        {
+          "name": "Rebecca (Musical) — Wikipedia (de)",
+          "url": "https://de.wikipedia.org/wiki/Rebecca_(Musical)",
+          "note": "Musik Sylvester Levay, Buch·Liedtexte Michael Kunze, Vorlage Daphne du Maurier, Cornwall 1926/27, Songs 'Ich hab geträumt von Manderley'·'Rebecca'·'Gott, warum?'·'Hilf mir durch die Nacht'·'Jenseits der Nacht', Uraufführung 2006 Raimund Theater Wien"
+        },
+        {
+          "name": "레베카 (뮤지컬) — 한국어 Wikipedia",
+          "url": "https://ko.wikipedia.org/wiki/%EB%A0%88%EB%B2%A0%EC%B9%B4_(%EB%AE%A4%EC%A7%80%EC%BB%AC)",
+          "note": "대프니 듀모리에 동명 소설 원작, 미하엘 쿤체·실베스터 르베이, 《엘리자벳》 《모차르트!》 제작진, 줄거리 1926년 몬테카를로"
+        },
+        {
+          "name": "Musicallexikon — Rebecca [Wien] (uni-freiburg)",
+          "url": "https://uni-freiburg.de/musicallexikon/rebecca-wien/",
+          "note": "'Ich hab geträumt von Manderley'가 음악적 클레머, 타이틀송 'Rebecca' 세 번, 듀엣 'Hilf mir durch die Nacht' → 'Jenseits der Nacht'"
+        },
+        {
+          "name": "충무아트센터 — 뮤지컬 〈레베카〉 공연 정보",
+          "url": "https://www.caci.or.kr/product/ko/performance/2555",
+          "note": "2026.11.24~2027.03.14 · 충무아트센터 대극장 · 170분 · 만 8세 이상"
+        },
+        {
+          "name": "멜론 티켓 — 뮤지컬 〈레베카〉",
+          "url": "https://ticket.melon.com/performance/index.htm?prodId=213984",
+          "note": "2026 시즌 캐스팅: 막심 드 윈터 김우형·테이·민우혁 / 댄버스 부인 신영숙·옥주현·이아름솔 / 나 이봄소리·이지수·유연정"
+        },
+        {
+          "name": "EMK MUSICAL 공식 YouTube — 이아름솔 '레베카 ACT2 (Rebecca Lange Fassung)' MV",
+          "url": "https://www.youtube.com/watch?v=x6BqXIPMslI",
+          "note": "2026 시즌 뮤지컬 〈레베카〉 공식 뮤직비디오 · 게시 2026-09-23 · 3:26 · 메인 넘버 링크"
+        }
+      ]
+    },
+    {
+      "id": "mozart",
+      "ep": "EP.11",
+      "source": "series",
+      "sourceLabel": "EP.11 제작 완료 · 2026-12-27 예약 업로드 (21:00)",
+      "category": "클래식×록 · 천재",
+      "title": "모차르트!",
+      "originalTitle": "Mozart!",
+      "composer": "미하엘 쿤체 (극본·가사) · 실베스터 르베이 (음악)",
+      "posterAccent": "#C99A3E",
+      "posterPalette": [
+        "#0B0709",
+        "#2A0D15",
+        "#A81F2E",
+        "#C99A3E",
+        "#F0C96A",
+        "#F5EFE2"
+      ],
+      "posterTone": "블랙-버건디 어둠 + 로열 골드 + 촛불 아이보리 + 크림슨 레드 코트 — 금빛 촛불의 바로크 궁정 홀, 악보를 쓰는 크림슨 코트의 작곡가, 벽 위 금빛 어린 그림자 아마데, 황금별과 악보의 흐름 (전체 포스터)",
+      "firstFrameIdea": "화면 전체가 한 장의 포스터 — 제목 위 에센셜 메시지 '천재는 선물이 아니라 숙명이다', 중앙 'MOZART!'(세리프, 골드페일) + 모차르트! · GOLD VON DEN STERNEN + MICHAEL KUNZE · SYLVESTER LEVAY",
+      "hook": "천재는 선물이 아니라 숙명이다 — 빛나기 위해 태어난 사람도 자유를 향해 날아야 한다.",
+      "summary": "미하엘 쿤체가 극본·가사를 쓰고 실베스터 르베이가 음악을 맡은 클래식×록 뮤지컬. 잘츠부르크의 신동 볼프강 모차르트와 그의 재능을 상징하는 어린 분신 '아마데'를 중심으로, 아버지의 기대와 대주교의 권위에서 벗어나 자유를 찾으려는 한 천재의 내면을 그립니다. '황금별', '내 운명 피하고 싶어', '나는 나는 음악'이 대표 넘버입니다.",
+      "whyNow": "2026-12-27 기준 국내 공연 중 아님 — 지난 시즌·초연 연도·극장·캐스팅 정보 없이 작품 자체(신동과 분신 아마데·창작진·대표 넘버·에센셜 메시지)에만 집중했습니다.",
+      "signatureNumbers": [
+        "내 운명 피하고 싶어 (Wie wird man seinen Schatten los?)",
+        "황금별 (Gold von den Sternen)",
+        "나는 나는 음악 (Ich bin, ich bin Musik)"
+      ],
+      "performance": {
+        "status": "명작 아카이브 · 작품 집중",
+        "statusTone": "idle",
+        "period": "국내 공연 중 아님 (2026-12-27 기준)",
+        "venue": "—",
+        "cast": "—",
+        "note": "오스트리아 빈 초연 · 미하엘 쿤체 극본·가사 · 실베스터 르베이 음악 · 볼프강 모차르트(1756~1791) · 재능의 분신 아마데 · 클래식에 록을 섞은 음악"
+      },
+      "sources": [
+        {
+          "name": "연합뉴스 2026-11-25 「뮤지컬 '모차르트!' 8번째 시즌 내년 개막…박은태·김준수 출연」",
+          "url": "https://www.yna.co.kr/view/AKR20261125128500005",
+          "note": "1999년 빈 초연 · 미하엘 쿤체·실베스터 르베이 · 천재성과 자유 사이의 고뇌"
+        },
+        {
+          "name": "매일경제 2026-12-06 「록을 입은 모차르트 … 자유를 향한 열창」",
+          "url": "https://www.mk.co.kr/news/culture/12227175",
+          "note": "아버지 레오폴트와 콜로레도 대주교, 분신 아마데, 클래식에 록을 섞은 음악, 모차르트 원곡은 아마데 장면에만, 대표 넘버 '나는 나는 음악'·'황금별'"
+        },
+        {
+          "name": "이데일리 2026-11-25 「뮤지컬 '모차르트!' 캐스팅 공개」",
+          "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04050806645649328",
+          "note": "'나는 나는 음악'·'황금별'·'내 운명 피하고 싶어' 등 명곡, 라이브 오케스트라"
+        },
+        {
+          "name": "뉴스핌 2026-12-08 「'모차르트!', 박은태·규현 '내 운명 피하고 싶어' MV 공개」",
+          "url": "https://newspim.com/news/view/20261208000865",
+          "note": "'내 운명 피하고 싶어'는 1막의 마지막을 장식하는 대표 넘버, 아마데에게서 벗어날 수 없음을 깨닫고 자유와 운명을 고뇌"
+        },
+        {
+          "name": "OSEN 2020-06-11 「신영숙 '황금별' MV 공개」",
+          "url": "https://www.osen.co.kr/article/G1111371521",
+          "note": "'황금별'은 발트슈타텐 남작부인의 넘버, 모차르트에게 더 넓은 세상으로 나아갈 희망과 용기를 주는 곡"
+        },
+        {
+          "name": "EMK MUSICAL 공식 YouTube — 박은태 '내 운명 피하고 싶어(Wie wird man seinen Schatten los?)' MV",
+          "url": "https://www.youtube.com/watch?v=oyWq-C0pB2g",
+          "note": "공식 뮤직비디오 · 게시 2026-12-02 · 4:08 · 메인 넘버 링크"
+        }
+      ]
     }
   ],
   "customMusicals": [],
@@ -665,7 +805,9 @@
     "jekyll-hyde": "done",
     "hadestown": "done",
     "hamilton": "done",
-    "notre-dame-paris": "done"
+    "notre-dame-paris": "done",
+    "rebecca": "done",
+    "mozart": "done"
   },
   "selectedMusical": null,
   "episodes": [
@@ -1640,6 +1782,258 @@
           "durationSec": 30.733,
           "summary": "〈노트르담 드 파리〉 고유 전체 포스터 톤(한밤의 인디고·스테인드글라스 코발트 블루·크림슨 레드·웜 골드 장미창·콰지모도 실루엣) · 제목 위 에센셜 메시지 '대성당은 모든 것을 기억한다' · 빅토르 위고 1831 원작 → 플라몽동·코시안테의 노래로 잇는 프랑스 뮤지컬 → '대성당들의 시대' → 'Belle'의 세 목소리 → 에센셜 메시지 루프. 내레이션 1.2배속(atempo 1.20), BGM=웅장한 프렌치 뮤지컬 오케스트라 오리지널 인스트루멘탈(-17.0dB), 자극적 단어 0건, 지난 공연·투어·날짜·극장 문구 0건, 커버 연도·장소 없음. 30.733초, 23,454,124 B, sha256_16 94bf1c9e63524d72",
           "outcome": "예약됨 — 2026-12-26 21:00 KST 공개",
+          "feedback": null
+        }
+      ]
+    },
+    {
+      "ep": "EP.10",
+      "id": "rebecca",
+      "title": "레베카",
+      "essentialMessage": "없는 사람이 가장 크게 존재한다",
+      "youtubeTitle": "없는 사람이 가장 크게 존재한다 | 뮤지컬 레베카",
+      "status": "ready_for_review",
+      "approval": {
+        "state": "pending",
+        "label": "예약 업로드 대기 — 브라우저 네트워크 장애로 업로드 미완",
+        "by": null,
+        "quote": null,
+        "at": "2026-12-27"
+      },
+      "finalVersion": "v1 (자동 예약 업로드용)",
+      "uploaded": false,
+      "uploadState": "ready_for_upload",
+      "deliverables": {
+        "video": "work/musical_shorts/ep10_rebecca/short.mp4",
+        "coverCheck": "work/musical_shorts/ep10_rebecca/cover_check.png",
+        "storyboard": "work/musical_shorts/ep10_rebecca/preview_storyboard.png",
+        "subtitlesEn": "work/musical_shorts/ep10_rebecca/en.srt",
+        "meta": "work/musical_shorts/ep10_rebecca/meta.json",
+        "topic": "work/musical_shorts/ep10_rebecca/topic.json",
+        "buildScript": "work/musical_shorts/ep10_rebecca/build_notre_dame.py",
+        "uploadPrep": "work/musical_shorts/ep10_rebecca/_upload/"
+      },
+      "spec": {
+        "durationSec": 29.767,
+        "width": 1080,
+        "height": 1920,
+        "fps": 30,
+        "videoCodec": "h264 High / yuv420p",
+        "audioCodec": "aac 48000Hz 2ch",
+        "narrationTempo": 1.2,
+        "meanVolumeDb": -16.9,
+        "maxVolumeDb": -3.1,
+        "bgmVsNarrationDb": -17.0,
+        "sizeBytes": 20133561,
+        "sha256_16": "b462933b58b5903a",
+        "faststart": true
+      },
+      "hashtags": [
+        "#뮤지컬레베카",
+        "#레베카",
+        "#Rebecca",
+        "#Manderley",
+        "#뮤지컬해설"
+      ],
+      "pinnedComment": "〈레베카〉에서 가장 좋아하는 순간은 어느 쪽인가요? ① '레베카'의 댄버스 부인 ② '어젯밤 꿈속 맨덜리'의 프롤로그 ③ '하루 또 하루'의 듀엣",
+      "mainNumberComment": "🎵 〈레베카〉 대표 넘버 '레베카' 공식 영상 듣기\nhttps://www.youtube.com/watch?v=x6BqXIPMslI",
+      "mainNumber": {
+        "number": "레베카 (Rebecca)",
+        "url": "https://www.youtube.com/watch?v=x6BqXIPMslI",
+        "channel": "EMK MUSICAL (@emkmusical — 제작사 EMK뮤지컬컴퍼니 공식 채널)",
+        "duration": "3:26"
+      },
+      "checks": {
+        "resolution": "1080x1920",
+        "fps": "30/1",
+        "videoCodec": "h264 High / yuv420p",
+        "audioCodec": "aac 48000Hz 2ch",
+        "durationSec": 29.767,
+        "durationInRange27to32": true,
+        "faststart": true,
+        "tempo": 1.2,
+        "bgmVsNarrationDb": -17.0,
+        "bgmPresenceMinus16to18": true,
+        "meanVolumeDb": -16.9,
+        "maxVolumeDb": -3.1,
+        "noClippingOver0dB": true,
+        "titleUnder35": true,
+        "hashtagsCount": 5,
+        "bannedWordsScan": {
+          "scope": "대본·화면자막·커버·제목·설명란·고정댓글·타임스탬프·영문자막·메타 카피 전수",
+          "hits": 0,
+          "passed": true
+        },
+        "noOneGajiPhrasing": true,
+        "coverNoOldPosterDates": true,
+        "fullPosterCover": true,
+        "uniqueRebeccaTone": true,
+        "posterNotReused": true,
+        "englishAboveKoreanOnScreen": true,
+        "koreanPerformanceToday": "공연 중 — 2026.11.24~2027.03.14 충무아트센터 대극장 (2026-12-27 충무아트센터·멜론티켓 확인). 현재 시즌 정보만 반영, 지난 시즌·이전 프로덕션 정보 없음",
+        "workFocusedNoPastTour": true,
+        "pastPerformanceScan": {
+          "hits": 0,
+          "passed": true,
+          "terms": [
+            "2013",
+            "2014",
+            "2016",
+            "2017",
+            "2019",
+            "2021",
+            "2022",
+            "2023",
+            "2024",
+            "2025",
+            "블루스퀘어",
+            "삼성전자홀",
+            "내한",
+            "투어",
+            "종료",
+            "재연",
+            "초연",
+            "앙코르",
+            "누적",
+            "폐막"
+          ]
+        },
+        "mainNumberLink": "https://www.youtube.com/watch?v=x6BqXIPMslI"
+      },
+      "reviewHistory": [
+        {
+          "version": "v1",
+          "at": "2026-12-27 04:30",
+          "durationSec": 29.767,
+          "summary": "v1 — 원작(다프니 뒤 모리에 1938)·창작진(쿤체·르베이)·대표 넘버('레베카'·'어젯밤 꿈속 맨덜리')·에센셜 메시지 + 현재 시즌(2026.11.24~2027.03.14 충무아트센터 대극장) 정보만 반영. 지난 시즌·이전 프로덕션·투어 정보 없음. 2026-12-27 11:00 KST 공개 예약 업로드용.",
+          "outcome": "예약 업로드 대기 — 브라우저 네트워크(터널) 장애로 Studio 접속 불가",
+          "feedback": null
+        }
+      ]
+    },
+    {
+      "ep": "EP.11",
+      "id": "mozart",
+      "title": "모차르트!",
+      "essentialMessage": "천재는 선물이 아니라 숙명이다",
+      "youtubeTitle": "천재는 선물이 아니라 숙명이다 | 뮤지컬 모차르트!",
+      "status": "ready_for_review",
+      "approval": {
+        "state": "pending",
+        "label": "예약 업로드 대기 — 브라우저 네트워크 장애로 업로드 미완",
+        "by": null,
+        "quote": null,
+        "at": "2026-12-27"
+      },
+      "finalVersion": "v1 (자동 예약 업로드용)",
+      "uploaded": false,
+      "uploadState": "ready_for_upload",
+      "deliverables": {
+        "video": "work/musical_shorts/ep11_mozart/short.mp4",
+        "coverCheck": "work/musical_shorts/ep11_mozart/cover_check.png",
+        "storyboard": "work/musical_shorts/ep11_mozart/preview_storyboard.png",
+        "subtitlesEn": "work/musical_shorts/ep11_mozart/en.srt",
+        "meta": "work/musical_shorts/ep11_mozart/meta.json",
+        "topic": "work/musical_shorts/ep11_mozart/topic.json",
+        "buildScript": "work/musical_shorts/ep11_mozart/build_notre_dame.py",
+        "uploadPrep": "work/musical_shorts/ep11_mozart/_upload/"
+      },
+      "spec": {
+        "durationSec": 30.433,
+        "width": 1080,
+        "height": 1920,
+        "fps": 30,
+        "videoCodec": "h264 High / yuv420p",
+        "audioCodec": "aac 48000Hz 2ch",
+        "narrationTempo": 1.2,
+        "meanVolumeDb": -19.1,
+        "maxVolumeDb": -3.1,
+        "bgmVsNarrationDb": -17.0,
+        "sizeBytes": 24277927,
+        "sha256_16": "5959931bc0af7168",
+        "faststart": true
+      },
+      "hashtags": [
+        "#뮤지컬모차르트",
+        "#모차르트",
+        "#Mozart",
+        "#황금별",
+        "#뮤지컬해설"
+      ],
+      "pinnedComment": "〈모차르트!〉에서 가장 좋아하는 순간은 어느 쪽인가요? ① '황금별'의 날아오름 ② '내 운명 피하고 싶어'의 고뇌 ③ '나는 나는 음악'의 선언",
+      "mainNumberComment": "🎵 〈모차르트!〉 대표 넘버 '내 운명 피하고 싶어' 공식 영상 듣기\nhttps://www.youtube.com/watch?v=oyWq-C0pB2g",
+      "mainNumber": {
+        "number": "내 운명 피하고 싶어 (Wie wird man seinen Schatten los?)",
+        "url": "https://www.youtube.com/watch?v=oyWq-C0pB2g",
+        "channel": "EMK MUSICAL (@emkmusical — 제작사 EMK뮤지컬컴퍼니 공식 채널)",
+        "duration": "4:08"
+      },
+      "checks": {
+        "resolution": "1080x1920",
+        "fps": "30/1",
+        "videoCodec": "h264 High / yuv420p",
+        "audioCodec": "aac 48000Hz 2ch",
+        "durationSec": 30.433,
+        "durationInRange27to32": true,
+        "faststart": true,
+        "tempo": 1.2,
+        "bgmVsNarrationDb": -17.0,
+        "bgmPresenceMinus16to18": true,
+        "meanVolumeDb": -19.1,
+        "maxVolumeDb": -3.1,
+        "noClippingOver0dB": true,
+        "titleUnder35": true,
+        "hashtagsCount": 5,
+        "bannedWordsScan": {
+          "scope": "대본·화면자막·커버·제목·설명란·고정댓글·타임스탬프·영문자막·메타 카피 전수",
+          "hits": 0,
+          "passed": true
+        },
+        "noOneGajiPhrasing": true,
+        "coverNoOldPosterDates": true,
+        "fullPosterCover": true,
+        "uniqueMozartTone": true,
+        "posterNotReused": true,
+        "englishAboveKoreanOnScreen": true,
+        "koreanPerformanceToday": "없음 (2026-12-27 기준 — 국내 공연 중 아님, 지난 시즌·날짜·극장 정보 없이 작품 자체 집중)",
+        "workFocusedNoPastTour": true,
+        "pastPerformanceScan": {
+          "hits": 0,
+          "passed": true,
+          "terms": [
+            "내한",
+            "한국 초연",
+            "라이선스",
+            "투어",
+            "블루스퀘어",
+            "샤롯데",
+            "LG아트센터",
+            "세종문화",
+            "월터 커",
+            "개막",
+            "폐막",
+            "예매",
+            "티켓",
+            "공연 중",
+            "초연",
+            "재연",
+            "시즌",
+            "1998",
+            "2000",
+            "2007",
+            "팔레",
+            "Palais"
+          ]
+        },
+        "mainNumberLink": "https://www.youtube.com/watch?v=oyWq-C0pB2g"
+      },
+      "reviewHistory": [
+        {
+          "version": "v1",
+          "at": "2026-12-27 04:30",
+          "durationSec": 30.433,
+          "summary": "v1 — 지난 시즌·초연 연도·극장·캐스팅·티켓 정보 없이 작품 자체(신동과 아마데·창작진·대표 넘버 '황금별'·'내 운명 피하고 싶어'·에센셜 메시지)에만 집중. 2026-12-27 21:00 KST 공개 예약 업로드용.",
+          "outcome": "예약 업로드 대기 — 브라우저 네트워크(터널) 장애로 Studio 접속 불가",
           "feedback": null
         }
       ]
