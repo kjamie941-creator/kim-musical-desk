@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T04:45:12+09:00",
+  "updatedAt": "2026-12-27T14:15:00+09:00",
   "channel": {
     "id": "kim-musical",
     "name": "김뮤지컬",
@@ -659,7 +659,7 @@
       "id": "rebecca",
       "ep": "EP.10",
       "source": "series",
-      "sourceLabel": "EP.10 제작 완료 · 2026-12-27 예약 업로드 (11:00)",
+      "sourceLabel": "EP.10 제작 완료 · 예약 업로드 대기 (2026-12-27 일일 업로드 한도 차단)",
       "category": "고딕 미스터리 · 로맨스",
       "title": "레베카",
       "originalTitle": "Rebecca",
@@ -730,7 +730,7 @@
       "id": "mozart",
       "ep": "EP.11",
       "source": "series",
-      "sourceLabel": "EP.11 제작 완료 · 2026-12-27 예약 업로드 (21:00)",
+      "sourceLabel": "EP.11 제작 완료 · 예약 업로드 대기 (2026-12-27 일일 업로드 한도 차단)",
       "category": "클래식×록 · 천재",
       "title": "모차르트!",
       "originalTitle": "Mozart!",
@@ -1795,7 +1795,7 @@
       "status": "ready_for_review",
       "approval": {
         "state": "pending",
-        "label": "예약 업로드 대기 — 브라우저 네트워크 장애로 업로드 미완",
+        "label": "예약 업로드 대기 — 04:31 터널 장애 → 14:11 재시도도 일일 업로드 한도 도달로 차단(업로드 0건)",
         "by": null,
         "quote": null,
         "at": "2026-12-27"
@@ -1909,6 +1909,18 @@
           "outcome": "예약 업로드 대기 — 브라우저 네트워크(터널) 장애로 Studio 접속 불가",
           "feedback": null
         }
+      ],
+      "uploadAttempts": [
+        {
+          "at": "2026-12-27 04:31~04:55 KST",
+          "result": "blocked_browser_tunnel",
+          "detail": "net::ERR_TUNNEL_CONNECTION_FAILED — Studio 접속 불가"
+        },
+        {
+          "at": "2026-12-27 14:11 KST",
+          "result": "blocked_daily_upload_limit",
+          "detail": "터널 복구 확인 후 시도 — 업로드 대화상자에 「일일 업로드 한도 도달」 배너(인증하기 누르지 않고 닫음, 초안 없음). 같은 시각 무엇이든·なんでも 채널도 동일 배너."
+        }
       ]
     },
     {
@@ -1920,7 +1932,7 @@
       "status": "ready_for_review",
       "approval": {
         "state": "pending",
-        "label": "예약 업로드 대기 — 브라우저 네트워크 장애로 업로드 미완",
+        "label": "예약 업로드 대기 — 04:31 터널 장애 → 14:11 재시도도 일일 업로드 한도 도달로 차단(업로드 0건)",
         "by": null,
         "quote": null,
         "at": "2026-12-27"
@@ -2035,6 +2047,18 @@
           "summary": "v1 — 지난 시즌·초연 연도·극장·캐스팅·티켓 정보 없이 작품 자체(신동과 아마데·창작진·대표 넘버 '황금별'·'내 운명 피하고 싶어'·에센셜 메시지)에만 집중. 2026-12-27 21:00 KST 공개 예약 업로드용.",
           "outcome": "예약 업로드 대기 — 브라우저 네트워크(터널) 장애로 Studio 접속 불가",
           "feedback": null
+        }
+      ],
+      "uploadAttempts": [
+        {
+          "at": "2026-12-27 04:31~04:55 KST",
+          "result": "blocked_browser_tunnel",
+          "detail": "net::ERR_TUNNEL_CONNECTION_FAILED — Studio 접속 불가"
+        },
+        {
+          "at": "2026-12-27 14:11 KST",
+          "result": "blocked_daily_upload_limit",
+          "detail": "터널 복구 확인 후 시도 — 업로드 대화상자에 「일일 업로드 한도 도달」 배너(인증하기 누르지 않고 닫음, 초안 없음). 같은 시각 무엇이든·なんでも 채널도 동일 배너."
         }
       ]
     }
