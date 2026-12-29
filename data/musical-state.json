@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T04:22:00+09:00",
+  "updatedAt": "2026-12-30T08:50:00+09:00",
   "channel": {
     "id": "kim-musical",
     "name": "김뮤지컬",
@@ -1792,17 +1792,17 @@
       "title": "레베카",
       "essentialMessage": "없는 사람이 가장 크게 존재한다",
       "youtubeTitle": "없는 사람이 가장 크게 존재한다 | 뮤지컬 레베카",
-      "status": "ready_for_review",
+      "status": "done",
       "approval": {
-        "state": "pending",
-        "label": "예약 업로드 대기 — 12-27 04:31 터널 장애 → 12-27 14:11 · 12-28 04:21 재시도도 일일 업로드 한도 도달로 차단(업로드 0건)",
-        "by": null,
+        "state": "auto",
+        "label": "자동 예약 업로드 (12-24 자동화 전환 기준)",
+        "by": "system",
         "quote": null,
-        "at": "2026-12-27"
+        "at": "2026-12-30"
       },
-      "finalVersion": "v1 (자동 예약 업로드용)",
-      "uploaded": false,
-      "uploadState": "ready_for_upload",
+      "finalVersion": "v1 — 예약 공개 2026-12-30 14:00",
+      "uploaded": true,
+      "uploadState": "scheduled",
       "deliverables": {
         "video": "work/musical_shorts/ep10_rebecca/short.mp4",
         "coverCheck": "work/musical_shorts/ep10_rebecca/cover_check.png",
@@ -1906,7 +1906,7 @@
           "at": "2026-12-27 04:30",
           "durationSec": 29.767,
           "summary": "v1 — 원작(다프니 뒤 모리에 1938)·창작진(쿤체·르베이)·대표 넘버('레베카'·'어젯밤 꿈속 맨덜리')·에센셜 메시지 + 현재 시즌(2026.11.24~2027.03.14 충무아트센터 대극장) 정보만 반영. 지난 시즌·이전 프로덕션·투어 정보 없음. 2026-12-27 11:00 KST 공개 예약 업로드용.",
-          "outcome": "예약 업로드 대기 — 브라우저 네트워크(터널) 장애로 Studio 접속 불가",
+          "outcome": "예약됨 — 2026-12-30 14:00 KST 공개",
           "feedback": null
         }
       ],
@@ -1925,8 +1925,19 @@
           "at": "2026-12-28 04:20~04:21 KST",
           "result": "blocked_daily_upload_limit",
           "detail": "12-28 일일 루틴 — studio.youtube.com 채널 UCani8hP5B_zaeZqzGtCmaFA(김뮤지컬) 로드 확인, Shorts 탭 14편(최신 「다르게 태어난 게 잘못은 아니야 | 뮤지컬 위키드」 12-27 게시, 조회 231), 레베카·모차르트! 없음(중복 없음), 예약됨 0편. EP.10 short.mp4 첨부 직후 세부정보 대화상자 하단에 「일일 업로드 한도 도달 — 일회성 인증을 통해 하루에 더 많은 동영상을 업로드하거나 24시간을 기다리세요. [인증하기]」 배너 — 인증하기 누르지 않고 닫음. 초안 미생성(목록 14개 그대로). 브리프 지침대로 즉시 중단(EP.11 시도 안 함·전화 인증 안 함). 스크린샷 deliverables/kimmusical_2026-12-28/screenshots/01_ep10_daily_limit_banner_2026-12-28-0421.png"
+        },
+        {
+          "at": "2026-12-30 06:36~07:54 KST",
+          "result": "scheduled",
+          "detail": "일괄 업로드 재시도(handoff 📤-남은-7편-일괄-업로드-재시도-12-30-06-36)에서 예약 업로드 완료 — 공개 예약 2026-12-30 14:00 KST, videoId cG45espgqqk, 영문 자막 en.srt 게시."
         }
-      ]
+      ],
+      "videoId": "cG45espgqqk",
+      "youtubeUrl": "https://youtube.com/shorts/cG45espgqqk",
+      "watchUrl": "https://www.youtube.com/watch?v=cG45espgqqk",
+      "channel": "김뮤지컬 @김뮤지컬7 (UCani8hP5B_zaeZqzGtCmaFA)",
+      "scheduledPublishAt": "2026-12-30T14:00:00+09:00",
+      "uploadNote": "2026-12-30 06:36 KST 일괄 업로드 재시도(handoff 📤-남은-7편-일괄-업로드-재시도-12-30-06-36)에서 @김뮤지컬7 Studio에 예약 업로드 — 공개 예약 2026-12-30 14:00 KST. https://youtube.com/shorts/cG45espgqqk · videoId cG45espgqqk. 제목 '없는 사람이 가장 크게 존재한다 | 뮤지컬 레베카', 설명 2,335자, 카테고리 엔터테인먼트, 아동용 아니요, 유료 프로모션 아니요, AI 사용(변형 콘텐츠) 예, Shorts 리믹스 허용 ON, 동영상 언어 한국어, 태그 10개. 영문 자막 en.srt(5큐) 게시됨(2026. 12. 30.). 예약(비공개) 상태라 질문 댓글·메인 넘버 링크 댓글은 공개(14:00) 후 등록 필요."
     },
     {
       "ep": "EP.11",
@@ -1934,17 +1945,17 @@
       "title": "모차르트!",
       "essentialMessage": "천재는 선물이 아니라 숙명이다",
       "youtubeTitle": "천재는 선물이 아니라 숙명이다 | 뮤지컬 모차르트!",
-      "status": "ready_for_review",
+      "status": "done",
       "approval": {
-        "state": "pending",
-        "label": "예약 업로드 대기 — 12-27 04:31 터널 장애 → 12-27 14:11 · 12-28 04:21 재시도도 일일 업로드 한도 도달로 차단(업로드 0건)",
-        "by": null,
+        "state": "auto",
+        "label": "자동 예약 업로드 (12-24 자동화 전환 기준)",
+        "by": "system",
         "quote": null,
-        "at": "2026-12-27"
+        "at": "2026-12-30"
       },
-      "finalVersion": "v1 (자동 예약 업로드용)",
-      "uploaded": false,
-      "uploadState": "ready_for_upload",
+      "finalVersion": "v1 — 예약 공개 2026-12-30 21:00",
+      "uploaded": true,
+      "uploadState": "scheduled",
       "deliverables": {
         "video": "work/musical_shorts/ep11_mozart/short.mp4",
         "coverCheck": "work/musical_shorts/ep11_mozart/cover_check.png",
@@ -2050,7 +2061,7 @@
           "at": "2026-12-27 04:30",
           "durationSec": 30.433,
           "summary": "v1 — 지난 시즌·초연 연도·극장·캐스팅·티켓 정보 없이 작품 자체(신동과 아마데·창작진·대표 넘버 '황금별'·'내 운명 피하고 싶어'·에센셜 메시지)에만 집중. 2026-12-27 21:00 KST 공개 예약 업로드용.",
-          "outcome": "예약 업로드 대기 — 브라우저 네트워크(터널) 장애로 Studio 접속 불가",
+          "outcome": "예약됨 — 2026-12-30 21:00 KST 공개",
           "feedback": null
         }
       ],
@@ -2069,8 +2080,19 @@
           "at": "2026-12-28 04:20~04:21 KST",
           "result": "blocked_daily_upload_limit",
           "detail": "12-28 일일 루틴 — studio.youtube.com 채널 UCani8hP5B_zaeZqzGtCmaFA(김뮤지컬) 로드 확인, Shorts 탭 14편(최신 「다르게 태어난 게 잘못은 아니야 | 뮤지컬 위키드」 12-27 게시, 조회 231), 레베카·모차르트! 없음(중복 없음), 예약됨 0편. EP.10 short.mp4 첨부 직후 세부정보 대화상자 하단에 「일일 업로드 한도 도달 — 일회성 인증을 통해 하루에 더 많은 동영상을 업로드하거나 24시간을 기다리세요. [인증하기]」 배너 — 인증하기 누르지 않고 닫음. 초안 미생성(목록 14개 그대로). 브리프 지침대로 즉시 중단(EP.11 시도 안 함·전화 인증 안 함). 스크린샷 deliverables/kimmusical_2026-12-28/screenshots/01_ep10_daily_limit_banner_2026-12-28-0421.png"
+        },
+        {
+          "at": "2026-12-30 06:36~07:54 KST",
+          "result": "scheduled",
+          "detail": "일괄 업로드 재시도(handoff 📤-남은-7편-일괄-업로드-재시도-12-30-06-36)에서 예약 업로드 완료 — 공개 예약 2026-12-30 21:00 KST, videoId 9KPX5_MolBc, 영문 자막 en.srt 게시."
         }
-      ]
+      ],
+      "videoId": "9KPX5_MolBc",
+      "youtubeUrl": "https://youtube.com/shorts/9KPX5_MolBc",
+      "watchUrl": "https://www.youtube.com/watch?v=9KPX5_MolBc",
+      "channel": "김뮤지컬 @김뮤지컬7 (UCani8hP5B_zaeZqzGtCmaFA)",
+      "scheduledPublishAt": "2026-12-30T21:00:00+09:00",
+      "uploadNote": "2026-12-30 06:36 KST 일괄 업로드 재시도(handoff 📤-남은-7편-일괄-업로드-재시도-12-30-06-36)에서 @김뮤지컬7 Studio에 예약 업로드 — 공개 예약 2026-12-30 21:00 KST. https://youtube.com/shorts/9KPX5_MolBc · videoId 9KPX5_MolBc. 제목 '천재는 선물이 아니라 숙명이다 | 뮤지컬 모차르트!', 설명 2,126자, 카테고리 엔터테인먼트, 아동용 아니요, 유료 프로모션 아니요, AI 사용(변형 콘텐츠) 예, Shorts 리믹스 허용 ON, 동영상 언어 한국어, 태그 10개. 영문 자막 en.srt(5큐) 게시됨(2026. 12. 30.). 예약(비공개) 상태라 질문 댓글·메인 넘버 링크 댓글은 공개(21:00) 후 등록 필요."
     }
   ]
 }
