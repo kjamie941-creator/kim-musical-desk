@@ -1,2098 +1,2442 @@
 {
-  "version": 1,
-  "updatedAt": "2026-12-30T08:50:00+09:00",
-  "channel": {
-    "id": "kim-musical",
-    "name": "김뮤지컬",
-    "handle": "@김뮤지컬7",
-    "channelId": "UCani8hP5B_zaeZqzGtCmaFA",
-    "role": "뮤지컬·무대·음악 해설 쇼츠 연재 채널 (재지 톤 프로필·배너 '뮤지컬')"
+ "version": 1,
+ "updatedAt": "2026-12-31T04:55:00+09:00",
+ "channel": {
+  "id": "kim-musical",
+  "name": "김뮤지컬",
+  "handle": "@김뮤지컬7",
+  "channelId": "UCani8hP5B_zaeZqzGtCmaFA",
+  "role": "뮤지컬·무대·음악 해설 쇼츠 연재 채널 (재지 톤 프로필·배너 '뮤지컬')"
+ },
+ "mode": {
+  "key": "daily_2_auto_scheduled",
+  "label": "매일 2편 자동 예약 업로드 (11:00 / 21:00 KST)",
+  "auto_upload": true,
+  "schedule": "매일 04:20 KST — 2편 제작 → 11:00 / 21:00 KST 공개 예약 업로드",
+  "flow": [
+   {
+    "time": "04:20",
+    "icon": "🌙",
+    "title": "콘텐츠 구성·제작",
+    "desc": "작품 2편 선정 → 대본·포스터 톤 이미지·영상·영문 자막·메타 → 예약 업로드"
+   },
+   {
+    "time": "11:00",
+    "icon": "📤",
+    "title": "1편 공개",
+    "desc": "당일 11:00 KST 공개 예약 (공개 6시간 이상 전 업로드)"
+   },
+   {
+    "time": "21:00",
+    "icon": "📤",
+    "title": "2편 공개",
+    "desc": "당일 21:00 KST 공개 예약"
+   }
+  ],
+  "autoDeployNote": "2026-12-24 Mk 확정으로 검수 대기 모드에서 매일 2편 자동 예약 업로드로 전환 (auto_upload: true). 표준 템플릿(EP.04·EP.05·EP.06) 고정, 공연 중이 아닌 작품은 지난 공연 내용 제외·작품 자체 집중."
+ },
+ "productionStandards": [
+  {
+   "key": "poster-tone",
+   "icon": "🎨",
+   "label": "포스터 톤",
+   "value": "흑백 / 포인트 컬러",
+   "detail": "첫 화면(0.00~1.18초)은 해당 작품 공식 포스터의 감성·색감·타이포그래피를 살린 고대비 포스터 톤. 흑백 누아르 + 작품별 포인트 컬러 1색으로 구성하고 어그로성 색 박스는 금지합니다. 공식 포스터 도용·크롭 없이 오리지널 생성 이미지로 재현합니다."
   },
-  "mode": {
-    "key": "daily_2_auto_scheduled",
-    "label": "매일 2편 자동 예약 업로드 (11:00 / 21:00 KST)",
-    "auto_upload": true,
-    "schedule": "매일 04:20 KST — 2편 제작 → 11:00 / 21:00 KST 공개 예약 업로드",
-    "flow": [
-      {
-        "time": "04:20",
-        "icon": "🌙",
-        "title": "콘텐츠 구성·제작",
-        "desc": "작품 2편 선정 → 대본·포스터 톤 이미지·영상·영문 자막·메타 → 예약 업로드"
-      },
-      {
-        "time": "11:00",
-        "icon": "📤",
-        "title": "1편 공개",
-        "desc": "당일 11:00 KST 공개 예약 (공개 6시간 이상 전 업로드)"
-      },
-      {
-        "time": "21:00",
-        "icon": "📤",
-        "title": "2편 공개",
-        "desc": "당일 21:00 KST 공개 예약"
-      }
+  {
+   "key": "no-provocative",
+   "icon": "🚫",
+   "label": "자극적 단어 금지",
+   "value": "0건 전수 스캔",
+   "detail": "'살인', '거짓말' 같은 자극적·어그로성 단어는 대본·화면 자막·커버·제목·설명란·고정댓글·타임스탬프·영문 자막 전수 스캔 0건을 원칙으로 합니다."
+  },
+  {
+   "key": "tempo",
+   "icon": "⚡",
+   "label": "내레이션 1.2배속",
+   "value": "atempo 1.20 고정",
+   "detail": "전 채널 공통 표준인 1.2배속(atempo 1.20)을 고정 적용합니다. 27~32초 원형 루프 대본으로 마지막 문장이 첫 화면과 자연스럽게 이어지게 합니다."
+  },
+  {
+   "key": "number-style",
+   "icon": "✍️",
+   "label": "'한 가지' 표기",
+   "value": "\"1가지\" ✕ → \"한 가지\" ○",
+   "detail": "TTS가 '1가지'를 '일가지'로 오독하지 않도록 수량 표현은 '한 가지'·'두 가지'처럼 한글 표기를 사용합니다."
+  },
+  {
+   "key": "review-mode",
+   "icon": "🔎",
+   "label": "검수 후 배포",
+   "value": "auto_upload: false",
+   "detail": "매일 04:20 제작 → 오전 Mk 검수 → 승인 후 @김음악7 업로드. 자동배포로 전환하기 전까지 맨 앞의 '검수본'만 만듭니다."
+  },
+  {
+   "key": "format",
+   "icon": "📱",
+   "label": "쇼츠 규격",
+   "value": "1080×1920 · 30fps · H.264/AAC",
+   "detail": "세로형 풀스크린, +faststart, 27~32초. 음량은 평균 -18dB 안팎, 피크 0dB 미만으로 마스터링합니다."
+  },
+  {
+   "key": "metadata",
+   "icon": "🔍",
+   "label": "검색형 메타데이터",
+   "value": "타임스탬프 · 영문 자막 · 질문형 고정댓글",
+   "detail": "설명란에 검색어형 타임스탬프, 영문 자막(.srt), 1초 답변 가능한 질문형 고정댓글 1개, 핵심 해시태그 3~5개를 넣습니다. 제목은 35자 이내."
+  },
+  {
+   "key": "latest-info",
+   "icon": "📅",
+   "label": "최신 공연 정보",
+   "value": "제작 당일 기준 확인",
+   "detail": "제작 당일 기준으로 공연 기간·장소·캐스팅·기념 시즌을 공식 예매처와 공지에서 확인해 대본·메타에 반영합니다."
+  },
+  {
+   "key": "ai-disclosure",
+   "icon": "🤖",
+   "label": "AI 표시 · 설정",
+   "value": "AI 생성 표기 · 리믹스 허용 ON",
+   "detail": "화면과 설명란에 AI 생성 이미지·음성·음악 사용을 표기합니다. madeForKids false, 변형 콘텐츠 '예', 리믹스/샘플링 허용 ON."
+  }
+ ],
+ "curationNote": "2026-12-20 기준 확인한 공연·명작 맥락입니다. 공연 기간·캐스팅·예매 일정은 바뀔 수 있으므로 제작 당일 공식 예매처와 제작사 공지에서 다시 확인합니다.",
+ "musicals": [
+  {
+   "id": "chicago",
+   "ep": "EP.01",
+   "source": "series",
+   "sourceLabel": "EP.01 제작 완료",
+   "category": "재즈 · 풍자",
+   "title": "시카고",
+   "originalTitle": "Chicago",
+   "composer": "존 칸더 · 프레드 엡 · 밥 포시 (1975) · 모린 왓킨스 1926년 희곡 원작",
+   "posterAccent": "#E1121F",
+   "posterPalette": [
+    "#050506",
+    "#F5F5F5",
+    "#E1121F"
+   ],
+   "posterTone": "흑백 누아르 인물 패널 + 얇은 시카고 레드 구분선 + 글리터 레드 'CHICAGO' 타이포",
+   "firstFrameIdea": "1924년 시카고·금주법과 재즈의 시대 → '한 재판'을 고대비 세로 카피로",
+   "hook": "사실보다 화려한 쇼가 마음을 흔들 때, 우리는 무엇을 진실이라 믿는가.",
+   "summary": "1924년 시카고의 한 재판에서 출발해 1926년 모린 왓킨스의 희곡, 1975년 존 칸더·프레드 엡의 뮤지컬로 이어진 작품. 금주법 시대의 재즈 'All That Jazz'와 법정을 무대로 바꾼 'Razzle Dazzle'을 통해 언론·쇼·진실의 의미를 묻습니다.",
+   "whyNow": "1996년 브로드웨이 리바이벌 30주년이자 아이비가 한국인 최초로 브로드웨이 〈시카고〉 록시 하트 역에 오른 해. 2026.12.5~2027.3.14 LG아트센터 서울 LG SIGNATURE 홀 공연 중.",
+   "signatureNumbers": [
+    "All That Jazz",
+    "Razzle Dazzle",
+    "Cell Block Tango"
+   ],
+   "performance": {
+    "status": "공연 중",
+    "statusTone": "live",
+    "period": "2026.12.05 ~ 2027.03.14",
+    "venue": "LG아트센터 서울 LG SIGNATURE 홀",
+    "cast": "벨마 켈리 최정원·윤공주·린아 / 록시 하트 아이비·티파니 영·김수하 / 빌리 플린 박건형·에녹",
+    "note": "145분 · 만 14세 이상 · VIP·OP 17만~A 8만 원 · 3차 티켓 2026.12.16 오픈(조기예매 15% 할인 ~12.22)"
+   },
+   "sources": [
+    {
+     "name": "LG아트센터 서울 — 뮤지컬 〈시카고〉 공연 상세",
+     "url": "https://www.lgart.com/product/ko/performance/252983"
+    },
+    {
+     "name": "연합뉴스 2026-12-10 「‘시카고’ 개막…브로드웨이 데뷔한 아이비」",
+     "url": "https://www.yna.co.kr/view/AKR20261210187600005"
+    },
+    {
+     "name": "한겨레 2026-10-15 「조승우 복귀작부터 첫 내한 ‘해밀턴’까지…연말 뮤지컬 대작 ‘풍년’」",
+     "url": "https://www.hani.co.kr/arti/culture/music/1282554.html"
+    }
+   ]
+  },
+  {
+   "id": "kinky-boots",
+   "ep": "EP.02",
+   "source": "series",
+   "sourceLabel": "EP.02 검수 승인 · v3 공개 업로드 완료",
+   "category": "실화 · 브로드웨이 팝",
+   "title": "킹키부츠",
+   "originalTitle": "Kinky Boots",
+   "composer": "신디 로퍼 (음악·작사) · 하비 피어스타인 (극본) · 제리 미첼 (연출·안무)",
+   "posterAccent": "#E5122E",
+   "posterPalette": [
+    "#FFF9F4",
+    "#E5122E",
+    "#FF2D87",
+    "#FFC226"
+   ],
+   "posterTone": "화이트 스튜디오 + 레드 글리터 하이힐 롱부츠 + 팝 레드·핫핑크·스파클 골드 브로드웨이 팝",
+   "firstFrameIdea": "1999년 노샘프턴 구두 공장 실화 → 깨끗한 첫 화면 'KINKY BOOTS · 편견을 딛고 세상이 바뀔 때' (옛날 날짜 문구 없음)",
+   "hook": "남의 시선이 아닌 있는 그대로의 나 — 생각이 바뀌면 세상도 바뀐다.",
+   "summary": "1999년 영국 노샘프턴의 수제 구두 공장 W.J. Brooks 실화에서 출발해 2005년 영화, 2013년 브로드웨이 뮤지컬(토니상 6관왕)로 이어진 작품. 신디 로퍼의 글램 팝·디스코·소울과 'You change the world when you change your mind'(Just Be) 메시지를 담았습니다.",
+   "whyNow": "2026년 12월 현재 국내 공연은 없습니다. 7연(2025.12.17~2026.3.29 샤롯데씨어터)이 약 14만 관객을 모았고, 8연이 2027.11~2028.02 충무아트센터 대극장에서 예정입니다. 2026 런던 콜리시엄 리바이벌(3.17~7.11)과 중국 투어(2026.11~)가 진행 중입니다.",
+   "signatureNumbers": [
+    "Raise You Up / Just Be",
+    "Land of Lola",
+    "Everybody Say Yeah"
+   ],
+   "performance": {
+    "status": "명작 아카이브",
+    "statusTone": "idle",
+    "period": "국내 공연 없음 · 8연 2027.11~2028.02 예정",
+    "venue": "충무아트센터 대극장 (2027 8연 예정)",
+    "cast": "8연 캐스팅 미정",
+    "note": "7연 2025.12.17~2026.3.29 샤롯데씨어터 약 14만 관객 · 2026 런던 콜리시엄 리바이벌(3.17~7.11) · 중국 투어(2026.11~) · 실제 W.J. Brooks는 2000년 폐업, 뮤지컬은 각색"
+   },
+   "sources": [
+    {
+     "name": "Kinky Boots (musical) — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Kinky_Boots_(musical)"
+    },
+    {
+     "name": "Kinky Boots (film) — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Kinky_Boots_(film)"
+    },
+    {
+     "name": "BBC News 2013-06-18 — Kinky Boots inspiration comes out of the shadows",
+     "url": "https://www.bbc.co.uk/news/entertainment-arts-22940451"
+    },
+    {
+     "name": "Theatre Beijing — Broadway Original Musical Kinky Boots (2026-09-17)",
+     "url": "https://www.theatrebeijing.com/whats_on/drama/2026/broadway_original_musical_kinky_boots.html"
+    }
+   ]
+  },
+  {
+   "id": "phantom",
+   "ep": "EP.03",
+   "source": "rec",
+   "sourceLabel": "추천 · 개막 임박",
+   "category": "오페라 · 고딕 로맨스",
+   "title": "오페라의 유령",
+   "originalTitle": "The Phantom of the Opera",
+   "composer": "앤드루 로이드 웨버 · 찰스 하트 · 가스턴 르루 원작",
+   "posterAccent": "#C9A227",
+   "posterPalette": [
+    "#0B0B0C",
+    "#F5F1E6",
+    "#C9A227"
+   ],
+   "posterTone": "흑백 가면·촛대 실루엣 + 앤티크 골드 포인트 1색",
+   "firstFrameIdea": "가면과 촛대가 떠 있는 지하 호수 — '가면 뒤의 천재' 질문 카피",
+   "hook": "가면 뒤의 천재는 왜 사랑 대신 음악을 택했는가.",
+   "summary": "19세기 파리 오페라하우스 지하에 숨어 사는 '유령'과 그의 음악으로 성장하는 크리스틴, 그리고 라울의 이야기. 1톤 규모의 샹들리에와 지하 호수 무대, 'The Music of the Night'·'All I Ask of You'로 40년 넘게 사랑받은 대표작입니다.",
+   "whyNow": "세계 초연 40주년·한국 초연 25주년 스페셜 시즌. 2026.12.22 개막(프리뷰 12.18~20), 2027.2.28까지 블루스퀘어 우리은행홀. 팬텀 최재림·전동석·박강현 / 크리스틴 이해원·최선호 / 라울 송원근·김성식.",
+   "signatureNumbers": [
+    "The Phantom of the Opera",
+    "The Music of the Night",
+    "All I Ask of You"
+   ],
+   "performance": {
+    "status": "개막 임박 · 12.22",
+    "statusTone": "wait",
+    "period": "2026.12.22 ~ 2027.02.28 (프리뷰 12.18~20)",
+    "venue": "블루스퀘어 우리은행홀",
+    "cast": "유령 최재림·전동석·박강현 / 크리스틴 이해원·최선호 / 라울 송원근·김성식",
+    "note": "150분(인터미션 20분) · 만 8세 이상 · VIP 19만~A 9만 원 · 월 공연 없음"
+   },
+   "sources": [
+    {
+     "name": "뮤지컬 〈오페라의 유령〉 공식 홈페이지 — 공연 일정",
+     "url": "https://www.phantomoftheopera.co.kr/Tickets/TourList"
+    },
+    {
+     "name": "블루스퀘어 — 뮤지컬 〈오페라의 유령〉 공연 정보",
+     "url": "https://www.bluesquare.kr/pages/whatson/view.php?id=847"
+    },
+    {
+     "name": "국민일보 2026-11-27 「‘오페라의 유령’ ‘해밀턴’ ‘시카고’⋯ 대극장 뮤지컬 쏟아진다」",
+     "url": "https://www.kmib.co.kr/article/20261127500933"
+    }
+   ]
+  },
+  {
+   "id": "lesmis",
+   "ep": "EP.04",
+   "source": "series",
+   "sourceLabel": "EP.04 검수본 제작 완료 · 2026-12-22",
+   "category": "서사 · 혁명",
+   "title": "레미제라블",
+   "originalTitle": "Les Misérables",
+   "composer": "클로드-미셸 쇤베르크 · 알랭 부블릴 · 빅토르 위고 원작",
+   "posterAccent": "#8C1D18",
+   "posterPalette": [
+    "#0B0B0C",
+    "#EFE9DD",
+    "#8C1D18"
+   ],
+   "posterTone": "흑백 바리케이드 실루엣 + 깊은 혁명 레드 포인트 1색",
+   "firstFrameIdea": "어두운 거리 위 깃발과 촛불 — '용서와 선택' 질문 카피",
+   "hook": "용서받지 못한 과거도 한 사람의 선한 선택으로 바뀔 수 있는가.",
+   "summary": "빵 한 덩이를 위해 감옥에 갇힌 장발장이 주교의 용서를 만나 새 삶을 사는 이야기. 자베르와의 추격, 코제트·마리우스, 1832년 파리의 바리케이드까지 — 'I Dreamed a Dream'·'One Day More'·'Do You Hear the People Sing?'으로 이어지는 서사 뮤지컬의 정점입니다.",
+   "whyNow": "2024년 세 번째 시즌 이후 2028년 5~8월 네 번째 한국 시즌(블루스퀘어) 개막이 확정됐습니다(2026-11-02 발표). 지금 파리 테아트르 뒤 샤틀레에서는 프랑스어 프로덕션(2026.11.11~2027.1.10)이 공연 중입니다.",
+   "signatureNumbers": [
+    "I Dreamed a Dream",
+    "One Day More",
+    "Do You Hear the People Sing?"
+   ],
+   "performance": {
+    "status": "차기 시즌 예고 · 2028",
+    "statusTone": "wait",
+    "period": "2028.05 ~ 2028.08 (한국 4번째 시즌)",
+    "venue": "블루스퀘어 (서울)",
+    "cast": "주요 배역 공개 오디션 진행 중",
+    "note": "프랑스어 프로덕션: 테아트르 뒤 샤틀레 2026.11.11~2027.1.10 · 웨스트엔드 40년 넘게 장기 공연"
+   },
+   "sources": [
+    {
+     "name": "세계일보 2026-11-02 「뮤지컬 ‘레미제라블’, 2028년 5월 네 번째 시즌 개막」",
+     "url": "https://www.segye.com/newsView/20261102507987"
+    },
+    {
+     "name": "Théâtre du Châtelet — Les Misérables (2026.11.11~2027.1.10)",
+     "url": "https://www.chatelet.com/programmation/26-27/les-miserables-2026/"
+    }
+   ]
+  },
+  {
+   "id": "wicked",
+   "ep": "EP.05",
+   "source": "series",
+   "sourceLabel": "EP.05 v2 작품 중심 재제작 완료 · 업로드 일일 한도 차단 (v1 공개 유지)",
+   "category": "판타지 · 우정",
+   "title": "위키드",
+   "originalTitle": "Wicked",
+   "composer": "스티븐 슈워츠 (음악·가사) · 위니 홀즈만 (극본) · 그레고리 매과이어 1995년 소설 원작",
+   "posterAccent": "#2E8B57",
+   "posterPalette": [
+    "#07140F",
+    "#0E241B",
+    "#2E8B57",
+    "#D9A441",
+    "#F5CD78"
+   ],
+   "posterTone": "딥 포레스트 블랙·에메랄드 그린 + 길디드 골드 광선 + 검은 모자와 망토의 두 마녀 실루엣 + 에메랄드 시티 (전체 포스터)",
+   "firstFrameIdea": "화면 전체가 한 장의 포스터 — 제목 위 에센셜 메시지 '초록 피부 마녀를, 누가 악이라 불렀는가', 중앙 'WICKED' (WICK 골드 · ED 에메랄드)",
+   "hook": "초록 피부 마녀를 누가 악이라 불렀는가 — 선과 악은 타고나는 걸까, 이름 붙이는 쪽이 정하는 걸까.",
+   "summary": "초록 피부의 엘파바와 금발의 글린다, 《오즈의 마법사》 프리퀄. 1995년 그레고리 매과이어의 소설을 원작으로 스티븐 슈워츠가 음악·가사를, 위니 홀즈만이 극본을 써 2003년 브로드웨이 거슈윈 극장에 올랐습니다. 'Defying Gravity'·'Popular'·'For Good'으로 착한 아이와 나쁜 아이의 이름표가 누가 붙인 것인지 되묻습니다.",
+   "whyNow": "브로드웨이 2003년 개막 이후 23년·9,000회 이상(거슈윈 극장, 2026-12-18 기준), 웨스트엔드 아폴로 빅토리아 2006년 개막 20주년(2027.12.11까지 예매 연장, 2026-12-17 발표). 2024년 〈위키드〉 1부·2025년 2부 〈위키드: 포 굿〉 두 영화가 전 세계에서 개봉해 두 편 합계 약 13억 달러를 기록했습니다. 한국은 20주년 인터내셔널 투어 내한(서울 2025.07.12~10.26 → 부산 2025.11.13~2026.01.18 → 대구 2026.02.05~03.01)이 2026년 3월 1일 막을 내렸고, 2026년 12월 23일 현재 국내 공연·차기 일정은 없습니다.",
+   "signatureNumbers": [
+    "Defying Gravity",
+    "Popular",
+    "For Good"
+   ],
+   "performance": {
+    "status": "명작 아카이브 · 브로드웨이 23년",
+    "statusTone": "idle",
+    "period": "국내 공연 없음 · 내한 2025.07.12~2026.03.01 종료 · 브로드웨이 2003~현재 · 웨스트엔드 2006~현재",
+    "venue": "블루스퀘어 신한카드홀 → 드림씨어터(부산) → 계명아트센터(대구) · Gershwin Theatre(뉴욕) · Apollo Victoria Theatre(런던)",
+    "cast": "내한 캐스트: 엘파바 셰리든 아담스 / 글린다 코트니 몬스마 · 브로드웨이(2026-12): 엘파바 케리 르네 풀러 / 글린다 엠마 플린",
+    "note": "170분 · 만 8세 이상 · 2025.09.06 한국 누적 관객 100만 돌파 · 2004 토니상 3관왕(여우주연상·의상상·무대디자인상) · 2026.12 현재 국내 일정 없음"
+   },
+   "sources": [
+    {
+     "name": "뮤지컬 〈위키드〉 공식 홈페이지 — 공연 일정",
+     "url": "https://www.wickedthemusical.co.kr/Tickets/TourList"
+    },
+    {
+     "name": "From Broadway 2026-12-18 — Guide to Wicked on Broadway",
+     "url": "https://news.frombroadway.com/post/guide-to-wicked-on-broadway"
+    },
+    {
+     "name": "British Theatre 2026-12-17 — Wicked extends West End booking to December 2027",
+     "url": "https://www.britishtheatre.com/posts/wicked-extends-west-end-booking-december-2027"
+    },
+    {
+     "name": "이데일리 2025-09-08 — 뮤지컬 ‘위키드’ 누적 관객 100만 돌파",
+     "url": "https://www2.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02771606642298152"
+    },
+    {
+     "name": "Box Office Mojo — Wicked franchise (Worldwide)",
+     "url": "https://www.boxofficemojo.com/franchise/fr3661991685/?area=XWW"
+    },
+    {
+     "name": "musicalsofkorea.com — 현재 공연 중인 한국 뮤지컬 일정표 (2026-12-21 확인)",
+     "url": "https://www.musicalsofkorea.com/k-musical-timetable-current"
+    }
+   ]
+  },
+  {
+   "id": "jekyll-hyde",
+   "ep": "EP.06",
+   "source": "rec",
+   "sourceLabel": "EP.06 검수본 제작 완료 · 2026-12-24",
+   "category": "고딕 · 이중인격",
+   "title": "지킬 앤 하이드",
+   "originalTitle": "Jekyll & Hyde",
+   "composer": "프랭크 와일드혼 · 레슬리 브리커스 · R.L. 스티븐슨 원작",
+   "posterAccent": "#B72038",
+   "posterPalette": [
+    "#0A0708",
+    "#4A1220",
+    "#6E1B2E",
+    "#B72038",
+    "#EFE9DD"
+   ],
+   "posterTone": "딥 버건디·블랙의 빅토리아 고딕 + 크림슨 빛·아이보리 가스등 + 거울에 비친 두 실루엣의 대비",
+   "firstFrameIdea": "거울 앞 검은 테일코트 신사와 거울 속 크림슨 그림자 — '선과 악을 가르는 선 하나' 메시지 + 중앙 'JEKYLL & HYDE'",
+   "hook": "선과 악을 가르는 선 하나가 무너질 때, 남는 것은 누구인가.",
+   "summary": "자신의 이론을 사람에게 시험하려는 지킬 박사가 또 다른 자아 '하이드'로 갈라지는 이야기. '지금 이 순간(This Is the Moment)'과 '대결(Confrontation)'이 선과 악이 한 몸에 공존하는 인간의 얼굴을 보여줍니다. 1990년 휴스턴 앨리 시어터 세계 초연, 1997년 브로드웨이 플리머스 극장에서 1,543회 공연, 2004년 코엑스 오디토리움 한국 초연 이후 2024~25년 20주년 시즌까지 10번의 프로덕션.",
+   "whyNow": "국내 라이선스 뮤지컬은 2024~25년 20주년 시즌(블루스퀘어 신한카드홀 2024.11.29~2025.05.18)과 전국 11개 도시 투어(2025.05.26~08.31 천안 종료) 이후, 2026년 12월 24일 현재 국내 공연·다음 시즌 일정이 없습니다. 2026년에는 같은 원작의 연극 〈지킬앤하이드〉(게리 맥네어 각색, 링크더스페이스 2026.03.16~08.23)가 공연을 마쳤습니다.",
+   "signatureNumbers": [
+    "This Is the Moment",
+    "Confrontation",
+    "Take Me as I Am"
+   ],
+   "performance": {
+    "status": "명작 아카이브",
+    "statusTone": "idle",
+    "period": "국내 공연 없음 · 20주년 시즌 2024.11.29~2025.05.18 · 전국 투어 2025.05.26~08.31 종료 · 차기 시즌 미발표",
+    "venue": "블루스퀘어 신한카드홀(20주년) · 전국 11개 도시 · 브로드웨이 플리머스 극장(1997~2001)",
+    "cast": "20주년: 지킬/하이드 홍광호·신성록·최재림·전동석·김성철 / 루시 윤공주·선민·김환희·린아·아이비 / 엠마 조정은·최수진·손지수·이지혜",
+    "note": "170분(인터미션 20분) · 만 14세 이상 · 2004.07.24 코엑스 오디토리움 한국 초연 · 서울 약 33만·객석 점유율 95%·국내 누적 215만 · 2026.12 현재 국내 공연·차기 일정 없음"
+   },
+   "sources": [
+    {
+     "name": "Frank Wildhorn 공식 홈페이지 — Jekyll & Hyde",
+     "url": "https://www.frankwildhorn.com/musicaltheatreworksoffrankwildhorn/jekyll-and-hyde",
+     "note": "1990 휴스턴 앨리 시어터 세계 초연 · 1997.04.28 브로드웨이 플리머스 극장 개막 · 1,543회 · 토니상 4개 부문 후보"
+    },
+    {
+     "name": "Wikipedia — Jekyll & Hyde (musical)",
+     "url": "https://en.wikipedia.org/wiki/Jekyll_%26_Hyde_(musical)",
+     "note": "1990.05 앨리 시어터 초연, 1997 브로드웨이, 2001.01.07 폐막(1,543회), 2013 마퀴스 리바이벌(30회)"
+    },
+    {
+     "name": "IBDB — Jekyll & Hyde (Original Broadway, 1997)",
+     "url": "https://www.ibdb.com/broadway-production/jekyll-hyde-4750",
+     "note": "개막 1997.04.28 · 폐막 2001.01.07 · 1,543회 · 프리뷰 45회"
+    },
+    {
+     "name": "Playbill 1997-05-05 — The 1997 Tony Nominations",
+     "url": "https://playbill.com/article/the-1997-tony-nominations-com-329161",
+     "note": "토니상 4개 부문 후보(남우주연 로버트 쿠치올리·극본·의상·조명)"
+    },
+    {
+     "name": "오디컴퍼니 — 지킬앤하이드 20주년",
+     "url": "https://odmusical.com/production/view?ca_id=02&idx=185",
+     "note": "2024.11.29~2025.05.18 블루스퀘어 신한카드홀 · 10번째 프로덕션 · 캐스팅"
+    },
+    {
+     "name": "이데일리 2025-05-19 — 20주년 '지킬앤하이드', 서울 공연 대장정 마무리…33만 관객 동원",
+     "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01640006642170560",
+     "note": "서울 약 33만 관객 · 누적 215만 · 객석 점유율 95% · 2025.05.26 대구부터 전국 투어"
+    },
+    {
+     "name": "연합뉴스 2025-03-04 — 뮤지컬 '지킬앤하이드' 국내 누적 200만 관객 기록",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20250304142418757",
+     "note": "2025.03.02 누적 1,818회 · 200만 관객 돌파 · 2004년 초연"
+    },
+    {
+     "name": "더뮤지컬 2026-05-11 — 연극 <지킬앤하이드> 연장 공연 돌입",
+     "url": "https://www.themusical.co.kr/News/Detail?num=14685",
+     "note": "연극 〈지킬앤하이드〉 2026.06.12~08.23 연장 · 뮤지컬과 별개 작품"
+    },
+    {
+     "name": "korshort 2026-12-21 — 뮤지컬 지킬앤하이드 2027 기다리며 짚어본 매력",
+     "url": "https://modoo.io/content/247581",
+     "note": "2026.12 현재 2027년 공연·캐스팅 발표 없음 · 20주년 서울 2024.11.29~2025.05.18"
+    },
+    {
+     "name": "musicalsofkorea.com — 현재 공연 중인 한국 뮤지컬 일정표 (2026-12-24 확인)",
+     "url": "https://www.musicalsofkorea.com/ko/k-musical-timetable-current",
+     "note": "2026~2027 국내 주요 극장 라인업에 지킬 앤 하이드 없음 — 현재 공연 없음 확인"
+    }
+   ]
+  },
+  {
+   "id": "hadestown",
+   "ep": "EP.07",
+   "source": "series",
+   "sourceLabel": "EP.07 검수본 제작 완료 · 2026-12-21",
+   "category": "신화 · 포크 재즈",
+   "title": "하데스타운",
+   "originalTitle": "Hadestown",
+   "composer": "아나이스 미첼 (음악·가사·극본)",
+   "posterAccent": "#E8382F",
+   "posterPalette": [
+    "#07161E",
+    "#123D42",
+    "#D9A441",
+    "#F8EFDD",
+    "#E8382F"
+   ],
+   "posterTone": "딥 미드나이트 틸·에메랄드 어둠 + 앤티크 골드 아르데코 프레임 + 선홍빛 카네이션 한 송이 + 지하 호박빛 공장 도시 (전체 포스터)",
+   "firstFrameIdea": "화면 전체가 한 장의 포스터 — 제목 위 에센셜 메시지 '슬픈 노래지만, 우리는 다시 노래한다', 중앙 'HADESTOWN' (HADES 골드·TOWN 크림슨)",
+   "hook": "슬픈 노래지만, 우리는 다시 노래한다 — 돌아보지 못한 사랑, 그래도 이야기는 다시 시작된다.",
+   "summary": "아나이스 미첼이 음악·가사·극본을 쓰고 레이첼 채프킨이 연출한 뮤지컬. 오르페우스와 에우리디케, 하데스와 페르세포네 두 신화를 포크·재즈·블루스 음악과 1930년대 산업 지하 도시의 무대 이미지로 다시 씁니다. 'Road to Hell'·'Wait for Me'·'Way Down Hadestown'·'Epic III'가 사랑과 의심, 계절의 순환을 노래하고, '슬픈 노래지만 우리는 다시 노래한다'는 에센셜 메시지로 모든 세대가 다시 부르는 노래가 됩니다.",
+   "whyNow": "2021년 초연·2024년 재연(샤롯데씨어터) 이후 2026년 12월 21일 기준 국내 공연 일정은 없습니다. 2026년 7월 24일 브로드웨이 원년 캐스트 5인(리브 카니·안드레 드 쉴즈·앰버 그레이·에바 노블레자다·패트릭 페이지)이 출연한 실황 영화 〈Hadestown: The Musical〉이 북미에서 개봉해 첫 주말 1,020만 달러를 기록했고, 10월 13일 영국·아일랜드·호주·뉴질랜드에서도 공개됐습니다. 웨스트엔드 리릭 극장에서 2024년 2월 개막 이후 공연 중이고 브로드웨이 월터 커 극장에서도 계속 공연 중이며, 2027년 2월 19일 레스터 커브 극장에서 영국·아일랜드 투어가 시작됩니다(캐스팅 2026-12-09 발표).",
+   "signatureNumbers": [
+    "Wait for Me",
+    "Way Down Hadestown",
+    "Epic III"
+   ],
+   "performance": {
+    "status": "명작 아카이브 · 2026 실황 영화",
+    "statusTone": "idle",
+    "period": "국내 2021.09.07~2022.02.27 초연 · 2024.07.12~10.06 재연 · 2026.12.21 현재 국내 공연 없음",
+    "venue": "LG아트센터(초연) · 샤롯데씨어터(재연) · Lyric Theatre(런던) · Walter Kerr Theatre(뉴욕)",
+    "cast": "오리지널 브로드웨이: 리브 카니·안드레 드 쉴즈·앰버 그레이·에바 노블레자다·패트릭 페이지 / 한국 초연: 조형균·박강현·시우민(오르페우스), 김환희·김수하(에우리디케) / 2024 재연: 최정원(한국 최초 여성 헤르메스)",
+    "note": "2019 브로드웨이 토니상 8관왕(작품상·음악상 포함) · 2020 그래미 최고 뮤지컬 앨범상 · 2021 한국 초연 제6회 한국뮤지컬어워즈 대상·남자주연상(박강현)·여자조연상(김선영) 3관왕"
+   },
+   "sources": [
+    {
+     "name": "Wikipedia — Hadestown (musical)",
+     "url": "https://en.wikipedia.org/wiki/Hadestown_(musical)"
+    },
+    {
+     "name": "Bleecker Street — Hadestown: The Musical",
+     "url": "https://bleeckerstreetmedia.com/hadestown-the-musical"
+    },
+    {
+     "name": "The Hollywood Reporter 2026-07-23 — Hadestown Live Capture Film Set To Hit Theaters",
+     "url": "https://www.hollywoodreporter.com/movies/movie-features/hadestown-film-theaters-1236655094/"
+    },
+    {
+     "name": "Playbill 2026-08-14 — Hadestown Film Sets U.K. Release Date",
+     "url": "https://playbill.com/article/hadestown-film-with-original-broadway-leads-sets-u-k-release-date-watch-the-trailer"
+    },
+    {
+     "name": "BroadwayWorld 2026-12-09 — Cast Set For HADESTOWN UK and Ireland Tour",
+     "url": "https://www.broadwayworld.com/westend/article/Cast-and-Creative-Team-Set-For-HADESTOWN-UK-and-Ireland-Tour-20261209"
+    },
+    {
+     "name": "London Theatre 2026-01-26 — Hadestown reveals new West End cast",
+     "url": "https://www.londontheatre.co.uk/theatre-news/news/hadestown-reveals-new-west-end-cast"
+    },
+    {
+     "name": "연합뉴스 2022-01-10 — 제6회 한국뮤지컬어워즈 대상에 '하데스타운'",
+     "url": "https://www.yna.co.kr/view/AKR20220110157700005"
+    },
+    {
+     "name": "musicalsofkorea.com — 현재 공연 중인 한국 뮤지컬 일정표 (2026-12-21)",
+     "url": "https://www.musicalsofkorea.com/ko/k-musical-timetable-current"
+    }
+   ]
+  },
+  {
+   "id": "hamilton",
+   "ep": "EP.08",
+   "source": "series",
+   "sourceLabel": "EP.08 검수본 제작 완료 · 2026-12-25 (Mk 최우선 지정)",
+   "category": "힙합 · 역사",
+   "title": "해밀턴",
+   "originalTitle": "Hamilton",
+   "composer": "린마누엘 미란다 (극본·음악·가사) · 론 처나우 평전 원작",
+   "posterAccent": "#CDA44A",
+   "posterPalette": [
+    "#0B0A09",
+    "#1E1A16",
+    "#CDA44A",
+    "#F0CD78",
+    "#F5ECD6"
+   ],
+   "posterTone": "차콜 블랙·빈티지 파치먼트 바탕 + 텍스처 살아 있는 거대한 황금 별 + 별의 윗점 자리에 한 팔을 하늘로 치켜든 18세기 프록코트 실루엣 + 18세기 뉴욕 항구 스카이라인 + 호박빛 새벽 광채 (전체 포스터)",
+   "firstFrameIdea": "화면 전체가 한 장의 포스터 — 제목 위 에센셜 메시지 '누가 당신의 이야기를 들려줄 것인가', 중앙 'HAMILTON' (세리프, HAMIL 파치먼트골드 · TON 웜 골드)",
+   "hook": "누가 당신의 이야기를 들려줄 것인가 — 기회를 붙잡는 야망과 오늘의 선택이 남는 이야기를 만든다.",
+   "summary": "린마누엘 미란다가 극본·음악·가사를 쓰고 론 처나우의 평전 《알렉산더 해밀턴》을 원작으로 만든 뮤지컬. 카리브해의 고아 소년이 뉴욕에 닿아 글과 말로 운명을 다시 쓰고, 워싱턴의 부관과 초대 재무장관을 거치며 《연방주의자 논고》를 남기기까지의 일생을 힙합·R&B·재즈·브로드웨이 사운드로 풀어냅니다. 'My Shot'·'The Room Where It Happens'·'History Has Its Eyes on You'·'Who Lives, Who Dies, Who Tells Your Story'가 야망과 선택, 그리고 이야기의 주인을 묻습니다.",
+   "whyNow": "Mk가 2026-12-24 최우선 지정한 차기 작품. 2026-12-25 기준 국내 공연 일정이 확인되지 않아 지난 공연·날짜·극장 정보 없이 작품 자체에만 집중했습니다. 로컬 검수본 제작(업로드·예약·Studio 접속 없음).",
+   "signatureNumbers": [
+    "My Shot",
+    "The Room Where It Happens",
+    "History Has Its Eyes on You",
+    "Who Lives, Who Dies, Who Tells Your Story"
+   ],
+   "performance": {
+    "status": "명작 아카이브 · 작품 집중",
+    "statusTone": "idle",
+    "period": "국내 공연 일정 없음 (2026-12-25 기준)",
+    "venue": "—",
+    "cast": "—",
+    "note": "브로드웨이 초연 · 토니상 16개 부문 후보·11관왕(작품상 포함) · 2016 퓰리처 드라마상 · 그래미 최우수 뮤지컬 앨범상 · 'America then, told by America now'"
+   },
+   "sources": [
+    {
+     "name": "Hamilton (musical) — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Hamilton_(musical)",
+     "note": "린마누엘 미란다 극본·음악·가사, 론 처나우 평전 원작, 힙합·R&B·팝·소울, 토니상 16개 부문 후보·11관왕, 2016 퓰리처 드라마상, 'America then, told by America now', 악기 편성(키보드 2·베이스·기타·드럼·퍼커션·바이올린 3·첼로)"
+    },
+    {
+     "name": "V&A Collections — Hamilton poster (SpotCo, 2015)",
+     "url": "https://collections.vam.ac.uk/item/O1500014/hamilton-poster-spotco/",
+     "note": "검은 별 + 골드 배경 + 별의 윗점 자리에 한 팔을 올린 실루엣 — 톤 참고용"
+    },
+    {
+     "name": "Natasha Visosky — Hamilton: Superstar, A Semiotic Poster Analysis (Medium, 2020-11-19)",
+     "url": "https://natashavisosky.medium.com/hamilton-superstar-a-semiotic-poster-analysis-b5a021bcbf93",
+     "note": "18세기 오버코트·부츠 실루엣, 금빛 단추 세 개, 한 팔을 위로 가리키는 자세, 'AN AMERICAN MUSICAL' 태그라인 — 톤 참고용"
+    },
+    {
+     "name": "Salon 2015-11-27 — The man behind the Hamilton sound (Alex Lacamoire 인터뷰)",
+     "url": "https://www.salon.com/2015/11/27/the_man_behind_the_hamilton_sound_hidden_beatles_references_the_hip_hop_horse_sample_and_why_if_its_all_computerized_theres_no_heart_to_it/",
+     "note": "팝 리듬 섹션(드럼·퍼커션·기타·베이스·키보드 2) + 현악 4중주(바이올린 3·첼로) 편성"
+    },
+    {
+     "name": "Disney+ Press — Hamilton media kit",
+     "url": "https://press.disneyplus.com/media-kits/hamilton",
+     "note": "극본·음악·가사 린마누엘 미란다, 연출 토마스 케일, 원작 론 처나우, 11개 토니상·그래미·퓰리처상 수상"
+    },
+    {
+     "name": "SongBPM — My Shot (Lin-Manuel Miranda)",
+     "url": "https://songbpm.com/@lin-manuel-miranda/my-shot",
+     "note": "180 BPM(하프타임 90 BPM), A♭ 장조 — BGM 템포 참고"
+    }
+   ]
+  },
+  {
+   "id": "notre-dame-paris",
+   "ep": "EP.09",
+   "source": "series",
+   "sourceLabel": "EP.09 제작 완료 · 2026-12-26 예약 업로드 (21:00)",
+   "category": "프랑스 뮤지컬 · 운명",
+   "title": "노트르담 드 파리",
+   "originalTitle": "Notre-Dame de Paris",
+   "composer": "뤼크 플라몽동 (극본·가사) · 리샤르 코시안테 (음악) · 빅토르 위고 원작",
+   "posterAccent": "#2C4C7C",
+   "posterPalette": [
+    "#060C18",
+    "#101830",
+    "#2C4C7C",
+    "#568CD6",
+    "#C8303E",
+    "#F4CE78",
+    "#F3EEE4"
+   ],
+   "posterTone": "한밤의 인디고·네이비 밤하늘 + 고딕 대성당 쌍둥이 종탑·장미창·첨탑 + 스테인드글라스 코발트 블루·크림슨 레드·웜 골드 빛 + 종탑 난간의 콰지모도 검은 실루엣 + 은빛 달빛 (전체 포스터)",
+   "firstFrameIdea": "화면 전체가 한 장의 포스터 — 제목 위 에센셜 메시지 '대성당은 모든 것을 기억한다', 중앙 'NOTRE-DAME / DE PARIS'(세리프, 골드페일·웜골드) + 노트르담 드 파리 · LE TEMPS DES CATHÉDRALES",
+   "hook": "대성당은 모든 것을 기억한다 — 돌로 지은 성당이 지켜본 사랑과 운명, 그리고 오래 노래가 되는 이야기.",
+   "summary": "빅토르 위고의 소설 《노트르담 드 파리》를 원작으로, 뤼크 플라몽동이 극본·가사를 쓰고 리샤르 코시안테가 음악을 맡은 프랑스 뮤지컬. 1482년 파리 대성당을 무대로 종지기 콰지모도와 에스메랄다, 프롤로, 페뷔스의 운명을 대사 없이 노래로만 잇는 '쓰루 송' 형식으로 그립니다. '대성당들의 시대(Le Temps des cathédrales)'·'Belle'·'Vivre'·'Danse mon Esmeralda'가 대표 넘버입니다.",
+   "whyNow": "2026-12-26 기준 국내 공연 중 아님 — 2027년 3~5월 한국어 라이선스 공연이 예고되어 있으나(제작사 공식 발표 확인 대기), 지난 공연·투어·날짜·극장 정보 없이 작품 자체(원작·서사·인물·대표 넘버·에센셜 메시지)에만 집중해 제작했습니다.",
+   "signatureNumbers": [
+    "Le Temps des cathédrales",
+    "Belle",
+    "Vivre",
+    "Danse mon Esmeralda"
+   ],
+   "performance": {
+    "status": "명작 아카이브 · 작품 집중",
+    "statusTone": "idle",
+    "period": "국내 공연 중 아님 (2026-12-26 기준) · 2027.03~05 한국어 라이선스 예고",
+    "venue": "블루스퀘어 우리은행홀 (2027 예고 · 공식 발표 확인 대기)",
+    "cast": "미발표",
+    "note": "빅토르 위고 1831년 소설 《노트르담 드 파리》 원작 · 뤼크 플라몽동 극본·가사 · 리샤르 코시안테 음악 · 질 마외 연출 · 1482년 파리"
+   },
+   "sources": [
+    {
+     "name": "Notre-Dame de Paris (musical) — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris_(musical)",
+     "note": "sung-through French musical, 1482년 파리, 그랭구아르가 'Le temps des cathédrales'로 무대를 열고 인간이 대성당을 지으며 역사를 썼다고 노래, 벽의 헬라어 'Ananké(운명)', 'Belle'=콰지모도·프롤로·페뷔스 삼중창, 'Ma maison c'est ta maison', 'Danse mon Esmeralda'"
+    },
+    {
+     "name": "Notre-Dame de Paris (comédie musicale) — Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Notre-Dame_de_Paris_(com%C3%A9die_musicale)",
+     "note": "Livret·Paroles Luc Plamondon, Musique Richard Cocciante, mise en scène Gilles Maheu, personnages Quasimodo·Esmeralda·Frollo·Phœbus·Fleur-de-Lys·Gringoire·Clopin, chansons 'Le Temps des cathédrales'·'Belle'·'Vivre'·'Danse mon Esmeralda'·'Lune'·'Fatalité'"
+    },
+    {
+     "name": "Notre-Dame de Paris — 공식 홈페이지 · Historique",
+     "url": "https://www.notredamedeparislespectacle.com/historique",
+     "note": "빅토르 위고 소설 원작, 뤼크 플라몽동·리샤르 코시안테, '가장 유명한 프랑스 뮤지컬'"
+    },
+    {
+     "name": "Savoirs Québec — Notre-Dame de Paris, comédie musicale",
+     "url": "https://savoirs.quebec/musique/notre-dame-de-paris-comedie-musicale",
+     "note": "빅토르 위고 소설 1831년 발표, 배경은 중세 말 파리, 그랭구아르 나레이터·오프닝 'Le temps des cathédrales', 'Belle' 삼중창, 'Vivre' 에스메랄다, 'Danse mon Esmeralda' 피날레"
+    },
+    {
+     "name": "V&A Collections — Poster, Notre-Dame de Paris (Dewynters)",
+     "url": "https://collections.vam.ac.uk/item/O64260/",
+     "note": "Notre-Dame 정면 파사드 + 빛나는 장미창 + Quasimodo 실루엣 — 톤 참고용"
+    },
+    {
+     "name": "Bruno Pelletier 공식 YouTube 채널 — Notre Dame de Paris Le Temps des Cathédrales",
+     "url": "https://www.youtube.com/watch?v=dSa0Z0Yd0J0",
+     "note": "원조 그랭구아르 브뤼노 펠르티에의 공식 채널 영상 (@BrunoPelletierOfficiel) — 메인 넘버 링크"
+    }
+   ]
+  },
+  {
+   "id": "rebecca",
+   "ep": "EP.10",
+   "source": "series",
+   "sourceLabel": "EP.10 제작 완료 · 예약 업로드 대기 (2026-12-27 일일 업로드 한도 차단)",
+   "category": "고딕 미스터리 · 로맨스",
+   "title": "레베카",
+   "originalTitle": "Rebecca",
+   "composer": "미하엘 쿤체 (극본·가사) · 실베스터 르베이 (음악) · 다프니 뒤 모리에 원작",
+   "posterAccent": "#B5122A",
+   "posterPalette": [
+    "#070C16",
+    "#0E1A2B",
+    "#1E3350",
+    "#6E88A6",
+    "#B5122A",
+    "#E23B4E",
+    "#C99A3E",
+    "#F1ECE2"
+   ],
+   "posterTone": "한밤의 바다 네이비·블랙 + 안개빛 슬레이트 블루 + 아이보리 달빛 + 단 하나의 크림슨 레드 — 안개 낀 절벽 위 저택 맨덜리, 붉은 실크 스카프와 장미, 새 안주인의 실루엣 (전체 포스터)",
+   "firstFrameIdea": "화면 전체가 한 장의 포스터 — 제목 위 에센셜 메시지 '없는 사람이 가장 크게 존재한다', 중앙 'REBECCA'(세리프, 크림슨 레드) + 레베카 · ICH HAB GETRÄUMT VON MANDERLEY + DAPHNE DU MAURIER · MICHAEL KUNZE · SYLVESTER LEVAY",
+   "hook": "없는 사람이 가장 크게 존재한다 — 사라진 그 이름이 맨덜리의 모든 문을 지배할 때.",
+   "summary": "다프니 뒤 모리에의 소설 《레베카》(1938)를 원작으로, 미하엘 쿤체가 극본·가사를 쓰고 실베스터 르베이가 음악을 맡은 고딕 뮤지컬. 코른월의 저택 맨덜리로 시집온 이름조차 없는 새 안주인 '나'는 떠난 뒤에도 집을 가득 채운 첫 안주인 '레베카'의 이름과 마주합니다. 댄버스 부인의 '레베카', 프롤로그와 피날레를 감싸는 '어젯밤 꿈속 맨덜리', 듀엣 '하루 또 하루'가 대표 넘버입니다.",
+   "whyNow": "2026-12-27 현재 공연 중 — 2026.11.24~2027.03.14 충무아트센터 대극장. 현재 시즌 정보만 반영하고 지난 시즌·이전 프로덕션·투어 정보는 넣지 않았습니다.",
+   "signatureNumbers": [
+    "레베카 (Rebecca)",
+    "어젯밤 꿈속 맨덜리 (Ich hab geträumt von Manderley)",
+    "하루 또 하루 (Hilf mir durch die Nacht)"
+   ],
+   "performance": {
+    "status": "공연 중",
+    "statusTone": "live",
+    "period": "2026.11.24 ~ 2027.03.14",
+    "venue": "충무아트센터 대극장",
+    "cast": "막심 드 윈터 김우형·테이·민우혁 / 댄버스 부인 신영숙·옥주현·이아름솔 / 나 이봄소리·이지수·유연정 / 잭 파벨 최민철·임정모",
+    "note": "170분(인터미션 20분) · 만 8세 이상 · VIP 18만~A 9만 원 · EMK뮤지컬컴퍼니 제작 · 댄버스 부인 신영숙 전 시즌 연속 출연"
+   },
+   "sources": [
+    {
+     "name": "Rebecca (Musical) — Wikipedia (de)",
+     "url": "https://de.wikipedia.org/wiki/Rebecca_(Musical)",
+     "note": "Musik Sylvester Levay, Buch·Liedtexte Michael Kunze, Vorlage Daphne du Maurier, Cornwall 1926/27, Songs 'Ich hab geträumt von Manderley'·'Rebecca'·'Gott, warum?'·'Hilf mir durch die Nacht'·'Jenseits der Nacht', Uraufführung 2006 Raimund Theater Wien"
+    },
+    {
+     "name": "레베카 (뮤지컬) — 한국어 Wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%A0%88%EB%B2%A0%EC%B9%B4_(%EB%AE%A4%EC%A7%80%EC%BB%AC)",
+     "note": "대프니 듀모리에 동명 소설 원작, 미하엘 쿤체·실베스터 르베이, 《엘리자벳》 《모차르트!》 제작진, 줄거리 1926년 몬테카를로"
+    },
+    {
+     "name": "Musicallexikon — Rebecca [Wien] (uni-freiburg)",
+     "url": "https://uni-freiburg.de/musicallexikon/rebecca-wien/",
+     "note": "'Ich hab geträumt von Manderley'가 음악적 클레머, 타이틀송 'Rebecca' 세 번, 듀엣 'Hilf mir durch die Nacht' → 'Jenseits der Nacht'"
+    },
+    {
+     "name": "충무아트센터 — 뮤지컬 〈레베카〉 공연 정보",
+     "url": "https://www.caci.or.kr/product/ko/performance/2555",
+     "note": "2026.11.24~2027.03.14 · 충무아트센터 대극장 · 170분 · 만 8세 이상"
+    },
+    {
+     "name": "멜론 티켓 — 뮤지컬 〈레베카〉",
+     "url": "https://ticket.melon.com/performance/index.htm?prodId=213984",
+     "note": "2026 시즌 캐스팅: 막심 드 윈터 김우형·테이·민우혁 / 댄버스 부인 신영숙·옥주현·이아름솔 / 나 이봄소리·이지수·유연정"
+    },
+    {
+     "name": "EMK MUSICAL 공식 YouTube — 이아름솔 '레베카 ACT2 (Rebecca Lange Fassung)' MV",
+     "url": "https://www.youtube.com/watch?v=x6BqXIPMslI",
+     "note": "2026 시즌 뮤지컬 〈레베카〉 공식 뮤직비디오 · 게시 2026-09-23 · 3:26 · 메인 넘버 링크"
+    }
+   ]
+  },
+  {
+   "id": "mozart",
+   "ep": "EP.11",
+   "source": "series",
+   "sourceLabel": "EP.11 제작 완료 · 예약 업로드 대기 (2026-12-27 일일 업로드 한도 차단)",
+   "category": "클래식×록 · 천재",
+   "title": "모차르트!",
+   "originalTitle": "Mozart!",
+   "composer": "미하엘 쿤체 (극본·가사) · 실베스터 르베이 (음악)",
+   "posterAccent": "#C99A3E",
+   "posterPalette": [
+    "#0B0709",
+    "#2A0D15",
+    "#A81F2E",
+    "#C99A3E",
+    "#F0C96A",
+    "#F5EFE2"
+   ],
+   "posterTone": "블랙-버건디 어둠 + 로열 골드 + 촛불 아이보리 + 크림슨 레드 코트 — 금빛 촛불의 바로크 궁정 홀, 악보를 쓰는 크림슨 코트의 작곡가, 벽 위 금빛 어린 그림자 아마데, 황금별과 악보의 흐름 (전체 포스터)",
+   "firstFrameIdea": "화면 전체가 한 장의 포스터 — 제목 위 에센셜 메시지 '천재는 선물이 아니라 숙명이다', 중앙 'MOZART!'(세리프, 골드페일) + 모차르트! · GOLD VON DEN STERNEN + MICHAEL KUNZE · SYLVESTER LEVAY",
+   "hook": "천재는 선물이 아니라 숙명이다 — 빛나기 위해 태어난 사람도 자유를 향해 날아야 한다.",
+   "summary": "미하엘 쿤체가 극본·가사를 쓰고 실베스터 르베이가 음악을 맡은 클래식×록 뮤지컬. 잘츠부르크의 신동 볼프강 모차르트와 그의 재능을 상징하는 어린 분신 '아마데'를 중심으로, 아버지의 기대와 대주교의 권위에서 벗어나 자유를 찾으려는 한 천재의 내면을 그립니다. '황금별', '내 운명 피하고 싶어', '나는 나는 음악'이 대표 넘버입니다.",
+   "whyNow": "2026-12-27 기준 국내 공연 중 아님 — 지난 시즌·초연 연도·극장·캐스팅 정보 없이 작품 자체(신동과 분신 아마데·창작진·대표 넘버·에센셜 메시지)에만 집중했습니다.",
+   "signatureNumbers": [
+    "내 운명 피하고 싶어 (Wie wird man seinen Schatten los?)",
+    "황금별 (Gold von den Sternen)",
+    "나는 나는 음악 (Ich bin, ich bin Musik)"
+   ],
+   "performance": {
+    "status": "명작 아카이브 · 작품 집중",
+    "statusTone": "idle",
+    "period": "국내 공연 중 아님 (2026-12-27 기준)",
+    "venue": "—",
+    "cast": "—",
+    "note": "오스트리아 빈 초연 · 미하엘 쿤체 극본·가사 · 실베스터 르베이 음악 · 볼프강 모차르트(1756~1791) · 재능의 분신 아마데 · 클래식에 록을 섞은 음악"
+   },
+   "sources": [
+    {
+     "name": "연합뉴스 2026-11-25 「뮤지컬 '모차르트!' 8번째 시즌 내년 개막…박은태·김준수 출연」",
+     "url": "https://www.yna.co.kr/view/AKR20261125128500005",
+     "note": "1999년 빈 초연 · 미하엘 쿤체·실베스터 르베이 · 천재성과 자유 사이의 고뇌"
+    },
+    {
+     "name": "매일경제 2026-12-06 「록을 입은 모차르트 … 자유를 향한 열창」",
+     "url": "https://www.mk.co.kr/news/culture/12227175",
+     "note": "아버지 레오폴트와 콜로레도 대주교, 분신 아마데, 클래식에 록을 섞은 음악, 모차르트 원곡은 아마데 장면에만, 대표 넘버 '나는 나는 음악'·'황금별'"
+    },
+    {
+     "name": "이데일리 2026-11-25 「뮤지컬 '모차르트!' 캐스팅 공개」",
+     "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04050806645649328",
+     "note": "'나는 나는 음악'·'황금별'·'내 운명 피하고 싶어' 등 명곡, 라이브 오케스트라"
+    },
+    {
+     "name": "뉴스핌 2026-12-08 「'모차르트!', 박은태·규현 '내 운명 피하고 싶어' MV 공개」",
+     "url": "https://newspim.com/news/view/20261208000865",
+     "note": "'내 운명 피하고 싶어'는 1막의 마지막을 장식하는 대표 넘버, 아마데에게서 벗어날 수 없음을 깨닫고 자유와 운명을 고뇌"
+    },
+    {
+     "name": "OSEN 2020-06-11 「신영숙 '황금별' MV 공개」",
+     "url": "https://www.osen.co.kr/article/G1111371521",
+     "note": "'황금별'은 발트슈타텐 남작부인의 넘버, 모차르트에게 더 넓은 세상으로 나아갈 희망과 용기를 주는 곡"
+    },
+    {
+     "name": "EMK MUSICAL 공식 YouTube — 박은태 '내 운명 피하고 싶어(Wie wird man seinen Schatten los?)' MV",
+     "url": "https://www.youtube.com/watch?v=oyWq-C0pB2g",
+     "note": "공식 뮤직비디오 · 게시 2026-12-02 · 4:08 · 메인 넘버 링크"
+    }
+   ]
+  },
+  {
+   "id": "frozen",
+   "ep": "EP.12",
+   "source": "rec",
+   "sourceLabel": "EP.12 제작 완료 · 예약 업로드 (2026-12-31 11:00)",
+   "category": "디즈니 · 겨울 왕국",
+   "title": "겨울왕국",
+   "originalTitle": "Frozen",
+   "composer": "크리스틴 앤더슨-로페즈·로버트 로페즈 (음악·가사) · 제니퍼 리 (극본) · 한스 크리스티안 안데르센 《눈의 여왕》 원작",
+   "posterAccent": "#7FB8E6",
+   "posterPalette": [
+    "#061220",
+    "#0C2238",
+    "#3E7FB8",
+    "#7FB8E6",
+    "#EAF4FF",
+    "#46D6C4"
+   ],
+   "posterTone": "미드나잇 아크틱 네이비 + 오로라 민트 + 빙하 블루 + 프로스트 화이트 (얼어붙은 피오르드와 결정 궁전, 얼음빛 드레스의 설녀 실루엣, 먼 창가의 촛불 앰버 한 점) — 전체 포스터",
+   "firstFrameIdea": "화면 전체가 한 장의 포스터 — 제목 위 에센셜 메시지 '두려움을 녹이는 건 사랑이다', 중앙 'FROZEN'(세리프, 프로스트 페일) + 겨울왕국 · LET IT GO",
+   "hook": "두려움을 녹이는 건 사랑이다 — 숨기지 않고 있는 그대로일 때 겨울이 끝난다.",
+   "summary": "한스 크리스티안 안데르센의 동화 《눈의 여왕》(1844)에서 출발해 2013년 디즈니 애니메이션을 거쳐 무대에 오른 뮤지컬. 눈과 얼음을 다루는 힘을 숨긴 엘사와 동생 안나의 여정을 'Let It Go'·'For the First Time in Forever'·'Love Is an Open Door'와 무대용 신곡 'Monster'·'I Can't Lose You'가 노래합니다.",
+   "whyNow": "2026-12-31 현재 서울 공연 중 — 2026.08.13~2027.03.01 샤롯데씨어터(한국 초연, 샤롯데씨어터 개관 20주년 기념작). 현재 시즌 정보만 반영했습니다.",
+   "signatureNumbers": [
+    "Let It Go",
+    "For the First Time in Forever",
+    "Love Is an Open Door",
+    "Monster",
+    "I Can't Lose You"
+   ],
+   "performance": {
+    "status": "공연 중",
+    "statusTone": "live",
+    "period": "2026.08.13 ~ 2027.03.01",
+    "venue": "샤롯데씨어터 (서울)",
+    "cast": "엘사 정선아·정유지·민경아 / 안나 박진주·홍금비·최지혜 / 크리스토프 차윤해·신재범 / 한스 김원빈·황건하 / 올라프 정원영·한규정·이창호",
+    "note": "135분(인터미션 20분) · 만 8세 이상 · VIP 19만~A 9만 원 · 원작 8곡 + 무대용 신곡 12곡 · 부산 드림씨어터 공연 예정(2027.03~)"
+   },
+   "sources": [
+    {
+     "name": "뮤지컬 겨울왕국 한국 초연 공식 홈페이지 — CAST & CREATIVE / About",
+     "url": "https://www.frozenthemusical.co.kr/About/About"
+    },
+    {
+     "name": "뉴스컬처 2026-08-13 「한여름에 만나는 '렛잇고'…뮤지컬 '겨울왕국' 한국 초연」",
+     "url": "https://www.nc.press/news/articleView.html?idxno=623548"
+    },
+    {
+     "name": "한국금융경제신문 2026-09-30 「뮤지컬 '겨울왕국' 하이라이트 영상 공개」",
+     "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=665619"
+    },
+    {
+     "name": "Music of the Night - Korea 공식 YouTube — [뮤지컬 겨울왕국 2026] 한국 초연 OST ❄️ Let It Go",
+     "url": "https://www.youtube.com/watch?v=Tj8u8KBA5R0"
+    }
+   ]
+  },
+  {
+   "id": "six",
+   "ep": "EP.13",
+   "source": "rec",
+   "sourceLabel": "EP.13 제작 완료 · 예약 업로드 (2026-12-31 21:00)",
+   "category": "팝 콘서트 · 역사 다시 쓰기",
+   "title": "식스 더 뮤지컬",
+   "originalTitle": "SIX the Musical",
+   "composer": "토비 말로우·루시 모스 (극본·음악·가사)",
+   "posterAccent": "#D4287A",
+   "posterPalette": [
+    "#0B0614",
+    "#1E0E36",
+    "#5A2494",
+    "#D4287A",
+    "#FF5FA2",
+    "#DEAA46",
+    "#FAF4EC"
+   ],
+   "posterTone": "미드나잇 바이올렛 + 팝 마젠타·핫핑크 + 크라운 골드 + 스포트라이트 화이트 (무대 위 여섯 팝스타 실루엣, 여섯 개의 황금 왕관, 네온 왕좌와 색종이) — 전체 포스터",
+   "firstFrameIdea": "화면 전체가 한 장의 포스터 — 제목 위 에센셜 메시지 '역사는 왕이 아니라 여섯 목소리로 쓴다', 중앙 'SIX'(세리프, 크라운 골드페일) + 식스 더 뮤지컬 · EX-WIVES · SIX",
+   "hook": "역사는 왕이 아니라 여섯 목소리로 쓴다 — 왕관은 여섯 개, 이야기의 주인공도 여섯 명.",
+   "summary": "헨리 8세의 여섯 왕비(아라곤·불린·시모어·클레페·하워드·파)가 마이크를 잡고 자신의 이야기를 팝스타처럼 노래하는 팝 콘서트 뮤지컬. 토비 말로우와 루시 모스가 만들었고, 인터미션 없는 80분 동안 전원 여성 라이브 밴드 '레이디스 인 웨이팅'이 무대에서 직접 연주합니다. 'Ex-Wives'로 문을 열어 'No Way'·'Heart of Stone'·'All You Wanna Do'·피날레 'Six'로 이어집니다.",
+   "whyNow": "2026-12-31 현재 서울 공연 중 — 2026.12.15~2027.03.01 홍익대 대학로 아트센터 대극장(3년 만의 새 한국 시즌, 12인 캐스팅). 현재 시즌 정보만 반영했습니다.",
+   "signatureNumbers": [
+    "Ex-Wives",
+    "No Way",
+    "Heart of Stone",
+    "All You Wanna Do",
+    "Six"
+   ],
+   "performance": {
+    "status": "공연 중",
+    "statusTone": "live",
+    "period": "2026.12.15 ~ 2027.03.01",
+    "venue": "홍익대 대학로 아트센터 대극장 (서울)",
+    "cast": "아라곤 손승연·장보람 / 불린 김지우·배수정 / 시모어 이보람·한재아 / 클레페 김지선·최현선 / 하워드 김려원·효정 / 파 유주혜·주다온",
+    "note": "80분(인터미션 없음) · 만 14세 이상 · OP·VIP 12만~S 6만 원 · 2022 토니상 최우수 음악상·의상상 포함 30관왕 · 웨스트엔드·브로드웨이 2,000회 돌파"
+   },
+   "sources": [
+    {
+     "name": "홍익대 대학로 아트센터 — 〈식스 더 뮤지컬(SIX THE MUSICAL)〉",
+     "url": "https://artscenter.hongik.ac.kr/artcenter/0301.do?articleNo=158792&mode=view"
+    },
+    {
+     "name": "더뮤지컬 2026-09-22 「<식스 더 뮤지컬> 12월 개막…손승연·장보람 등 캐스팅」",
+     "url": "https://www.themusical.co.kr/News/Detail?num=14756"
+    },
+    {
+     "name": "스포츠동아 2026-09-22 「'식스 더 뮤지컬' 왕관은 6개, 배우는 12명」",
+     "url": "https://sports.donga.com/life/article/all/20260922/134723784/1"
+    },
+    {
+     "name": "SIX 공식 YouTube — Official Music Video: Ex-Wives (한국어 버전)",
+     "url": "https://www.youtube.com/dmgILWqFsBA"
+    }
+   ]
+  }
+ ],
+ "customMusicals": [],
+ "status": {
+  "chicago": "done",
+  "kinky-boots": "done",
+  "lesmis": "done",
+  "wicked": "done",
+  "jekyll-hyde": "done",
+  "hadestown": "done",
+  "hamilton": "done",
+  "notre-dame-paris": "done",
+  "rebecca": "done",
+  "mozart": "done",
+  "frozen": "done",
+  "six": "done"
+ },
+ "selectedMusical": null,
+ "episodes": [
+  {
+   "ep": "EP.01",
+   "id": "chicago",
+   "title": "시카고",
+   "youtubeTitle": "30년째 빛나는 재즈와 진실 | 뮤지컬 시카고 2026",
+   "status": "done",
+   "approval": {
+    "state": "approved",
+    "label": "검수 승인",
+    "by": "Mk",
+    "quote": "딱좋네~",
+    "at": "2026-12-20"
+   },
+   "finalVersion": "v4",
+   "uploaded": true,
+   "uploadNote": "김뮤지컬(@김뮤지컬7) 예약 공개 — 2026-12-21 01:00 KST (v4 + 생동감 핫 재즈 BGM 114.8BPM). 공개 후 질문 댓글 등록 예약 작업 연결. (이전 김음악 공개본 NXxJ_Q-TQ7E는 그대로 유지)",
+   "deliverables": {
+    "video": "work/chicago_short/chicago_v4.mp4",
+    "coverCheck": "work/chicago_short/cover_v4_check.png",
+    "storyboard": "work/chicago_short/preview_storyboard_v4.png",
+    "subtitlesEn": "work/chicago_short/chicago_v4_en.srt",
+    "meta": "work/chicago_short/meta_v4.json",
+    "buildScript": "work/chicago_short/build_chicago_v4.py"
+   },
+   "spec": {
+    "durationSec": 31.7,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264 High / yuv420p",
+    "audioCodec": "aac 48000Hz 2ch",
+    "narrationTempo": 1.2,
+    "meanVolumeDb": -18.7,
+    "maxVolumeDb": -3.1,
+    "sizeBytes": 17322237,
+    "sha256_16": "8d8b8505a6fa8759",
+    "faststart": true
+   },
+   "hashtags": [
+    "#뮤지컬시카고",
+    "#시카고뮤지컬",
+    "#AllThatJazz",
+    "#RazzleDazzle",
+    "#뮤지컬해설"
+   ],
+   "pinnedComment": "진실과 쇼 사이에서, 당신은 어느 쪽을 믿나요? ① 사실(Fact) ② 화려한 쇼(Show) ③ 쇼인 줄 알면서 본다",
+   "checks": {
+    "durationInRange27to32": true,
+    "tempo": 1.2,
+    "bannedWordsHits": 0,
+    "monochromeNoirWithRedAccent": true,
+    "posterNotReused": true,
+    "englishSrt": true,
+    "titleUnder35": true,
+    "hashtagsCount": 5
+   },
+   "reviewHistory": [
+    {
+     "version": "v1",
+     "at": "2026-12-20 17:40",
+     "durationSec": 34.1,
+     "summary": "첫 검수본 — 1924년 시카고 재판·금주법과 재즈 시대 → All That Jazz → Razzle Dazzle → 오늘날 여론에 대한 질문",
+     "outcome": "보완",
+     "feedback": "34.1초 → 30.6초로 다듬고 첫 썸네일 교체·시의성 재구성 → v2"
+    },
+    {
+     "version": "v2",
+     "at": "2026-12-20 17:50",
+     "durationSec": 30.6,
+     "summary": "첫 썸네일 교체(법정 vs 스마트폰 플래시) + 2026 LG아트센터 서울 시즌(12.22까지 조기예매 15%) 반영, 1924년 실화 무죄 판결 → All That Jazz → Razzle Dazzle → 오늘날 알고리즘·여론전",
+     "outcome": "보완",
+     "feedback": "첫 화면 카피·톤 보강 → v3"
+    },
+    {
+     "version": "v3",
+     "at": "2026-12-20 19:09",
+     "durationSec": 30.6,
+     "summary": "크림슨 레드+골드 스포트라이트 · '살인하고도 스타가 됐다?!' 카피 시도",
+     "outcome": "폐기",
+     "feedback": "자극적 카피·색 박스 → 포스터 톤 원칙에 맞게 v4에서 전면 폐기"
+    },
+    {
+     "version": "v4",
+     "at": "2026-12-20 19:24",
+     "durationSec": 31.7,
+     "summary": "흑백 누아르 + 시카고 레드 포스터 톤 · 자극적 문구 0건 · 1.2배속 · '한 가지' 표기 · 브로드웨이 리바이벌 30주년·2026 LG아트센터 서울",
+     "outcome": "승인",
+     "feedback": "Mk \"딱좋네~\" — 제작 표준 확정"
+    }
+   ],
+   "uploadState": "scheduled",
+   "videoId": "1qQPCzQ35Nw",
+   "youtubeUrl": "https://youtube.com/shorts/1qQPCzQ35Nw",
+   "watchUrl": "https://www.youtube.com/watch?v=1qQPCzQ35Nw",
+   "channel": "김뮤지컬 @김뮤지컬7 (UCani8hP5B_zaeZqzGtCmaFA)",
+   "scheduledPublishAt": "2026-12-21T01:00:00+09:00",
+   "uploadRecord": "deliverables/chicago_v4_jazz_upload/upload_record.json"
+  },
+  {
+   "ep": "EP.02",
+   "id": "kinky-boots",
+   "title": "킹키부츠",
+   "youtubeTitle": "킹키부츠 14만 관객 | 편견을 딛고 세상이 바뀔 때",
+   "status": "done",
+   "approval": {
+    "state": "approved",
+    "label": "검수 승인 · 갈아끼움",
+    "by": "Mk",
+    "quote": "갈아끼움",
+    "at": "2026-12-20"
+   },
+   "finalVersion": "v3",
+   "uploaded": true,
+   "uploadState": "published",
+   "videoId": "HUY_PB6kgwc",
+   "youtubeUrl": "https://youtube.com/shorts/HUY_PB6kgwc",
+   "watchUrl": "https://www.youtube.com/watch?v=HUY_PB6kgwc",
+   "channel": "김뮤지컬 @김뮤지컬7 (UCani8hP5B_zaeZqzGtCmaFA)",
+   "uploadNote": "2026-12-21 20:25 KST v3 공개 게시 완료 — https://youtube.com/shorts/HUY_PB6kgwc (Studio 게시일 2026. 12. 21. · 조회 1 · 댓글 1). 제목 '킹키부츠 14만 관객 | 편견을 딛고 세상이 바뀔 때', 설명 2,952자(desc.txt 원문 해시 일치), 카테고리 엔터테인먼트, 아동용 아니요, 유료 프로모션 아니요, AI 사용(변형 콘텐츠) 예, Shorts 리믹스 허용 ON, 퍼가기 ON, 동영상 언어 한국어, 댓글 켜짐/검토 기본/모든 사용자, 태그 10개, 썸네일 자동 생성 미리보기 이미지 1(KINKY BOOTS 커버). 영문 자막 en_v3.srt(5큐) 업로드 후 게시됨(2026. 12. 21.). 질문 댓글 등록(@김뮤지컬7 20:29 KST) — 고정 시도 시 전화번호 인증 팝업이 떠 취소, 일반 댓글로 둠. v2 초안 KNkQFgQG6EA는 2026-12-21 04:12 KST에 완전 삭제됨(Shorts 목록 7개에 초안 없음). 참고: 게시 직후 재로드에서 설명이 1,185자로 잘린 이전 저장본이 남아 있어 공개 후 편집 페이지에서 원문 전체로 재입력·저장하고 해시 일치로 확인함.",
+   "deliverables": {
+    "video": "work/musical_shorts/ep02_kinky_boots/kinky_boots_v3.mp4",
+    "coverCheck": "work/musical_shorts/ep02_kinky_boots/cover_v3_check.png",
+    "storyboard": "work/musical_shorts/ep02_kinky_boots/preview_storyboard_v3.png",
+    "subtitlesEn": "work/musical_shorts/ep02_kinky_boots/_work_v3/en_v3.srt",
+    "meta": "work/musical_shorts/ep02_kinky_boots/meta_v3.json",
+    "buildScript": "work/musical_shorts/ep02_kinky_boots/build_kinky_boots_v3.py"
+   },
+   "spec": {
+    "durationSec": 31.167,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264 High / yuv420p",
+    "audioCodec": "aac 48000Hz 2ch",
+    "narrationTempo": 1.2,
+    "meanVolumeDb": -17.9,
+    "maxVolumeDb": -2.6,
+    "sizeBytes": 24030049,
+    "sha256_16": "ae5c86e0266f7f9f",
+    "faststart": true
+   },
+   "hashtags": [
+    "#뮤지컬킹키부츠",
+    "#킹키부츠",
+    "#KinkyBoots",
+    "#신디로퍼",
+    "#뮤지컬해설"
+   ],
+   "pinnedComment": "당신이 가장 '나답게' 빛났던 순간은 언제인가요? ① 새로운 도전을 시작했을 때 ② 남의 시선을 내려놓았을 때 ③ 좋아하는 일을 계속했을 때",
+   "checks": {
+    "durationInRange27to32": true,
+    "tempo": 1.2,
+    "bannedWordsHits": 0,
+    "kinkyPopPosterTone": true,
+    "coverOldPosterDatesRemoved": true,
+    "posterNotReused": true,
+    "englishSrt": true,
+    "titleUnder35": true,
+    "hashtagsCount": 5
+   },
+   "reviewHistory": [
+    {
+     "version": "v1",
+     "at": "2026-12-20 19:50",
+     "durationSec": 31.167,
+     "summary": "첫 검수본 — 시카고식 흑백 누아르·8패널 분할 톤 차용",
+     "outcome": "보완",
+     "feedback": "Mk \"킹키부츠는 시카고 톤이면 안 되고 해당 뮤지컬 특유의 고유 대표 포스터 톤으로\" → v2"
+    },
+    {
+     "version": "v2",
+     "at": "2026-12-20 19:59",
+     "durationSec": 31.167,
+     "summary": "킹키부츠 고유 톤 전면 교체 — 화이트 스튜디오 + 레드 글리터 롱부츠 + 팝 레드·핫핑크·스파클 골드(오디오·BGM 동일)",
+     "outcome": "보완",
+     "feedback": "Mk \"요즘에 하는 거 아니면 옛날 포스터 내용은 빼라\" → 커버의 옛날 날짜·연도 문구 제거한 v3"
+    },
+    {
+     "version": "v3",
+     "at": "2026-12-20 20:04",
+     "durationSec": 31.167,
+     "summary": "커버(0.00~1.18s) 옛날 포스터 날짜·연도 문구 완전 제거 — 'KINKY BOOTS · 편견을 딛고 세상이 바뀔 때'만 남긴 깔끔한 첫 화면(컷·오디오·BGM 동일)",
+     "outcome": "승인",
+     "feedback": "Mk \"갈아끼움\" — v3 공개 업로드 승인"
+    }
+   ],
+   "uploadRecord": "deliverables/kinky_boots_v3_upload/upload_record.json"
+  },
+  {
+   "ep": "EP.03",
+   "id": "phantom",
+   "title": "오페라의 유령",
+   "youtubeTitle": "파리 오페라 지하에 호수가? | 뮤지컬 오페라의 유령 40주년",
+   "status": "ready_for_upload",
+   "approval": {
+    "state": "approved",
+    "label": "검수 승인 · 업로드 준비",
+    "by": "Mk",
+    "quote": "이 버전으로 업로드 준비해줘",
+    "at": "2026-12-20"
+   },
+   "finalVersion": "v2-고퀄",
+   "uploaded": false,
+   "uploadState": "pending_review",
+   "videoId": null,
+   "youtubeUrl": null,
+   "uploadNote": "고퀄 버전 업로드 준비 완료 — 실제 배경+대표 넘버, 영어 위·한글 아래 자막. 개막 2026-12-22 블루스퀘어, 마지막 티켓오픈 12-24 14:00. 업로드 실행은 승인 후.",
+   "deliverables": {
+    "video": "https://github.com/kjamie941-creator/media-hub/blob/main/videos/2026-12/kimmusical-ep03-phantom-v1.mp4",
+    "coverCheck": "musical-shorts/ep03_phantom/cover_check.png",
+    "storyboard": "musical-shorts/ep03_phantom/preview_storyboard.png",
+    "subtitlesEn": "musical-shorts/ep03_phantom/en.srt",
+    "meta": "musical-shorts/ep03_phantom/meta.json",
+    "buildScript": "musical-shorts/ep03_phantom/build_scripts/"
+   },
+   "spec": {
+    "durationSec": 30.5,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264 High / yuv420p",
+    "audioCodec": "aac 48000Hz 2ch",
+    "narrationTempo": null,
+    "meanVolumeDb": -18.0,
+    "maxVolumeDb": -4.0,
+    "sizeBytes": 17974025,
+    "faststart": true
+   },
+   "hashtags": [
+    "#오페라의유령",
+    "#뮤지컬오페라의유령",
+    "#PhantomOfTheOpera",
+    "#블루스퀘어",
+    "#뮤지컬해설"
+   ],
+   "pinnedComment": "〈오페라의 유령〉은 파리 오페라 극장 지하에 숨어 사는 가면의 천재가 소프라노 크리스틴의 목소리에 이끌리는 뮤지컬입니다. Think of Me, The Phantom of the Opera, The Music of the Night이 대표 넘버예요. 지금 서울에서는 40주년 스페셜 시즌이 블루스퀘어 우리은행홀에서 12월 22일 개막해 2027년 2월 28일까지 열리고, 마지막 티켓오픈은 12월 24일 오후 2시입니다. 최재림·전동석·박강현 중 누구의 유령을 가장 보고 싶으세요?",
+   "checks": {
+    "durationInRange27to32": true,
+    "tempo": null,
+    "bannedWordsHits": 0,
+    "monochromeWithGoldAccent": true,
+    "posterNotReused": true,
+    "englishSrt": true,
+    "titleUnder35": true,
+    "hashtagsCount": 5,
+    "narration": false
+   },
+   "reviewHistory": [
+    {
+     "version": "v1",
+     "at": "2026-12-20 20:55",
+     "durationSec": 30.5,
+     "summary": "흑백+앤티크 골드 · 표지(지하 호수와 촛대) + 에디토리얼 5컷 · 가르니에 지하 물탱크 → 르루 1910 → 40주년·25주년 서울 시즌 → 루프 질문",
+     "outcome": "검수 대기",
+     "feedback": null
+    }
+   ]
+  },
+  {
+   "ep": "EP.07",
+   "id": "hadestown",
+   "title": "하데스타운",
+   "essentialMessage": "슬픈 노래지만, 우리는 다시 노래한다",
+   "youtubeTitle": "슬픈 노래지만 우린 다시 노래한다 | 뮤지컬 하데스타운",
+   "status": "done",
+   "approval": {
+    "state": "auto",
+    "label": "자동 예약 업로드 (12-24 자동화 전환 기준)",
+    "by": "system",
+    "quote": null,
+    "at": "2026-12-25"
+   },
+   "finalVersion": "v2 (작품 중심 재제작) — 예약 공개 2026-12-25 21:00",
+   "uploaded": true,
+   "uploadState": "scheduled",
+   "videoId": "QPyHaIjCGu8",
+   "youtubeUrl": "https://youtube.com/shorts/QPyHaIjCGu8",
+   "uploadNote": "2026-12-25 05:07 KST v2(작품 중심 재제작)를 @김뮤지컬7 Studio에 예약 업로드 — 공개 예약 2026-12-25 21:00 KST (GMT+0900). https://youtube.com/shorts/QPyHaIjCGu8 · videoId QPyHaIjCGu8. v1(검수본, 12-21)에 있던 지난 한국 초연·재연·2026 실황 영화·웨스트엔드·UK 투어 언급을 12-24 Mk 원칙(공연 중이 아니면 지난 공연 내용 전면 제외, 작품 자체에 집중)에 맞춰 제거 — c4를 'Epic III · 사랑과 의심 — 신들의 마음을 움직인 노래'로 교체하고 설명란·타임스탬프·영문 자막·고정댓글을 작품 중심으로 재작성·재렌더(30.967초, 23,455,910 B, sha256_16 f6dfed8f2216342a, 평균 -18.2dB·최대 -2.5dB, BGM -17.9dB, atempo 1.20). 제목 '슬픈 노래지만 우린 다시 노래한다 | 뮤지컬 하데스타운'(30자), 설명 2,099자(desc.txt·FNV-1a(UTF-16) 461073291 일치; 해시태그 5개 포함), 카테고리 엔터테인먼트, 아동용 아니요, 유료 프로모션 아니요, AI 사용(변형 콘텐츠) 예, Shorts 리믹스 ON, 퍼가기 ON, 동영상 언어 한국어, 태그 10개(뮤지컬 하데스타운·하데스타운·Hadestown·Wait for Me·Epic III·뮤지컬 해설·아나이스 미첼·그리스 신화·브로드웨이·김뮤지컬). 영문 자막 en.srt(5큐) 게시됨(2026. 12. 25.). 질문 댓글·메인 넘버 링크 댓글(Epic III 53FHYbQhgYw)은 예약(비공개) 상태에서 댓글이 막혀(‘비공개 동영상에서는 댓글이 지원되지 않습니다.’) 공개(21:00) 후 등록 예정 — scheduled-actions/🎭-김뮤지컬-공개후-댓글-등록-12-25.",
+   "deliverables": {
+    "video": "work/musical_shorts/ep07_hadestown/short.mp4",
+    "coverCheck": "work/musical_shorts/ep07_hadestown/cover_check.png",
+    "storyboard": "work/musical_shorts/ep07_hadestown/preview_storyboard.png",
+    "subtitlesEn": "work/musical_shorts/ep07_hadestown/en.srt",
+    "meta": "work/musical_shorts/ep07_hadestown/meta.json",
+    "topic": "work/musical_shorts/ep07_hadestown/topic.json",
+    "buildScript": "work/musical_shorts/ep07_hadestown/build_hadestown.py",
+    "uploadPrep": "work/musical_shorts/ep07_hadestown/_upload/",
+    "v1Backup": "work/musical_shorts/_archive/ep07_hadestown_v1/"
+   },
+   "spec": {
+    "durationSec": 30.967,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264 High / yuv420p",
+    "audioCodec": "aac 48000Hz 2ch",
+    "narrationTempo": 1.2,
+    "meanVolumeDb": -18.2,
+    "maxVolumeDb": -2.5,
+    "bgmVsNarrationDb": -17.9,
+    "sizeBytes": 23455910,
+    "sha256_16": "f6dfed8f2216342a",
+    "faststart": true
+   },
+   "hashtags": [
+    "#뮤지컬하데스타운",
+    "#하데스타운",
+    "#Hadestown",
+    "#토니상",
+    "#뮤지컬해설"
+   ],
+   "pinnedComment": "〈하데스타운〉에서 가장 좋아하는 순간은 어느 쪽인가요? ① 'Wait for Me'의 부름 ② 'Way Down Hadestown'의 함성 ③ 'Epic III'의 노래",
+   "checks": {
+    "durationInRange27to32": true,
+    "tempo": 1.2,
+    "bannedWordsHits": 0,
+    "englishSrt": true,
+    "titleUnder35": true,
+    "hashtagsCount": 5,
+    "posterNotReused": true,
+    "bgmPresenceMinus16to18": true,
+    "noOneGajiPhrasing": true,
+    "coverNoOldPosterDates": true,
+    "fullPosterCover": true,
+    "uniqueHadestownTone": true,
+    "englishAboveKoreanOnScreen": true,
+    "koreanPerformanceToday": "없음 (2026-12-21 musicalsofkorea 기준)",
+    "durationSec": 30.967,
+    "bgmVsNarrationDb": -17.9,
+    "meanVolumeDb": -18.2,
+    "maxVolumeDb": -2.5,
+    "workFocusedNoPastTour": true,
+    "c4EpicIII": true,
+    "noPastPerformanceMentions": true
+   },
+   "reviewHistory": [
+    {
+     "version": "v1",
+     "at": "2026-12-21 04:29",
+     "durationSec": 30.967,
+     "summary": "검수본 v1 — 〈하데스타운〉 고유 전체 포스터 톤(딥 틸·에메랄드·앤티크 골드 아르데코·선홍 카네이션) · 제목 위 에센셜 메시지 '슬픈 노래지만, 우리는 다시 노래한다' · 그리스 신화 → 2006 버몬트 → 2019 브로드웨이 토니상 8관왕 → 뉴올리언스 포크·재즈·블루스('Wait for Me') → 오리지널 캐스트·2026 실황 영화·한국 초연(박강현·김환희) → 에센셜 메시지 루프. 내레이션 1.2배속, BGM=뉴올리언스 브라스밴드 오리지널 인스트루멘탈(-17.3dB), 자극적 단어 0건, 커버 공연 일시·장소 없음",
+     "outcome": "검수 대기",
+     "feedback": null
+    },
+    {
+     "version": "v2 (작품 중심 재제작)",
+     "at": "2026-12-25 05:07",
+     "durationSec": 30.967,
+     "summary": "지난 한국 초연·재연·2026 실황 영화·웨스트엔드·UK 투어 정보 제거(작품 자체 집중) — c4를 'Epic III · 사랑과 의심'으로 교체(새 오리지널 아트·새 내레이션), 설명란·타임스탬프·영문 자막·고정댓글 재작성, 커버·딥 틸/골드/선홍 카네이션 톤·BGM -17.9dB·atempo 1.20·'한 가지' 표기·자극어 0건 유지. 예약 업로드 2026-12-25 21:00 KST · videoId QPyHaIjCGu8. 영문 자막 게시.",
+     "outcome": "예약됨 — 2026-12-25 21:00 KST 공개",
+     "feedback": null
+    }
+   ],
+   "watchUrl": "https://www.youtube.com/watch?v=QPyHaIjCGu8",
+   "channel": "김뮤지컬 @김뮤지컬7 (UCani8hP5B_zaeZqzGtCmaFA)",
+   "scheduledPublishAt": "2026-12-25T21:00:00+09:00",
+   "mainNumberComment": "🎵 〈하데스타운〉 대표 넘버 'Epic III' 공식 영상 듣기\nhttps://www.youtube.com/watch?v=53FHYbQhgYw"
+  },
+  {
+   "ep": "EP.04",
+   "id": "lesmis",
+   "title": "레미제라블",
+   "essentialMessage": "어둠이 가장 깊을 때, 내일은 반드시 온다",
+   "youtubeTitle": "40년 웨스트엔드 최장기 | 레미제라블 2028 한국 귀환",
+   "status": "done",
+   "approval": {
+    "state": "approved",
+    "label": "검수 승인",
+    "by": "Mk",
+    "quote": "훌륭그대로",
+    "at": "2026-12-22"
+   },
+   "finalVersion": "v1",
+   "uploaded": true,
+   "uploadState": "published",
+   "videoId": "_OoUwPFvFT4",
+   "youtubeUrl": "https://youtube.com/shorts/_OoUwPFvFT4",
+   "uploadNote": "2026-12-22 20:47 KST v1 공개 게시 완료(재시도 성공) — https://youtube.com/shorts/_OoUwPFvFT4 (Studio 게시일 2026. 12. 22.). 09:29 KST 일일 업로드 한도로 차단됐던 건을 20:40 재시도에서 한도 해제 상태로 정상 업로드·즉시 공개 게시함. 제목 '40년 웨스트엔드 최장기 | 레미제라블 2028 한국 귀환'(32자), 설명 원문 1,616자(desc.txt와 FNV-1a 1199896185 · UTF-16 1,618 units 일치), 카테고리 엔터테인먼트, 아동용 아니요, 유료 프로모션 아니요, AI 사용(변형 콘텐츠) 예, Shorts 리믹스 허용(동영상 및 오디오) ON, 퍼가기 ON, 동영상 언어 한국어, 댓글 켜짐/검토 기본/모든 사용자, 태그 10개, 썸네일 자동 생성 미리보기 이미지 1(첫 프레임 포스터 커버). 영문 자막 en.srt(5큐) 업로드 후 게시됨(2026. 12. 22.). 질문 댓글 등록(@김뮤지컬7 20:53 KST) — 고정 시도 시 '댓글을 고정하려면 전화번호를 인증하세요' 팝업이 떠 취소, 일반 댓글로 유지.",
+   "deliverables": {
+    "video": "work/musical_shorts/ep04_lesmis/short.mp4",
+    "coverCheck": "work/musical_shorts/ep04_lesmis/cover_check.png",
+    "storyboard": "work/musical_shorts/ep04_lesmis/preview_storyboard.png",
+    "subtitlesEn": "work/musical_shorts/ep04_lesmis/en.srt",
+    "meta": "work/musical_shorts/ep04_lesmis/meta.json",
+    "topic": "work/musical_shorts/ep04_lesmis/topic.json",
+    "buildScript": "work/musical_shorts/ep04_lesmis/build_lesmis.py"
+   },
+   "spec": {
+    "durationSec": 34.6,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264 High / yuv420p",
+    "audioCodec": "aac 48000Hz 2ch",
+    "narrationTempo": 1.2,
+    "meanVolumeDb": -17.4,
+    "maxVolumeDb": -3.1,
+    "bgmVsNarrationDb": -17.2,
+    "sizeBytes": 21855834,
+    "sha256_16": "3884d81083584a95",
+    "faststart": true
+   },
+   "hashtags": [
+    "#뮤지컬레미제라블",
+    "#레미제라블",
+    "#LesMiserables",
+    "#OneDayMore",
+    "#뮤지컬해설"
+   ],
+   "pinnedComment": "〈레미제라블〉에서 가장 마음이 울리는 넘버 한 가지는 무엇인가요? ① One Day More ② Do You Hear the People Sing? ③ I Dreamed a Dream",
+   "checks": {
+    "resolution": "1080x1920",
+    "fps": "30/1",
+    "videoCodec": "h264 High / yuv420p",
+    "audioCodec": "aac 48000Hz 2ch",
+    "durationSec": 34.6,
+    "durationInRange27to32": false,
+    "faststart": true,
+    "tempo": 1.2,
+    "bgmVsNarrationDb": -17.2,
+    "bgmPresenceMinus16to18": true,
+    "meanVolumeDb": -17.4,
+    "maxVolumeDb": -3.1,
+    "noClippingOver0dB": true,
+    "titleUnder35": true,
+    "hashtagsCount": 5,
+    "bannedWordsScan": {
+     "scope": "대본·화면자막·커버·제목·설명란·고정댓글·타임스탬프·영문자막·메타 카피 전수",
+     "hits": 0,
+     "passed": true
+    },
+    "noOneGajiPhrasing": true,
+    "coverNoOldPosterDates": true,
+    "fullPosterCover": true,
+    "uniqueHadestownTone": true,
+    "posterNotReused": true,
+    "englishAboveKoreanOnScreen": true,
+    "koreanPerformanceToday": "없음 (2026-12-21 musicalsofkorea 기준)"
+   },
+   "reviewHistory": [
+    {
+     "version": "v1",
+     "at": "2026-12-22 04:28",
+     "durationSec": 34.6,
+     "summary": "검수본 v1 — 〈레미제라블〉 고유 전체 포스터 톤(미드나이트 인디고·혁명 크림슨·촛불 골드) · 에센셜 메시지 '어둠이 가장 깊을 때, 내일은 반드시 온다' · 빅토르 위고 주교의 은촛대 → 1985 웨스트엔드 40년 → One Day More → 2026 파리 샤틀레 공연 중 & 2028.05 한국 4연 확정 → 에센셜 메시지 루프. 내레이션 1.2배속, BGM=심포닉 행진곡 오리지널 인스트루멘탈(-17.2dB), 자극적 단어 0건, 커버 공연 일시·장소 없음",
+     "outcome": "승인",
+     "feedback": "Mk \"훌륭그대로\" — v1 그대로 공개 업로드 지시(2026-12-22 09:25 KST). 업로드는 일일 한도로 차단되어 재시도 대기."
+    }
+   ],
+   "uploadRecord": "deliverables/lesmis_ep04_upload/upload_record.json",
+   "watchUrl": "https://www.youtube.com/watch?v=_OoUwPFvFT4",
+   "channel": "김뮤지컬 @김뮤지컬7 (UCani8hP5B_zaeZqzGtCmaFA)",
+   "publishedAt": "2026-12-22T20:47:00+09:00"
+  },
+  {
+   "ep": "EP.05",
+   "id": "wicked",
+   "title": "위키드",
+   "essentialMessage": "초록 피부 마녀를 누가 악이라 불렀는가",
+   "youtubeTitle": "초록 피부 마녀를 누가 악이라 불렀나 | 뮤지컬 위키드",
+   "status": "done",
+   "approval": {
+    "state": "approved",
+    "label": "업로드 지시 실행(브리프 승인 기준)",
+    "by": "Mk",
+    "quote": "브리프 확정 기준",
+    "at": "2026-12-24"
+   },
+   "finalVersion": "v2 (작품 중심 재제작) — 예약 공개 2026-12-25 11:00",
+   "uploaded": true,
+   "uploadState": "scheduled",
+   "videoId": "u2NMRqPylQ8",
+   "youtubeUrl": "https://youtube.com/shorts/u2NMRqPylQ8",
+   "uploadNote": "2026-12-25 04:43 KST v2(작품 중심 재제작)를 @김뮤지컬7(UCani8hP5B_zaeZqzGtCmaFA) Studio에 예약 업로드 — 공개 예약 2026-12-25 11:00 KST (GMT+0900). https://youtube.com/shorts/u2NMRqPylQ8 · videoId u2NMRqPylQ8. 12-24 11:49 일일 업로드 한도로 차단됐던 건의 재시도(당일 17:21 자동 재시도는 실행되지 않아 v2 미업로드 상태였음). 제목 '초록 피부 마녀를 누가 악이라 불렀나 | 뮤지컬 위키드'(30자), 설명 2,088자(desc.txt·FNV-1a(UTF-16) 278268254 일치; 해시태그 5개 포함), 카테고리 엔터테인먼트, 아동용 아니요, 유료 프로모션 아니요, AI 사용(변형 콘텐츠) 예, Shorts 리믹스(동영상 및 오디오) ON, 퍼가기 ON, 동영상 언어 한국어, 태그 10개(뮤지컬 위키드·위키드·Wicked·Defying Gravity·뮤지컬 해설·엘파바·글린다·스티븐 슈워츠·브로드웨이·김뮤지컬). 영문 자막 en.srt(5큐) 게시됨(2026. 12. 25.). 질문 댓글·메인 넘버 링크 댓글(Defying Gravity l0Bs_eaXaCo)은 예약(비공개) 상태에서 YouTube가 댓글을 막아('비공개 동영상에서는 댓글이 지원되지 않습니다.') 공개(11:00) 후 등록하도록 예약 액션으로 넘김 — scheduled-actions/🎭-김뮤지컬-공개후-댓글-등록-12-25. v1(oGePcrbr45g)은 2026-12-25 05:09 KST 비공개(Private) 전환 완료(영구 삭제 없음, 전환 시 조회 52).",
+   "deliverables": {
+    "video": "work/musical_shorts/ep05_wicked/short.mp4",
+    "coverCheck": "work/musical_shorts/ep05_wicked/cover_check.png",
+    "storyboard": "work/musical_shorts/ep05_wicked/preview_storyboard.png",
+    "subtitlesEn": "work/musical_shorts/ep05_wicked/en.srt",
+    "meta": "work/musical_shorts/ep05_wicked/meta.json",
+    "topic": "work/musical_shorts/ep05_wicked/topic.json",
+    "buildScript": "work/musical_shorts/ep05_wicked/build_wicked.py"
+   },
+   "spec": {
+    "durationSec": 28.8,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264 High / yuv420p",
+    "audioCodec": "aac 48000Hz 2ch",
+    "narrationTempo": 1.2,
+    "meanVolumeDb": -18.6,
+    "maxVolumeDb": -3.1,
+    "bgmVsNarrationDb": -17.2,
+    "sizeBytes": 21544199,
+    "sha256_16": "0d680e61fd30d346",
+    "faststart": true
+   },
+   "hashtags": [
+    "#뮤지컬위키드",
+    "#위키드",
+    "#Wicked",
+    "#DefyingGravity",
+    "#뮤지컬해설"
+   ],
+   "pinnedComment": "〈위키드〉에서 가장 좋아하는 순간은 어느 쪽인가요? ① 'Defying Gravity'의 비상 ② 'Popular'의 발랄한 멜로디 ③ 'For Good'의 우정",
+   "checks": {
+    "resolution": "1080x1920",
+    "fps": "30/1",
+    "videoCodec": "h264 High / yuv420p",
+    "audioCodec": "aac 48000Hz 2ch",
+    "durationSec": 28.8,
+    "durationInRange27to32": true,
+    "faststart": true,
+    "tempo": 1.2,
+    "bgmVsNarrationDb": -17.2,
+    "bgmPresenceMinus16to18": true,
+    "meanVolumeDb": -18.6,
+    "maxVolumeDb": -3.1,
+    "noClippingOver0dB": true,
+    "titleUnder35": true,
+    "hashtagsCount": 5,
+    "bannedWordsScan": {
+     "scope": "대본·화면자막·커버·제목·설명란·고정댓글·타임스탬프·영문자막·메타 카피 전수",
+     "hits": 0,
+     "passed": true
+    },
+    "noOneGajiPhrasing": true,
+    "coverNoOldPosterDates": true,
+    "fullPosterCover": true,
+    "uniqueWickedTone": true,
+    "posterNotReused": true,
+    "englishAboveKoreanOnScreen": true,
+    "koreanPerformanceToday": "없음 (2026-12-23 위키드 공식 홈페이지·musicalsofkorea·에스앤코 HISTORY 기준 — 2026.03.01 내한 종료, 차기 일정 미발표)"
+   },
+   "reviewHistory": [
+    {
+     "version": "v1",
+     "at": "2026-12-23 04:29",
+     "durationSec": 28.8,
+     "summary": "검수본 v1 — 〈위키드〉 고유 전체 포스터 톤(딥 포레스트 블랙·에메랄드 그린·길디드 골드, 두 마녀 실루엣과 에메랄드 시티) · 제목 위 에센셜 메시지 '초록 피부 마녀를, 누가 악이라 불렀는가' · 1900 〈오즈의 마법사〉 → 1995 그레고리 매과이어 소설 → 2003 브로드웨이 거슈윈 극장(23년·9,000회 이상) → 'Defying Gravity'·'Popular' → 2026 브로드웨이 23년·런던 20년·영화 2편·한국 내한(2026.03.01 종료) → 에센셜 메시지 루프. 내레이션 1.2배속, BGM=브로드웨이 오케스트럴 오리지널 인스트루멘탈(-17.2dB), 자극적 단어 0건, 커버 공연 일시·장소 없음",
+     "outcome": "검수 대기",
+     "feedback": null
+    },
+    {
+     "version": "v2",
+     "at": "2026-12-24 11:48",
+     "durationSec": 28.833,
+     "summary": "v1 피드백 반영 작품 중심 재제작 — c4를 For Good·두 마녀의 우정과 선택으로 교체, 지난 공연·투어·종료 날짜 정보 제거(설명란·타임스탬프·영문 자막·제목·출처), 커버·톤·BGM -17.2dB·atempo 1.2·한 가지 표기·자극어 0건 유지",
+     "outcome": "업로드 차단 — 일일 업로드 한도 도달로 중단, 한도 해제 후 재시도 대기",
+     "feedback": null
+    },
+    {
+     "version": "v2 (예약 업로드)",
+     "at": "2026-12-25 04:43",
+     "durationSec": 28.833,
+     "summary": "v2 작품 중심 재제작본을 예약 업로드 — 공개 예약 2026-12-25 11:00 KST, videoId u2NMRqPylQ8. 영문 자막 게시. v1(oGePcrbr45g) 비공개 전환.",
+     "outcome": "예약됨 — 2026-12-25 11:00 KST 공개",
+     "feedback": null
+    }
+   ],
+   "watchUrl": "https://www.youtube.com/watch?v=u2NMRqPylQ8",
+   "channel": "김뮤지컬 @김뮤지컬7 (UCani8hP5B_zaeZqzGtCmaFA)",
+   "publishedAt": "2026-12-24T09:34:00+09:00",
+   "pendingV2": {
+    "version": "v2 (작품 중심 재제작)",
+    "status": "scheduled_publish",
+    "uploaded": true,
+    "uploadState": "scheduled_publish",
+    "preparedAt": "2026-12-24 11:48 KST",
+    "revisionNote": "v1 피드백(`위키드 이미지난 공연내용은 빼야지 작품그대로`) 반영 — c4를 For Good·두 마녀의 우정과 선택으로 교체, 지난 공연·투어·종료 날짜 정보 전면 제거. 커버·딥 포레스트/에메랄드/골드 톤·BGM -17.2dB·atempo 1.20·`한 가지` 표기·자극적 단어 0건 유지.",
+    "youtubeTitle": "초록 피부 마녀를 누가 악이라 불렀나 | 뮤지컬 위키드",
+    "youtubeTitleLength": 30,
+    "essentialMessage": "초록 피부 마녀를 누가 악이라 불렀는가",
+    "hashtags": [
+     "#뮤지컬위키드",
+     "#위키드",
+     "#Wicked",
+     "#DefyingGravity",
+     "#뮤지컬해설"
     ],
-    "autoDeployNote": "2026-12-24 Mk 확정으로 검수 대기 모드에서 매일 2편 자동 예약 업로드로 전환 (auto_upload: true). 표준 템플릿(EP.04·EP.05·EP.06) 고정, 공연 중이 아닌 작품은 지난 공연 내용 제외·작품 자체 집중."
+    "pinnedComment": "〈위키드〉에서 가장 좋아하는 순간은 어느 쪽인가요? ① 'Defying Gravity'의 비상 ② 'Popular'의 발랄한 멜로디 ③ 'For Good'의 우정",
+    "deliverables": {
+     "video": "work/musical_shorts/ep05_wicked/short.mp4",
+     "videoCopy": "deliverables/kimmusical_ep05_v2/wicked_v2_short.mp4",
+     "coverCheck": "work/musical_shorts/ep05_wicked/cover_check.png",
+     "storyboard": "work/musical_shorts/ep05_wicked/preview_storyboard.png",
+     "subtitlesEn": "work/musical_shorts/ep05_wicked/en.srt",
+     "meta": "work/musical_shorts/ep05_wicked/meta.json",
+     "topic": "work/musical_shorts/ep05_wicked/topic.json",
+     "buildScript": "work/musical_shorts/ep05_wicked/build_wicked.py",
+     "uploadPrep": "work/musical_shorts/ep05_wicked/_upload/",
+     "uploadRecord": "deliverables/kimmusical_ep05_v2/upload_record.json",
+     "v1Backup": "work/musical_shorts/_archive/ep05_wicked_v1/"
+    },
+    "spec": {
+     "durationSec": 28.833,
+     "width": 1080,
+     "height": 1920,
+     "fps": 30,
+     "videoCodec": "h264 High / yuv420p",
+     "audioCodec": "aac 48000Hz 2ch",
+     "narrationTempo": 1.2,
+     "bgmVsNarrationDb": -17.2,
+     "meanVolumeDb": -18.1,
+     "maxVolumeDb": -3.1,
+     "sizeBytes": 19815727,
+     "sha256_16": "bde51c3bd210eaa9",
+     "faststart": true
+    },
+    "checks": {
+     "durationInRange27to32": true,
+     "tempo": 1.2,
+     "bgmVsNarrationDb": -17.2,
+     "bannedWordsHits": 0,
+     "noOneGajiPhrasing": true,
+     "coverNoOldPosterDates": true,
+     "coverUnchangedFromV1": true,
+     "workFocusedNoPastTour": true,
+     "c4WorkFocused": true,
+     "englishAboveKoreanOnScreen": true,
+     "titleUnder35": true,
+     "hashtagsCount": 5,
+     "koreanPastTourRemoved": "내한·블루스퀘어·드림씨어터·계명·100만·2025·2026.03·런던·웨스트엔드·영화·13억 — 설명란·타임스탬프·영문자막·컷·커버에서 0건"
+    },
+    "uploadBlock": {
+     "at": "2026-12-24 11:49 KST",
+     "channel": "김뮤지컬 @김뮤지컬7 (UCani8hP5B_zaeZqzGtCmaFA)",
+     "banner": "일일 업로드 한도 도달 — 일회성 인증을 통해 하루에 더 많은 동영상을 업로드하거나 24시간을 기다리세요. 인증하기",
+     "action": "브리프 지침대로 즉시 중단 — 반복 시도 없음, 전화 인증 없음. 대화상자 닫음. 업로드본·초안 미생성(Shorts 목록 10개 그대로).",
+     "v1Visibility": "공개 유지 (v2 공개 성공 후에만 비공개 전환)",
+     "evidence": "deliverables/kimmusical_ep05_v2/screenshots/01_upload_daily_limit_banner-2026-12-24-114943.png",
+     "retryNote": "화면에 해제 시각 표시 없음. 유튜브 일일 한도는 태평양 자정(2026-12-25 00:00 PT = 2026-12-25 17:00 KST, 서머타임 아님) 리셋으로 알려져 있으나 미확인이므로 2026-12-24 16:00 KST 이후 또는 24시간 경과 후 재시도 판단 필요."
+    },
+    "reviewHistory": [
+     {
+      "version": "v2",
+      "at": "2026-12-24 11:48",
+      "durationSec": 28.833,
+      "summary": "v1 피드백 반영 작품 중심 재제작 — c4를 'FOR GOOD · 우정과 선택 / 서로를 바꿔 놓은 두 마녀의 우정'(두 마녀가 함께 서 있는 오리지널 아트, For Good 가사 인용)으로 교체. 타임스탬프·설명란(작품 깊이 읽기)·영문 자막·영문 설명·제목('초록 피부 마녀를 누가 악이라 불렀나 | 뮤지컬 위키드')·출처를 작품 자체 중심으로 다시 씀. 한국 내한·지난 투어·종료 날짜·영화 정보 전면 제거. 커버·톤·BGM(-17.2dB)·atempo 1.2·한 가지 표기·자극적 단어 0건 유지.",
+      "outcome": "업로드 차단 — 일일 업로드 한도 도달로 중단, 한도 해제 후 재시도 대기"
+     }
+    ],
+    "videoId": "u2NMRqPylQ8",
+    "scheduledPublishAt": "2026-12-25T11:00:00+09:00",
+    "uploadedAt": "2026-12-25 04:43 KST",
+    "note": "2026-12-25 04:43 KST 예약 업로드 완료 — 11:00 공개 예약. 영문 자막 게시 완료. 댓글 2종은 공개 후 등록 예정."
+   },
+   "scheduledPublishAt": "2026-12-25T11:00:00+09:00",
+   "previousVersion": {
+    "version": "v1",
+    "videoId": "oGePcrbr45g",
+    "visibility": "비공개 (2026-12-25 05:09 KST 전환)",
+    "viewsAtSwitch": 52
+   },
+   "mainNumberComment": "🎵 〈위키드〉 대표 넘버 'Defying Gravity' 공식 영상 듣기\nhttps://www.youtube.com/watch?v=l0Bs_eaXaCo"
   },
-  "productionStandards": [
-    {
-      "key": "poster-tone",
-      "icon": "🎨",
-      "label": "포스터 톤",
-      "value": "흑백 / 포인트 컬러",
-      "detail": "첫 화면(0.00~1.18초)은 해당 작품 공식 포스터의 감성·색감·타이포그래피를 살린 고대비 포스터 톤. 흑백 누아르 + 작품별 포인트 컬러 1색으로 구성하고 어그로성 색 박스는 금지합니다. 공식 포스터 도용·크롭 없이 오리지널 생성 이미지로 재현합니다."
+  {
+   "ep": "EP.06",
+   "id": "jekyll-hyde",
+   "title": "지킬 앤 하이드",
+   "essentialMessage": "선과 악을 가르는 선 하나가 무너질 때, 남는 것은 누구인가",
+   "youtubeTitle": "1,543회의 밤 | 지킬 앤 하이드 남는 건 누구인가",
+   "status": "done",
+   "approval": {
+    "state": "approved",
+    "label": "업로드 지시 실행(브리프 승인 기준)",
+    "by": "Mk",
+    "quote": "브리프 확정 기준",
+    "at": "2026-12-24"
+   },
+   "finalVersion": "v1",
+   "uploaded": true,
+   "uploadState": "published",
+   "videoId": "LB372sKv2N0",
+   "youtubeUrl": "https://youtube.com/shorts/LB372sKv2N0",
+   "uploadNote": "2026-12-24 11:02 KST v1 공개 게시 완료 — https://youtube.com/shorts/LB372sKv2N0 (Studio 게시일 2026. 12. 24., 조회수 6·댓글 1 기준). 업로드 전 Shorts 목록에서 위키드·지킬앤하이드 중복 없음 확인(중복 정리 대상 없음). 제목 '1,543회의 밤 | 지킬 앤 하이드 남는 건 누구인가'(30자), 설명 2,925자(desc.txt 원문 2,923자 대비 개행 공백 2자 차이 허용 — 핵심 내용·타임스탬프·출처·해시태그 전부 포함, FNV-1a 3110915508), 카테고리 엔터테인먼트, 아동용 아니요, 유료 프로모션 아니요, AI 사용(변형 콘텐츠) 예, Shorts 리믹스 허용(동영상 및 오디오) ON, 퍼가기 ON, 동영상 언어 한국어, 댓글 켜짐/검토 기본/모든 사용자, 태그 10개(뮤지컬 지킬앤하이드·지킬앤하이드·Jekyll and Hyde·This Is the Moment·뮤지컬 해설·프랭크 와일드혼·홍광호·브로드웨이·김뮤지컬 +1), 썸네일 자동 생성 미리보기 이미지 1(첫 프레임 JEKYLL & HYDE 포스터 커버). 영문 자막 en.srt(5큐) 게시됨(2026. 12. 24.). 질문 댓글 등록(@김뮤지컬7 11:22 KST) — 고정 시도 시 전화번호 인증 문제로 일반 댓글로 유지.",
+   "deliverables": {
+    "video": "work/musical_shorts/ep06_jekyll_hyde/short.mp4",
+    "coverCheck": "work/musical_shorts/ep06_jekyll_hyde/cover_check.png",
+    "storyboard": "work/musical_shorts/ep06_jekyll_hyde/preview_storyboard.png",
+    "subtitlesEn": "work/musical_shorts/ep06_jekyll_hyde/en.srt",
+    "meta": "work/musical_shorts/ep06_jekyll_hyde/meta.json",
+    "topic": "work/musical_shorts/ep06_jekyll_hyde/topic.json",
+    "buildScript": "work/musical_shorts/ep06_jekyll_hyde/build_jekyll_hyde.py"
+   },
+   "spec": {
+    "durationSec": 31.6,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264 High / yuv420p",
+    "audioCodec": "aac 48000Hz 2ch",
+    "narrationTempo": 1.2,
+    "meanVolumeDb": -18.3,
+    "maxVolumeDb": -3.1,
+    "bgmVsNarrationDb": -17.2,
+    "sizeBytes": 20234521,
+    "sha256_16": "6438afab712ae79c",
+    "faststart": true
+   },
+   "hashtags": [
+    "#뮤지컬지킬앤하이드",
+    "#지킬앤하이드",
+    "#JekyllAndHyde",
+    "#ThisIsTheMoment",
+    "#뮤지컬해설"
+   ],
+   "pinnedComment": "〈지킬 앤 하이드〉에서 가장 마음이 떨리는 순간은 어느 쪽인가요? ① '지금 이 순간(This Is the Moment)'의 각오 ② '대결(Confrontation)'의 두 목소리 ③ 스무 해의 무대",
+   "checks": {
+    "resolution": "1080x1920",
+    "fps": "30/1",
+    "videoCodec": "h264 High / yuv420p",
+    "audioCodec": "aac 48000Hz 2ch",
+    "durationSec": 31.6,
+    "durationInRange27to32": true,
+    "faststart": true,
+    "tempo": 1.2,
+    "bgmVsNarrationDb": -17.2,
+    "bgmPresenceMinus16to18": true,
+    "meanVolumeDb": -18.3,
+    "maxVolumeDb": -3.1,
+    "noClippingOver0dB": true,
+    "titleUnder35": true,
+    "hashtagsCount": 5,
+    "bannedWordsScan": {
+     "scope": "대본·화면자막·커버·제목·설명란·고정댓글·타임스탬프·영문자막·메타 문구 전수",
+     "hits": 0,
+     "passed": true
     },
+    "noOneGajiPhrasing": true,
+    "coverNoOldPosterDates": true,
+    "fullPosterCover": true,
+    "uniqueJekyllHydeTone": true,
+    "posterNotReused": true,
+    "englishAboveKoreanOnScreen": true,
+    "koreanPerformanceToday": "없음 (2026-12-24 오디컴퍼니·musicalsofkorea·korshort 2026-12-21·더뮤지컬 기준 — 2025.08.31 20주년 투어 종료, 2026년 연극 종료, 차기 뮤지컬 시즌 미발표)"
+   },
+   "reviewHistory": [
     {
-      "key": "no-provocative",
-      "icon": "🚫",
-      "label": "자극적 단어 금지",
-      "value": "0건 전수 스캔",
-      "detail": "'살인', '거짓말' 같은 자극적·어그로성 단어는 대본·화면 자막·커버·제목·설명란·고정댓글·타임스탬프·영문 자막 전수 스캔 0건을 원칙으로 합니다."
-    },
-    {
-      "key": "tempo",
-      "icon": "⚡",
-      "label": "내레이션 1.2배속",
-      "value": "atempo 1.20 고정",
-      "detail": "전 채널 공통 표준인 1.2배속(atempo 1.20)을 고정 적용합니다. 27~32초 원형 루프 대본으로 마지막 문장이 첫 화면과 자연스럽게 이어지게 합니다."
-    },
-    {
-      "key": "number-style",
-      "icon": "✍️",
-      "label": "'한 가지' 표기",
-      "value": "\"1가지\" ✕ → \"한 가지\" ○",
-      "detail": "TTS가 '1가지'를 '일가지'로 오독하지 않도록 수량 표현은 '한 가지'·'두 가지'처럼 한글 표기를 사용합니다."
-    },
-    {
-      "key": "review-mode",
-      "icon": "🔎",
-      "label": "검수 후 배포",
-      "value": "auto_upload: false",
-      "detail": "매일 04:20 제작 → 오전 Mk 검수 → 승인 후 @김음악7 업로드. 자동배포로 전환하기 전까지 맨 앞의 '검수본'만 만듭니다."
-    },
-    {
-      "key": "format",
-      "icon": "📱",
-      "label": "쇼츠 규격",
-      "value": "1080×1920 · 30fps · H.264/AAC",
-      "detail": "세로형 풀스크린, +faststart, 27~32초. 음량은 평균 -18dB 안팎, 피크 0dB 미만으로 마스터링합니다."
-    },
-    {
-      "key": "metadata",
-      "icon": "🔍",
-      "label": "검색형 메타데이터",
-      "value": "타임스탬프 · 영문 자막 · 질문형 고정댓글",
-      "detail": "설명란에 검색어형 타임스탬프, 영문 자막(.srt), 1초 답변 가능한 질문형 고정댓글 1개, 핵심 해시태그 3~5개를 넣습니다. 제목은 35자 이내."
-    },
-    {
-      "key": "latest-info",
-      "icon": "📅",
-      "label": "최신 공연 정보",
-      "value": "제작 당일 기준 확인",
-      "detail": "제작 당일 기준으로 공연 기간·장소·캐스팅·기념 시즌을 공식 예매처와 공지에서 확인해 대본·메타에 반영합니다."
-    },
-    {
-      "key": "ai-disclosure",
-      "icon": "🤖",
-      "label": "AI 표시 · 설정",
-      "value": "AI 생성 표기 · 리믹스 허용 ON",
-      "detail": "화면과 설명란에 AI 생성 이미지·음성·음악 사용을 표기합니다. madeForKids false, 변형 콘텐츠 '예', 리믹스/샘플링 허용 ON."
+     "version": "v1",
+     "at": "2026-12-24 04:30",
+     "durationSec": 31.6,
+     "summary": "검수본 v1 — 〈지킬 앤 하이드〉 고유 전체 포스터 톤(딥 버건디·크림슨·블랙 빅토리아 고딕, 거울에 비친 두 실루엣 대비) · 제목 위 에센셜 메시지 '선과 악을 가르는 선 하나, 무너지면 남는 건 누구인가' · 세리프 'JEKYLL & HYDE' 타이포 · 1886 스티븐슨 원작 → 1990 휴스턴 초연·1997 브로드웨이 1,543회 → '지금 이 순간'·'대결' → 2024~25 20주년 서울 33만·11개 도시 투어 종료·차기 시즌 미발표 → 에센셜 메시지 루프. 내레이션 1.2배속, BGM=빅토리아 고딕 오케스트럴 오리지널 인스트루멘탈(-17.2dB), 자극적 단어 0건, 커버 공연 일시·장소·연도 없음",
+     "outcome": "검수 대기",
+     "feedback": null
     }
-  ],
-  "curationNote": "2026-12-20 기준 확인한 공연·명작 맥락입니다. 공연 기간·캐스팅·예매 일정은 바뀔 수 있으므로 제작 당일 공식 예매처와 제작사 공지에서 다시 확인합니다.",
-  "musicals": [
-    {
-      "id": "chicago",
-      "ep": "EP.01",
-      "source": "series",
-      "sourceLabel": "EP.01 제작 완료",
-      "category": "재즈 · 풍자",
-      "title": "시카고",
-      "originalTitle": "Chicago",
-      "composer": "존 칸더 · 프레드 엡 · 밥 포시 (1975) · 모린 왓킨스 1926년 희곡 원작",
-      "posterAccent": "#E1121F",
-      "posterPalette": [
-        "#050506",
-        "#F5F5F5",
-        "#E1121F"
-      ],
-      "posterTone": "흑백 누아르 인물 패널 + 얇은 시카고 레드 구분선 + 글리터 레드 'CHICAGO' 타이포",
-      "firstFrameIdea": "1924년 시카고·금주법과 재즈의 시대 → '한 재판'을 고대비 세로 카피로",
-      "hook": "사실보다 화려한 쇼가 마음을 흔들 때, 우리는 무엇을 진실이라 믿는가.",
-      "summary": "1924년 시카고의 한 재판에서 출발해 1926년 모린 왓킨스의 희곡, 1975년 존 칸더·프레드 엡의 뮤지컬로 이어진 작품. 금주법 시대의 재즈 'All That Jazz'와 법정을 무대로 바꾼 'Razzle Dazzle'을 통해 언론·쇼·진실의 의미를 묻습니다.",
-      "whyNow": "1996년 브로드웨이 리바이벌 30주년이자 아이비가 한국인 최초로 브로드웨이 〈시카고〉 록시 하트 역에 오른 해. 2026.12.5~2027.3.14 LG아트센터 서울 LG SIGNATURE 홀 공연 중.",
-      "signatureNumbers": [
-        "All That Jazz",
-        "Razzle Dazzle",
-        "Cell Block Tango"
-      ],
-      "performance": {
-        "status": "공연 중",
-        "statusTone": "live",
-        "period": "2026.12.05 ~ 2027.03.14",
-        "venue": "LG아트센터 서울 LG SIGNATURE 홀",
-        "cast": "벨마 켈리 최정원·윤공주·린아 / 록시 하트 아이비·티파니 영·김수하 / 빌리 플린 박건형·에녹",
-        "note": "145분 · 만 14세 이상 · VIP·OP 17만~A 8만 원 · 3차 티켓 2026.12.16 오픈(조기예매 15% 할인 ~12.22)"
-      },
-      "sources": [
-        {
-          "name": "LG아트센터 서울 — 뮤지컬 〈시카고〉 공연 상세",
-          "url": "https://www.lgart.com/product/ko/performance/252983"
-        },
-        {
-          "name": "연합뉴스 2026-12-10 「‘시카고’ 개막…브로드웨이 데뷔한 아이비」",
-          "url": "https://www.yna.co.kr/view/AKR20261210187600005"
-        },
-        {
-          "name": "한겨레 2026-10-15 「조승우 복귀작부터 첫 내한 ‘해밀턴’까지…연말 뮤지컬 대작 ‘풍년’」",
-          "url": "https://www.hani.co.kr/arti/culture/music/1282554.html"
-        }
-      ]
-    },
-    {
-      "id": "kinky-boots",
-      "ep": "EP.02",
-      "source": "series",
-      "sourceLabel": "EP.02 검수 승인 · v3 공개 업로드 완료",
-      "category": "실화 · 브로드웨이 팝",
-      "title": "킹키부츠",
-      "originalTitle": "Kinky Boots",
-      "composer": "신디 로퍼 (음악·작사) · 하비 피어스타인 (극본) · 제리 미첼 (연출·안무)",
-      "posterAccent": "#E5122E",
-      "posterPalette": [
-        "#FFF9F4",
-        "#E5122E",
-        "#FF2D87",
-        "#FFC226"
-      ],
-      "posterTone": "화이트 스튜디오 + 레드 글리터 하이힐 롱부츠 + 팝 레드·핫핑크·스파클 골드 브로드웨이 팝",
-      "firstFrameIdea": "1999년 노샘프턴 구두 공장 실화 → 깨끗한 첫 화면 'KINKY BOOTS · 편견을 딛고 세상이 바뀔 때' (옛날 날짜 문구 없음)",
-      "hook": "남의 시선이 아닌 있는 그대로의 나 — 생각이 바뀌면 세상도 바뀐다.",
-      "summary": "1999년 영국 노샘프턴의 수제 구두 공장 W.J. Brooks 실화에서 출발해 2005년 영화, 2013년 브로드웨이 뮤지컬(토니상 6관왕)로 이어진 작품. 신디 로퍼의 글램 팝·디스코·소울과 'You change the world when you change your mind'(Just Be) 메시지를 담았습니다.",
-      "whyNow": "2026년 12월 현재 국내 공연은 없습니다. 7연(2025.12.17~2026.3.29 샤롯데씨어터)이 약 14만 관객을 모았고, 8연이 2027.11~2028.02 충무아트센터 대극장에서 예정입니다. 2026 런던 콜리시엄 리바이벌(3.17~7.11)과 중국 투어(2026.11~)가 진행 중입니다.",
-      "signatureNumbers": [
-        "Raise You Up / Just Be",
-        "Land of Lola",
-        "Everybody Say Yeah"
-      ],
-      "performance": {
-        "status": "명작 아카이브",
-        "statusTone": "idle",
-        "period": "국내 공연 없음 · 8연 2027.11~2028.02 예정",
-        "venue": "충무아트센터 대극장 (2027 8연 예정)",
-        "cast": "8연 캐스팅 미정",
-        "note": "7연 2025.12.17~2026.3.29 샤롯데씨어터 약 14만 관객 · 2026 런던 콜리시엄 리바이벌(3.17~7.11) · 중국 투어(2026.11~) · 실제 W.J. Brooks는 2000년 폐업, 뮤지컬은 각색"
-      },
-      "sources": [
-        {
-          "name": "Kinky Boots (musical) — Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Kinky_Boots_(musical)"
-        },
-        {
-          "name": "Kinky Boots (film) — Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Kinky_Boots_(film)"
-        },
-        {
-          "name": "BBC News 2013-06-18 — Kinky Boots inspiration comes out of the shadows",
-          "url": "https://www.bbc.co.uk/news/entertainment-arts-22940451"
-        },
-        {
-          "name": "Theatre Beijing — Broadway Original Musical Kinky Boots (2026-09-17)",
-          "url": "https://www.theatrebeijing.com/whats_on/drama/2026/broadway_original_musical_kinky_boots.html"
-        }
-      ]
-    },
-    {
-      "id": "phantom",
-      "ep": "EP.03",
-      "source": "rec",
-      "sourceLabel": "추천 · 개막 임박",
-      "category": "오페라 · 고딕 로맨스",
-      "title": "오페라의 유령",
-      "originalTitle": "The Phantom of the Opera",
-      "composer": "앤드루 로이드 웨버 · 찰스 하트 · 가스턴 르루 원작",
-      "posterAccent": "#C9A227",
-      "posterPalette": [
-        "#0B0B0C",
-        "#F5F1E6",
-        "#C9A227"
-      ],
-      "posterTone": "흑백 가면·촛대 실루엣 + 앤티크 골드 포인트 1색",
-      "firstFrameIdea": "가면과 촛대가 떠 있는 지하 호수 — '가면 뒤의 천재' 질문 카피",
-      "hook": "가면 뒤의 천재는 왜 사랑 대신 음악을 택했는가.",
-      "summary": "19세기 파리 오페라하우스 지하에 숨어 사는 '유령'과 그의 음악으로 성장하는 크리스틴, 그리고 라울의 이야기. 1톤 규모의 샹들리에와 지하 호수 무대, 'The Music of the Night'·'All I Ask of You'로 40년 넘게 사랑받은 대표작입니다.",
-      "whyNow": "세계 초연 40주년·한국 초연 25주년 스페셜 시즌. 2026.12.22 개막(프리뷰 12.18~20), 2027.2.28까지 블루스퀘어 우리은행홀. 팬텀 최재림·전동석·박강현 / 크리스틴 이해원·최선호 / 라울 송원근·김성식.",
-      "signatureNumbers": [
-        "The Phantom of the Opera",
-        "The Music of the Night",
-        "All I Ask of You"
-      ],
-      "performance": {
-        "status": "개막 임박 · 12.22",
-        "statusTone": "wait",
-        "period": "2026.12.22 ~ 2027.02.28 (프리뷰 12.18~20)",
-        "venue": "블루스퀘어 우리은행홀",
-        "cast": "유령 최재림·전동석·박강현 / 크리스틴 이해원·최선호 / 라울 송원근·김성식",
-        "note": "150분(인터미션 20분) · 만 8세 이상 · VIP 19만~A 9만 원 · 월 공연 없음"
-      },
-      "sources": [
-        {
-          "name": "뮤지컬 〈오페라의 유령〉 공식 홈페이지 — 공연 일정",
-          "url": "https://www.phantomoftheopera.co.kr/Tickets/TourList"
-        },
-        {
-          "name": "블루스퀘어 — 뮤지컬 〈오페라의 유령〉 공연 정보",
-          "url": "https://www.bluesquare.kr/pages/whatson/view.php?id=847"
-        },
-        {
-          "name": "국민일보 2026-11-27 「‘오페라의 유령’ ‘해밀턴’ ‘시카고’⋯ 대극장 뮤지컬 쏟아진다」",
-          "url": "https://www.kmib.co.kr/article/20261127500933"
-        }
-      ]
-    },
-    {
-      "id": "lesmis",
-      "ep": "EP.04",
-      "source": "series",
-      "sourceLabel": "EP.04 검수본 제작 완료 · 2026-12-22",
-      "category": "서사 · 혁명",
-      "title": "레미제라블",
-      "originalTitle": "Les Misérables",
-      "composer": "클로드-미셸 쇤베르크 · 알랭 부블릴 · 빅토르 위고 원작",
-      "posterAccent": "#8C1D18",
-      "posterPalette": [
-        "#0B0B0C",
-        "#EFE9DD",
-        "#8C1D18"
-      ],
-      "posterTone": "흑백 바리케이드 실루엣 + 깊은 혁명 레드 포인트 1색",
-      "firstFrameIdea": "어두운 거리 위 깃발과 촛불 — '용서와 선택' 질문 카피",
-      "hook": "용서받지 못한 과거도 한 사람의 선한 선택으로 바뀔 수 있는가.",
-      "summary": "빵 한 덩이를 위해 감옥에 갇힌 장발장이 주교의 용서를 만나 새 삶을 사는 이야기. 자베르와의 추격, 코제트·마리우스, 1832년 파리의 바리케이드까지 — 'I Dreamed a Dream'·'One Day More'·'Do You Hear the People Sing?'으로 이어지는 서사 뮤지컬의 정점입니다.",
-      "whyNow": "2024년 세 번째 시즌 이후 2028년 5~8월 네 번째 한국 시즌(블루스퀘어) 개막이 확정됐습니다(2026-11-02 발표). 지금 파리 테아트르 뒤 샤틀레에서는 프랑스어 프로덕션(2026.11.11~2027.1.10)이 공연 중입니다.",
-      "signatureNumbers": [
-        "I Dreamed a Dream",
-        "One Day More",
-        "Do You Hear the People Sing?"
-      ],
-      "performance": {
-        "status": "차기 시즌 예고 · 2028",
-        "statusTone": "wait",
-        "period": "2028.05 ~ 2028.08 (한국 4번째 시즌)",
-        "venue": "블루스퀘어 (서울)",
-        "cast": "주요 배역 공개 오디션 진행 중",
-        "note": "프랑스어 프로덕션: 테아트르 뒤 샤틀레 2026.11.11~2027.1.10 · 웨스트엔드 40년 넘게 장기 공연"
-      },
-      "sources": [
-        {
-          "name": "세계일보 2026-11-02 「뮤지컬 ‘레미제라블’, 2028년 5월 네 번째 시즌 개막」",
-          "url": "https://www.segye.com/newsView/20261102507987"
-        },
-        {
-          "name": "Théâtre du Châtelet — Les Misérables (2026.11.11~2027.1.10)",
-          "url": "https://www.chatelet.com/programmation/26-27/les-miserables-2026/"
-        }
-      ]
-    },
-    {
-      "id": "wicked",
-      "ep": "EP.05",
-      "source": "series",
-      "sourceLabel": "EP.05 v2 작품 중심 재제작 완료 · 업로드 일일 한도 차단 (v1 공개 유지)",
-      "category": "판타지 · 우정",
-      "title": "위키드",
-      "originalTitle": "Wicked",
-      "composer": "스티븐 슈워츠 (음악·가사) · 위니 홀즈만 (극본) · 그레고리 매과이어 1995년 소설 원작",
-      "posterAccent": "#2E8B57",
-      "posterPalette": [
-        "#07140F",
-        "#0E241B",
-        "#2E8B57",
-        "#D9A441",
-        "#F5CD78"
-      ],
-      "posterTone": "딥 포레스트 블랙·에메랄드 그린 + 길디드 골드 광선 + 검은 모자와 망토의 두 마녀 실루엣 + 에메랄드 시티 (전체 포스터)",
-      "firstFrameIdea": "화면 전체가 한 장의 포스터 — 제목 위 에센셜 메시지 '초록 피부 마녀를, 누가 악이라 불렀는가', 중앙 'WICKED' (WICK 골드 · ED 에메랄드)",
-      "hook": "초록 피부 마녀를 누가 악이라 불렀는가 — 선과 악은 타고나는 걸까, 이름 붙이는 쪽이 정하는 걸까.",
-      "summary": "초록 피부의 엘파바와 금발의 글린다, 《오즈의 마법사》 프리퀄. 1995년 그레고리 매과이어의 소설을 원작으로 스티븐 슈워츠가 음악·가사를, 위니 홀즈만이 극본을 써 2003년 브로드웨이 거슈윈 극장에 올랐습니다. 'Defying Gravity'·'Popular'·'For Good'으로 착한 아이와 나쁜 아이의 이름표가 누가 붙인 것인지 되묻습니다.",
-      "whyNow": "브로드웨이 2003년 개막 이후 23년·9,000회 이상(거슈윈 극장, 2026-12-18 기준), 웨스트엔드 아폴로 빅토리아 2006년 개막 20주년(2027.12.11까지 예매 연장, 2026-12-17 발표). 2024년 〈위키드〉 1부·2025년 2부 〈위키드: 포 굿〉 두 영화가 전 세계에서 개봉해 두 편 합계 약 13억 달러를 기록했습니다. 한국은 20주년 인터내셔널 투어 내한(서울 2025.07.12~10.26 → 부산 2025.11.13~2026.01.18 → 대구 2026.02.05~03.01)이 2026년 3월 1일 막을 내렸고, 2026년 12월 23일 현재 국내 공연·차기 일정은 없습니다.",
-      "signatureNumbers": [
-        "Defying Gravity",
-        "Popular",
-        "For Good"
-      ],
-      "performance": {
-        "status": "명작 아카이브 · 브로드웨이 23년",
-        "statusTone": "idle",
-        "period": "국내 공연 없음 · 내한 2025.07.12~2026.03.01 종료 · 브로드웨이 2003~현재 · 웨스트엔드 2006~현재",
-        "venue": "블루스퀘어 신한카드홀 → 드림씨어터(부산) → 계명아트센터(대구) · Gershwin Theatre(뉴욕) · Apollo Victoria Theatre(런던)",
-        "cast": "내한 캐스트: 엘파바 셰리든 아담스 / 글린다 코트니 몬스마 · 브로드웨이(2026-12): 엘파바 케리 르네 풀러 / 글린다 엠마 플린",
-        "note": "170분 · 만 8세 이상 · 2025.09.06 한국 누적 관객 100만 돌파 · 2004 토니상 3관왕(여우주연상·의상상·무대디자인상) · 2026.12 현재 국내 일정 없음"
-      },
-      "sources": [
-        {
-          "name": "뮤지컬 〈위키드〉 공식 홈페이지 — 공연 일정",
-          "url": "https://www.wickedthemusical.co.kr/Tickets/TourList"
-        },
-        {
-          "name": "From Broadway 2026-12-18 — Guide to Wicked on Broadway",
-          "url": "https://news.frombroadway.com/post/guide-to-wicked-on-broadway"
-        },
-        {
-          "name": "British Theatre 2026-12-17 — Wicked extends West End booking to December 2027",
-          "url": "https://www.britishtheatre.com/posts/wicked-extends-west-end-booking-december-2027"
-        },
-        {
-          "name": "이데일리 2025-09-08 — 뮤지컬 ‘위키드’ 누적 관객 100만 돌파",
-          "url": "https://www2.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02771606642298152"
-        },
-        {
-          "name": "Box Office Mojo — Wicked franchise (Worldwide)",
-          "url": "https://www.boxofficemojo.com/franchise/fr3661991685/?area=XWW"
-        },
-        {
-          "name": "musicalsofkorea.com — 현재 공연 중인 한국 뮤지컬 일정표 (2026-12-21 확인)",
-          "url": "https://www.musicalsofkorea.com/k-musical-timetable-current"
-        }
-      ]
-    },
-    {
-      "id": "jekyll-hyde",
-      "ep": "EP.06",
-      "source": "rec",
-      "sourceLabel": "EP.06 검수본 제작 완료 · 2026-12-24",
-      "category": "고딕 · 이중인격",
-      "title": "지킬 앤 하이드",
-      "originalTitle": "Jekyll & Hyde",
-      "composer": "프랭크 와일드혼 · 레슬리 브리커스 · R.L. 스티븐슨 원작",
-      "posterAccent": "#B72038",
-      "posterPalette": [
-        "#0A0708",
-        "#4A1220",
-        "#6E1B2E",
-        "#B72038",
-        "#EFE9DD"
-      ],
-      "posterTone": "딥 버건디·블랙의 빅토리아 고딕 + 크림슨 빛·아이보리 가스등 + 거울에 비친 두 실루엣의 대비",
-      "firstFrameIdea": "거울 앞 검은 테일코트 신사와 거울 속 크림슨 그림자 — '선과 악을 가르는 선 하나' 메시지 + 중앙 'JEKYLL & HYDE'",
-      "hook": "선과 악을 가르는 선 하나가 무너질 때, 남는 것은 누구인가.",
-      "summary": "자신의 이론을 사람에게 시험하려는 지킬 박사가 또 다른 자아 '하이드'로 갈라지는 이야기. '지금 이 순간(This Is the Moment)'과 '대결(Confrontation)'이 선과 악이 한 몸에 공존하는 인간의 얼굴을 보여줍니다. 1990년 휴스턴 앨리 시어터 세계 초연, 1997년 브로드웨이 플리머스 극장에서 1,543회 공연, 2004년 코엑스 오디토리움 한국 초연 이후 2024~25년 20주년 시즌까지 10번의 프로덕션.",
-      "whyNow": "국내 라이선스 뮤지컬은 2024~25년 20주년 시즌(블루스퀘어 신한카드홀 2024.11.29~2025.05.18)과 전국 11개 도시 투어(2025.05.26~08.31 천안 종료) 이후, 2026년 12월 24일 현재 국내 공연·다음 시즌 일정이 없습니다. 2026년에는 같은 원작의 연극 〈지킬앤하이드〉(게리 맥네어 각색, 링크더스페이스 2026.03.16~08.23)가 공연을 마쳤습니다.",
-      "signatureNumbers": [
-        "This Is the Moment",
-        "Confrontation",
-        "Take Me as I Am"
-      ],
-      "performance": {
-        "status": "명작 아카이브",
-        "statusTone": "idle",
-        "period": "국내 공연 없음 · 20주년 시즌 2024.11.29~2025.05.18 · 전국 투어 2025.05.26~08.31 종료 · 차기 시즌 미발표",
-        "venue": "블루스퀘어 신한카드홀(20주년) · 전국 11개 도시 · 브로드웨이 플리머스 극장(1997~2001)",
-        "cast": "20주년: 지킬/하이드 홍광호·신성록·최재림·전동석·김성철 / 루시 윤공주·선민·김환희·린아·아이비 / 엠마 조정은·최수진·손지수·이지혜",
-        "note": "170분(인터미션 20분) · 만 14세 이상 · 2004.07.24 코엑스 오디토리움 한국 초연 · 서울 약 33만·객석 점유율 95%·국내 누적 215만 · 2026.12 현재 국내 공연·차기 일정 없음"
-      },
-      "sources": [
-        {
-          "name": "Frank Wildhorn 공식 홈페이지 — Jekyll & Hyde",
-          "url": "https://www.frankwildhorn.com/musicaltheatreworksoffrankwildhorn/jekyll-and-hyde",
-          "note": "1990 휴스턴 앨리 시어터 세계 초연 · 1997.04.28 브로드웨이 플리머스 극장 개막 · 1,543회 · 토니상 4개 부문 후보"
-        },
-        {
-          "name": "Wikipedia — Jekyll & Hyde (musical)",
-          "url": "https://en.wikipedia.org/wiki/Jekyll_%26_Hyde_(musical)",
-          "note": "1990.05 앨리 시어터 초연, 1997 브로드웨이, 2001.01.07 폐막(1,543회), 2013 마퀴스 리바이벌(30회)"
-        },
-        {
-          "name": "IBDB — Jekyll & Hyde (Original Broadway, 1997)",
-          "url": "https://www.ibdb.com/broadway-production/jekyll-hyde-4750",
-          "note": "개막 1997.04.28 · 폐막 2001.01.07 · 1,543회 · 프리뷰 45회"
-        },
-        {
-          "name": "Playbill 1997-05-05 — The 1997 Tony Nominations",
-          "url": "https://playbill.com/article/the-1997-tony-nominations-com-329161",
-          "note": "토니상 4개 부문 후보(남우주연 로버트 쿠치올리·극본·의상·조명)"
-        },
-        {
-          "name": "오디컴퍼니 — 지킬앤하이드 20주년",
-          "url": "https://odmusical.com/production/view?ca_id=02&idx=185",
-          "note": "2024.11.29~2025.05.18 블루스퀘어 신한카드홀 · 10번째 프로덕션 · 캐스팅"
-        },
-        {
-          "name": "이데일리 2025-05-19 — 20주년 '지킬앤하이드', 서울 공연 대장정 마무리…33만 관객 동원",
-          "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01640006642170560",
-          "note": "서울 약 33만 관객 · 누적 215만 · 객석 점유율 95% · 2025.05.26 대구부터 전국 투어"
-        },
-        {
-          "name": "연합뉴스 2025-03-04 — 뮤지컬 '지킬앤하이드' 국내 누적 200만 관객 기록",
-          "url": "https://www.yonhapnewstv.co.kr/news/AKR20250304142418757",
-          "note": "2025.03.02 누적 1,818회 · 200만 관객 돌파 · 2004년 초연"
-        },
-        {
-          "name": "더뮤지컬 2026-05-11 — 연극 <지킬앤하이드> 연장 공연 돌입",
-          "url": "https://www.themusical.co.kr/News/Detail?num=14685",
-          "note": "연극 〈지킬앤하이드〉 2026.06.12~08.23 연장 · 뮤지컬과 별개 작품"
-        },
-        {
-          "name": "korshort 2026-12-21 — 뮤지컬 지킬앤하이드 2027 기다리며 짚어본 매력",
-          "url": "https://modoo.io/content/247581",
-          "note": "2026.12 현재 2027년 공연·캐스팅 발표 없음 · 20주년 서울 2024.11.29~2025.05.18"
-        },
-        {
-          "name": "musicalsofkorea.com — 현재 공연 중인 한국 뮤지컬 일정표 (2026-12-24 확인)",
-          "url": "https://www.musicalsofkorea.com/ko/k-musical-timetable-current",
-          "note": "2026~2027 국내 주요 극장 라인업에 지킬 앤 하이드 없음 — 현재 공연 없음 확인"
-        }
-      ]
-    },
-    {
-      "id": "hadestown",
-      "ep": "EP.07",
-      "source": "series",
-      "sourceLabel": "EP.07 검수본 제작 완료 · 2026-12-21",
-      "category": "신화 · 포크 재즈",
-      "title": "하데스타운",
-      "originalTitle": "Hadestown",
-      "composer": "아나이스 미첼 (음악·가사·극본)",
-      "posterAccent": "#E8382F",
-      "posterPalette": [
-        "#07161E",
-        "#123D42",
-        "#D9A441",
-        "#F8EFDD",
-        "#E8382F"
-      ],
-      "posterTone": "딥 미드나이트 틸·에메랄드 어둠 + 앤티크 골드 아르데코 프레임 + 선홍빛 카네이션 한 송이 + 지하 호박빛 공장 도시 (전체 포스터)",
-      "firstFrameIdea": "화면 전체가 한 장의 포스터 — 제목 위 에센셜 메시지 '슬픈 노래지만, 우리는 다시 노래한다', 중앙 'HADESTOWN' (HADES 골드·TOWN 크림슨)",
-      "hook": "슬픈 노래지만, 우리는 다시 노래한다 — 돌아보지 못한 사랑, 그래도 이야기는 다시 시작된다.",
-      "summary": "아나이스 미첼이 음악·가사·극본을 쓰고 레이첼 채프킨이 연출한 뮤지컬. 오르페우스와 에우리디케, 하데스와 페르세포네 두 신화를 포크·재즈·블루스 음악과 1930년대 산업 지하 도시의 무대 이미지로 다시 씁니다. 'Road to Hell'·'Wait for Me'·'Way Down Hadestown'·'Epic III'가 사랑과 의심, 계절의 순환을 노래하고, '슬픈 노래지만 우리는 다시 노래한다'는 에센셜 메시지로 모든 세대가 다시 부르는 노래가 됩니다.",
-      "whyNow": "2021년 초연·2024년 재연(샤롯데씨어터) 이후 2026년 12월 21일 기준 국내 공연 일정은 없습니다. 2026년 7월 24일 브로드웨이 원년 캐스트 5인(리브 카니·안드레 드 쉴즈·앰버 그레이·에바 노블레자다·패트릭 페이지)이 출연한 실황 영화 〈Hadestown: The Musical〉이 북미에서 개봉해 첫 주말 1,020만 달러를 기록했고, 10월 13일 영국·아일랜드·호주·뉴질랜드에서도 공개됐습니다. 웨스트엔드 리릭 극장에서 2024년 2월 개막 이후 공연 중이고 브로드웨이 월터 커 극장에서도 계속 공연 중이며, 2027년 2월 19일 레스터 커브 극장에서 영국·아일랜드 투어가 시작됩니다(캐스팅 2026-12-09 발표).",
-      "signatureNumbers": [
-        "Wait for Me",
-        "Way Down Hadestown",
-        "Epic III"
-      ],
-      "performance": {
-        "status": "명작 아카이브 · 2026 실황 영화",
-        "statusTone": "idle",
-        "period": "국내 2021.09.07~2022.02.27 초연 · 2024.07.12~10.06 재연 · 2026.12.21 현재 국내 공연 없음",
-        "venue": "LG아트센터(초연) · 샤롯데씨어터(재연) · Lyric Theatre(런던) · Walter Kerr Theatre(뉴욕)",
-        "cast": "오리지널 브로드웨이: 리브 카니·안드레 드 쉴즈·앰버 그레이·에바 노블레자다·패트릭 페이지 / 한국 초연: 조형균·박강현·시우민(오르페우스), 김환희·김수하(에우리디케) / 2024 재연: 최정원(한국 최초 여성 헤르메스)",
-        "note": "2019 브로드웨이 토니상 8관왕(작품상·음악상 포함) · 2020 그래미 최고 뮤지컬 앨범상 · 2021 한국 초연 제6회 한국뮤지컬어워즈 대상·남자주연상(박강현)·여자조연상(김선영) 3관왕"
-      },
-      "sources": [
-        {
-          "name": "Wikipedia — Hadestown (musical)",
-          "url": "https://en.wikipedia.org/wiki/Hadestown_(musical)"
-        },
-        {
-          "name": "Bleecker Street — Hadestown: The Musical",
-          "url": "https://bleeckerstreetmedia.com/hadestown-the-musical"
-        },
-        {
-          "name": "The Hollywood Reporter 2026-07-23 — Hadestown Live Capture Film Set To Hit Theaters",
-          "url": "https://www.hollywoodreporter.com/movies/movie-features/hadestown-film-theaters-1236655094/"
-        },
-        {
-          "name": "Playbill 2026-08-14 — Hadestown Film Sets U.K. Release Date",
-          "url": "https://playbill.com/article/hadestown-film-with-original-broadway-leads-sets-u-k-release-date-watch-the-trailer"
-        },
-        {
-          "name": "BroadwayWorld 2026-12-09 — Cast Set For HADESTOWN UK and Ireland Tour",
-          "url": "https://www.broadwayworld.com/westend/article/Cast-and-Creative-Team-Set-For-HADESTOWN-UK-and-Ireland-Tour-20261209"
-        },
-        {
-          "name": "London Theatre 2026-01-26 — Hadestown reveals new West End cast",
-          "url": "https://www.londontheatre.co.uk/theatre-news/news/hadestown-reveals-new-west-end-cast"
-        },
-        {
-          "name": "연합뉴스 2022-01-10 — 제6회 한국뮤지컬어워즈 대상에 '하데스타운'",
-          "url": "https://www.yna.co.kr/view/AKR20220110157700005"
-        },
-        {
-          "name": "musicalsofkorea.com — 현재 공연 중인 한국 뮤지컬 일정표 (2026-12-21)",
-          "url": "https://www.musicalsofkorea.com/ko/k-musical-timetable-current"
-        }
-      ]
-    },
-    {
-      "id": "hamilton",
-      "ep": "EP.08",
-      "source": "series",
-      "sourceLabel": "EP.08 검수본 제작 완료 · 2026-12-25 (Mk 최우선 지정)",
-      "category": "힙합 · 역사",
-      "title": "해밀턴",
-      "originalTitle": "Hamilton",
-      "composer": "린마누엘 미란다 (극본·음악·가사) · 론 처나우 평전 원작",
-      "posterAccent": "#CDA44A",
-      "posterPalette": [
-        "#0B0A09",
-        "#1E1A16",
-        "#CDA44A",
-        "#F0CD78",
-        "#F5ECD6"
-      ],
-      "posterTone": "차콜 블랙·빈티지 파치먼트 바탕 + 텍스처 살아 있는 거대한 황금 별 + 별의 윗점 자리에 한 팔을 하늘로 치켜든 18세기 프록코트 실루엣 + 18세기 뉴욕 항구 스카이라인 + 호박빛 새벽 광채 (전체 포스터)",
-      "firstFrameIdea": "화면 전체가 한 장의 포스터 — 제목 위 에센셜 메시지 '누가 당신의 이야기를 들려줄 것인가', 중앙 'HAMILTON' (세리프, HAMIL 파치먼트골드 · TON 웜 골드)",
-      "hook": "누가 당신의 이야기를 들려줄 것인가 — 기회를 붙잡는 야망과 오늘의 선택이 남는 이야기를 만든다.",
-      "summary": "린마누엘 미란다가 극본·음악·가사를 쓰고 론 처나우의 평전 《알렉산더 해밀턴》을 원작으로 만든 뮤지컬. 카리브해의 고아 소년이 뉴욕에 닿아 글과 말로 운명을 다시 쓰고, 워싱턴의 부관과 초대 재무장관을 거치며 《연방주의자 논고》를 남기기까지의 일생을 힙합·R&B·재즈·브로드웨이 사운드로 풀어냅니다. 'My Shot'·'The Room Where It Happens'·'History Has Its Eyes on You'·'Who Lives, Who Dies, Who Tells Your Story'가 야망과 선택, 그리고 이야기의 주인을 묻습니다.",
-      "whyNow": "Mk가 2026-12-24 최우선 지정한 차기 작품. 2026-12-25 기준 국내 공연 일정이 확인되지 않아 지난 공연·날짜·극장 정보 없이 작품 자체에만 집중했습니다. 로컬 검수본 제작(업로드·예약·Studio 접속 없음).",
-      "signatureNumbers": [
-        "My Shot",
-        "The Room Where It Happens",
-        "History Has Its Eyes on You",
-        "Who Lives, Who Dies, Who Tells Your Story"
-      ],
-      "performance": {
-        "status": "명작 아카이브 · 작품 집중",
-        "statusTone": "idle",
-        "period": "국내 공연 일정 없음 (2026-12-25 기준)",
-        "venue": "—",
-        "cast": "—",
-        "note": "브로드웨이 초연 · 토니상 16개 부문 후보·11관왕(작품상 포함) · 2016 퓰리처 드라마상 · 그래미 최우수 뮤지컬 앨범상 · 'America then, told by America now'"
-      },
-      "sources": [
-        {
-          "name": "Hamilton (musical) — Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Hamilton_(musical)",
-          "note": "린마누엘 미란다 극본·음악·가사, 론 처나우 평전 원작, 힙합·R&B·팝·소울, 토니상 16개 부문 후보·11관왕, 2016 퓰리처 드라마상, 'America then, told by America now', 악기 편성(키보드 2·베이스·기타·드럼·퍼커션·바이올린 3·첼로)"
-        },
-        {
-          "name": "V&A Collections — Hamilton poster (SpotCo, 2015)",
-          "url": "https://collections.vam.ac.uk/item/O1500014/hamilton-poster-spotco/",
-          "note": "검은 별 + 골드 배경 + 별의 윗점 자리에 한 팔을 올린 실루엣 — 톤 참고용"
-        },
-        {
-          "name": "Natasha Visosky — Hamilton: Superstar, A Semiotic Poster Analysis (Medium, 2020-11-19)",
-          "url": "https://natashavisosky.medium.com/hamilton-superstar-a-semiotic-poster-analysis-b5a021bcbf93",
-          "note": "18세기 오버코트·부츠 실루엣, 금빛 단추 세 개, 한 팔을 위로 가리키는 자세, 'AN AMERICAN MUSICAL' 태그라인 — 톤 참고용"
-        },
-        {
-          "name": "Salon 2015-11-27 — The man behind the Hamilton sound (Alex Lacamoire 인터뷰)",
-          "url": "https://www.salon.com/2015/11/27/the_man_behind_the_hamilton_sound_hidden_beatles_references_the_hip_hop_horse_sample_and_why_if_its_all_computerized_theres_no_heart_to_it/",
-          "note": "팝 리듬 섹션(드럼·퍼커션·기타·베이스·키보드 2) + 현악 4중주(바이올린 3·첼로) 편성"
-        },
-        {
-          "name": "Disney+ Press — Hamilton media kit",
-          "url": "https://press.disneyplus.com/media-kits/hamilton",
-          "note": "극본·음악·가사 린마누엘 미란다, 연출 토마스 케일, 원작 론 처나우, 11개 토니상·그래미·퓰리처상 수상"
-        },
-        {
-          "name": "SongBPM — My Shot (Lin-Manuel Miranda)",
-          "url": "https://songbpm.com/@lin-manuel-miranda/my-shot",
-          "note": "180 BPM(하프타임 90 BPM), A♭ 장조 — BGM 템포 참고"
-        }
-      ]
-    },
-    {
-      "id": "notre-dame-paris",
-      "ep": "EP.09",
-      "source": "series",
-      "sourceLabel": "EP.09 제작 완료 · 2026-12-26 예약 업로드 (21:00)",
-      "category": "프랑스 뮤지컬 · 운명",
-      "title": "노트르담 드 파리",
-      "originalTitle": "Notre-Dame de Paris",
-      "composer": "뤼크 플라몽동 (극본·가사) · 리샤르 코시안테 (음악) · 빅토르 위고 원작",
-      "posterAccent": "#2C4C7C",
-      "posterPalette": [
-        "#060C18",
-        "#101830",
-        "#2C4C7C",
-        "#568CD6",
-        "#C8303E",
-        "#F4CE78",
-        "#F3EEE4"
-      ],
-      "posterTone": "한밤의 인디고·네이비 밤하늘 + 고딕 대성당 쌍둥이 종탑·장미창·첨탑 + 스테인드글라스 코발트 블루·크림슨 레드·웜 골드 빛 + 종탑 난간의 콰지모도 검은 실루엣 + 은빛 달빛 (전체 포스터)",
-      "firstFrameIdea": "화면 전체가 한 장의 포스터 — 제목 위 에센셜 메시지 '대성당은 모든 것을 기억한다', 중앙 'NOTRE-DAME / DE PARIS'(세리프, 골드페일·웜골드) + 노트르담 드 파리 · LE TEMPS DES CATHÉDRALES",
-      "hook": "대성당은 모든 것을 기억한다 — 돌로 지은 성당이 지켜본 사랑과 운명, 그리고 오래 노래가 되는 이야기.",
-      "summary": "빅토르 위고의 소설 《노트르담 드 파리》를 원작으로, 뤼크 플라몽동이 극본·가사를 쓰고 리샤르 코시안테가 음악을 맡은 프랑스 뮤지컬. 1482년 파리 대성당을 무대로 종지기 콰지모도와 에스메랄다, 프롤로, 페뷔스의 운명을 대사 없이 노래로만 잇는 '쓰루 송' 형식으로 그립니다. '대성당들의 시대(Le Temps des cathédrales)'·'Belle'·'Vivre'·'Danse mon Esmeralda'가 대표 넘버입니다.",
-      "whyNow": "2026-12-26 기준 국내 공연 중 아님 — 2027년 3~5월 한국어 라이선스 공연이 예고되어 있으나(제작사 공식 발표 확인 대기), 지난 공연·투어·날짜·극장 정보 없이 작품 자체(원작·서사·인물·대표 넘버·에센셜 메시지)에만 집중해 제작했습니다.",
-      "signatureNumbers": [
-        "Le Temps des cathédrales",
-        "Belle",
-        "Vivre",
-        "Danse mon Esmeralda"
-      ],
-      "performance": {
-        "status": "명작 아카이브 · 작품 집중",
-        "statusTone": "idle",
-        "period": "국내 공연 중 아님 (2026-12-26 기준) · 2027.03~05 한국어 라이선스 예고",
-        "venue": "블루스퀘어 우리은행홀 (2027 예고 · 공식 발표 확인 대기)",
-        "cast": "미발표",
-        "note": "빅토르 위고 1831년 소설 《노트르담 드 파리》 원작 · 뤼크 플라몽동 극본·가사 · 리샤르 코시안테 음악 · 질 마외 연출 · 1482년 파리"
-      },
-      "sources": [
-        {
-          "name": "Notre-Dame de Paris (musical) — Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris_(musical)",
-          "note": "sung-through French musical, 1482년 파리, 그랭구아르가 'Le temps des cathédrales'로 무대를 열고 인간이 대성당을 지으며 역사를 썼다고 노래, 벽의 헬라어 'Ananké(운명)', 'Belle'=콰지모도·프롤로·페뷔스 삼중창, 'Ma maison c'est ta maison', 'Danse mon Esmeralda'"
-        },
-        {
-          "name": "Notre-Dame de Paris (comédie musicale) — Wikipédia (fr)",
-          "url": "https://fr.wikipedia.org/wiki/Notre-Dame_de_Paris_(com%C3%A9die_musicale)",
-          "note": "Livret·Paroles Luc Plamondon, Musique Richard Cocciante, mise en scène Gilles Maheu, personnages Quasimodo·Esmeralda·Frollo·Phœbus·Fleur-de-Lys·Gringoire·Clopin, chansons 'Le Temps des cathédrales'·'Belle'·'Vivre'·'Danse mon Esmeralda'·'Lune'·'Fatalité'"
-        },
-        {
-          "name": "Notre-Dame de Paris — 공식 홈페이지 · Historique",
-          "url": "https://www.notredamedeparislespectacle.com/historique",
-          "note": "빅토르 위고 소설 원작, 뤼크 플라몽동·리샤르 코시안테, '가장 유명한 프랑스 뮤지컬'"
-        },
-        {
-          "name": "Savoirs Québec — Notre-Dame de Paris, comédie musicale",
-          "url": "https://savoirs.quebec/musique/notre-dame-de-paris-comedie-musicale",
-          "note": "빅토르 위고 소설 1831년 발표, 배경은 중세 말 파리, 그랭구아르 나레이터·오프닝 'Le temps des cathédrales', 'Belle' 삼중창, 'Vivre' 에스메랄다, 'Danse mon Esmeralda' 피날레"
-        },
-        {
-          "name": "V&A Collections — Poster, Notre-Dame de Paris (Dewynters)",
-          "url": "https://collections.vam.ac.uk/item/O64260/",
-          "note": "Notre-Dame 정면 파사드 + 빛나는 장미창 + Quasimodo 실루엣 — 톤 참고용"
-        },
-        {
-          "name": "Bruno Pelletier 공식 YouTube 채널 — Notre Dame de Paris Le Temps des Cathédrales",
-          "url": "https://www.youtube.com/watch?v=dSa0Z0Yd0J0",
-          "note": "원조 그랭구아르 브뤼노 펠르티에의 공식 채널 영상 (@BrunoPelletierOfficiel) — 메인 넘버 링크"
-        }
-      ]
-    },
-    {
-      "id": "rebecca",
-      "ep": "EP.10",
-      "source": "series",
-      "sourceLabel": "EP.10 제작 완료 · 예약 업로드 대기 (2026-12-27 일일 업로드 한도 차단)",
-      "category": "고딕 미스터리 · 로맨스",
-      "title": "레베카",
-      "originalTitle": "Rebecca",
-      "composer": "미하엘 쿤체 (극본·가사) · 실베스터 르베이 (음악) · 다프니 뒤 모리에 원작",
-      "posterAccent": "#B5122A",
-      "posterPalette": [
-        "#070C16",
-        "#0E1A2B",
-        "#1E3350",
-        "#6E88A6",
-        "#B5122A",
-        "#E23B4E",
-        "#C99A3E",
-        "#F1ECE2"
-      ],
-      "posterTone": "한밤의 바다 네이비·블랙 + 안개빛 슬레이트 블루 + 아이보리 달빛 + 단 하나의 크림슨 레드 — 안개 낀 절벽 위 저택 맨덜리, 붉은 실크 스카프와 장미, 새 안주인의 실루엣 (전체 포스터)",
-      "firstFrameIdea": "화면 전체가 한 장의 포스터 — 제목 위 에센셜 메시지 '없는 사람이 가장 크게 존재한다', 중앙 'REBECCA'(세리프, 크림슨 레드) + 레베카 · ICH HAB GETRÄUMT VON MANDERLEY + DAPHNE DU MAURIER · MICHAEL KUNZE · SYLVESTER LEVAY",
-      "hook": "없는 사람이 가장 크게 존재한다 — 사라진 그 이름이 맨덜리의 모든 문을 지배할 때.",
-      "summary": "다프니 뒤 모리에의 소설 《레베카》(1938)를 원작으로, 미하엘 쿤체가 극본·가사를 쓰고 실베스터 르베이가 음악을 맡은 고딕 뮤지컬. 코른월의 저택 맨덜리로 시집온 이름조차 없는 새 안주인 '나'는 떠난 뒤에도 집을 가득 채운 첫 안주인 '레베카'의 이름과 마주합니다. 댄버스 부인의 '레베카', 프롤로그와 피날레를 감싸는 '어젯밤 꿈속 맨덜리', 듀엣 '하루 또 하루'가 대표 넘버입니다.",
-      "whyNow": "2026-12-27 현재 공연 중 — 2026.11.24~2027.03.14 충무아트센터 대극장. 현재 시즌 정보만 반영하고 지난 시즌·이전 프로덕션·투어 정보는 넣지 않았습니다.",
-      "signatureNumbers": [
-        "레베카 (Rebecca)",
-        "어젯밤 꿈속 맨덜리 (Ich hab geträumt von Manderley)",
-        "하루 또 하루 (Hilf mir durch die Nacht)"
-      ],
-      "performance": {
-        "status": "공연 중",
-        "statusTone": "live",
-        "period": "2026.11.24 ~ 2027.03.14",
-        "venue": "충무아트센터 대극장",
-        "cast": "막심 드 윈터 김우형·테이·민우혁 / 댄버스 부인 신영숙·옥주현·이아름솔 / 나 이봄소리·이지수·유연정 / 잭 파벨 최민철·임정모",
-        "note": "170분(인터미션 20분) · 만 8세 이상 · VIP 18만~A 9만 원 · EMK뮤지컬컴퍼니 제작 · 댄버스 부인 신영숙 전 시즌 연속 출연"
-      },
-      "sources": [
-        {
-          "name": "Rebecca (Musical) — Wikipedia (de)",
-          "url": "https://de.wikipedia.org/wiki/Rebecca_(Musical)",
-          "note": "Musik Sylvester Levay, Buch·Liedtexte Michael Kunze, Vorlage Daphne du Maurier, Cornwall 1926/27, Songs 'Ich hab geträumt von Manderley'·'Rebecca'·'Gott, warum?'·'Hilf mir durch die Nacht'·'Jenseits der Nacht', Uraufführung 2006 Raimund Theater Wien"
-        },
-        {
-          "name": "레베카 (뮤지컬) — 한국어 Wikipedia",
-          "url": "https://ko.wikipedia.org/wiki/%EB%A0%88%EB%B2%A0%EC%B9%B4_(%EB%AE%A4%EC%A7%80%EC%BB%AC)",
-          "note": "대프니 듀모리에 동명 소설 원작, 미하엘 쿤체·실베스터 르베이, 《엘리자벳》 《모차르트!》 제작진, 줄거리 1926년 몬테카를로"
-        },
-        {
-          "name": "Musicallexikon — Rebecca [Wien] (uni-freiburg)",
-          "url": "https://uni-freiburg.de/musicallexikon/rebecca-wien/",
-          "note": "'Ich hab geträumt von Manderley'가 음악적 클레머, 타이틀송 'Rebecca' 세 번, 듀엣 'Hilf mir durch die Nacht' → 'Jenseits der Nacht'"
-        },
-        {
-          "name": "충무아트센터 — 뮤지컬 〈레베카〉 공연 정보",
-          "url": "https://www.caci.or.kr/product/ko/performance/2555",
-          "note": "2026.11.24~2027.03.14 · 충무아트센터 대극장 · 170분 · 만 8세 이상"
-        },
-        {
-          "name": "멜론 티켓 — 뮤지컬 〈레베카〉",
-          "url": "https://ticket.melon.com/performance/index.htm?prodId=213984",
-          "note": "2026 시즌 캐스팅: 막심 드 윈터 김우형·테이·민우혁 / 댄버스 부인 신영숙·옥주현·이아름솔 / 나 이봄소리·이지수·유연정"
-        },
-        {
-          "name": "EMK MUSICAL 공식 YouTube — 이아름솔 '레베카 ACT2 (Rebecca Lange Fassung)' MV",
-          "url": "https://www.youtube.com/watch?v=x6BqXIPMslI",
-          "note": "2026 시즌 뮤지컬 〈레베카〉 공식 뮤직비디오 · 게시 2026-09-23 · 3:26 · 메인 넘버 링크"
-        }
-      ]
-    },
-    {
-      "id": "mozart",
-      "ep": "EP.11",
-      "source": "series",
-      "sourceLabel": "EP.11 제작 완료 · 예약 업로드 대기 (2026-12-27 일일 업로드 한도 차단)",
-      "category": "클래식×록 · 천재",
-      "title": "모차르트!",
-      "originalTitle": "Mozart!",
-      "composer": "미하엘 쿤체 (극본·가사) · 실베스터 르베이 (음악)",
-      "posterAccent": "#C99A3E",
-      "posterPalette": [
-        "#0B0709",
-        "#2A0D15",
-        "#A81F2E",
-        "#C99A3E",
-        "#F0C96A",
-        "#F5EFE2"
-      ],
-      "posterTone": "블랙-버건디 어둠 + 로열 골드 + 촛불 아이보리 + 크림슨 레드 코트 — 금빛 촛불의 바로크 궁정 홀, 악보를 쓰는 크림슨 코트의 작곡가, 벽 위 금빛 어린 그림자 아마데, 황금별과 악보의 흐름 (전체 포스터)",
-      "firstFrameIdea": "화면 전체가 한 장의 포스터 — 제목 위 에센셜 메시지 '천재는 선물이 아니라 숙명이다', 중앙 'MOZART!'(세리프, 골드페일) + 모차르트! · GOLD VON DEN STERNEN + MICHAEL KUNZE · SYLVESTER LEVAY",
-      "hook": "천재는 선물이 아니라 숙명이다 — 빛나기 위해 태어난 사람도 자유를 향해 날아야 한다.",
-      "summary": "미하엘 쿤체가 극본·가사를 쓰고 실베스터 르베이가 음악을 맡은 클래식×록 뮤지컬. 잘츠부르크의 신동 볼프강 모차르트와 그의 재능을 상징하는 어린 분신 '아마데'를 중심으로, 아버지의 기대와 대주교의 권위에서 벗어나 자유를 찾으려는 한 천재의 내면을 그립니다. '황금별', '내 운명 피하고 싶어', '나는 나는 음악'이 대표 넘버입니다.",
-      "whyNow": "2026-12-27 기준 국내 공연 중 아님 — 지난 시즌·초연 연도·극장·캐스팅 정보 없이 작품 자체(신동과 분신 아마데·창작진·대표 넘버·에센셜 메시지)에만 집중했습니다.",
-      "signatureNumbers": [
-        "내 운명 피하고 싶어 (Wie wird man seinen Schatten los?)",
-        "황금별 (Gold von den Sternen)",
-        "나는 나는 음악 (Ich bin, ich bin Musik)"
-      ],
-      "performance": {
-        "status": "명작 아카이브 · 작품 집중",
-        "statusTone": "idle",
-        "period": "국내 공연 중 아님 (2026-12-27 기준)",
-        "venue": "—",
-        "cast": "—",
-        "note": "오스트리아 빈 초연 · 미하엘 쿤체 극본·가사 · 실베스터 르베이 음악 · 볼프강 모차르트(1756~1791) · 재능의 분신 아마데 · 클래식에 록을 섞은 음악"
-      },
-      "sources": [
-        {
-          "name": "연합뉴스 2026-11-25 「뮤지컬 '모차르트!' 8번째 시즌 내년 개막…박은태·김준수 출연」",
-          "url": "https://www.yna.co.kr/view/AKR20261125128500005",
-          "note": "1999년 빈 초연 · 미하엘 쿤체·실베스터 르베이 · 천재성과 자유 사이의 고뇌"
-        },
-        {
-          "name": "매일경제 2026-12-06 「록을 입은 모차르트 … 자유를 향한 열창」",
-          "url": "https://www.mk.co.kr/news/culture/12227175",
-          "note": "아버지 레오폴트와 콜로레도 대주교, 분신 아마데, 클래식에 록을 섞은 음악, 모차르트 원곡은 아마데 장면에만, 대표 넘버 '나는 나는 음악'·'황금별'"
-        },
-        {
-          "name": "이데일리 2026-11-25 「뮤지컬 '모차르트!' 캐스팅 공개」",
-          "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04050806645649328",
-          "note": "'나는 나는 음악'·'황금별'·'내 운명 피하고 싶어' 등 명곡, 라이브 오케스트라"
-        },
-        {
-          "name": "뉴스핌 2026-12-08 「'모차르트!', 박은태·규현 '내 운명 피하고 싶어' MV 공개」",
-          "url": "https://newspim.com/news/view/20261208000865",
-          "note": "'내 운명 피하고 싶어'는 1막의 마지막을 장식하는 대표 넘버, 아마데에게서 벗어날 수 없음을 깨닫고 자유와 운명을 고뇌"
-        },
-        {
-          "name": "OSEN 2020-06-11 「신영숙 '황금별' MV 공개」",
-          "url": "https://www.osen.co.kr/article/G1111371521",
-          "note": "'황금별'은 발트슈타텐 남작부인의 넘버, 모차르트에게 더 넓은 세상으로 나아갈 희망과 용기를 주는 곡"
-        },
-        {
-          "name": "EMK MUSICAL 공식 YouTube — 박은태 '내 운명 피하고 싶어(Wie wird man seinen Schatten los?)' MV",
-          "url": "https://www.youtube.com/watch?v=oyWq-C0pB2g",
-          "note": "공식 뮤직비디오 · 게시 2026-12-02 · 4:08 · 메인 넘버 링크"
-        }
-      ]
-    }
-  ],
-  "customMusicals": [],
-  "status": {
-    "chicago": "done",
-    "kinky-boots": "done",
-    "lesmis": "done",
-    "wicked": "done",
-    "jekyll-hyde": "done",
-    "hadestown": "done",
-    "hamilton": "done",
-    "notre-dame-paris": "done",
-    "rebecca": "done",
-    "mozart": "done"
+   ],
+   "watchUrl": "https://www.youtube.com/watch?v=LB372sKv2N0",
+   "channel": "김뮤지컬 @김뮤지컬7 (UCani8hP5B_zaeZqzGtCmaFA)",
+   "publishedAt": "2026-12-24T11:02:00+09:00"
   },
-  "selectedMusical": null,
-  "episodes": [
+  {
+   "ep": "EP.08",
+   "id": "hamilton",
+   "title": "해밀턴",
+   "essentialMessage": "누가 당신의 이야기를 들려줄 것인가",
+   "youtubeTitle": "누가 당신의 이야기를 들려줄 것인가 | 뮤지컬 해밀턴",
+   "status": "done",
+   "approval": {
+    "state": "auto",
+    "label": "자동 예약 업로드 (12-24 자동화 전환 기준)",
+    "by": "system",
+    "quote": null,
+    "at": "2026-12-26"
+   },
+   "finalVersion": "v1 — 예약 공개 2026-12-26 11:00",
+   "uploaded": true,
+   "uploadState": "scheduled",
+   "videoId": "FXXndaH0TAY",
+   "youtubeUrl": "https://youtube.com/shorts/FXXndaH0TAY",
+   "uploadNote": "2026-12-26 04:50 KST v1을 @김뮤지컬7 Studio에 예약 업로드 — 공개 예약 2026-12-26 11:00 KST. https://youtube.com/shorts/FXXndaH0TAY · videoId FXXndaH0TAY. 제목 '누가 당신의 이야기를 들려줄 것인가 | 뮤지컬 해밀턴'(29자), 설명 2,450자(desc.txt와 일치; 해시태그 5개 포함), 카테고리 엔터테인먼트, 아동용 아니요, 유료 프로모션 아니요, AI 사용(변형 콘텐츠) 예, Shorts 리믹스 허용 ON, 퍼가기 ON, 동영상 언어 한국어, 태그 10개. 영문 자막 en.srt(5큐) 게시됨(2026. 12. 26.). 질문 댓글·메인 넘버 링크 댓글(My Shot lZ4UmlFNdSI)은 예약(비공개) 상태에서 댓글이 막혀 공개(11:00) 후 등록 필요 — 공개 후 댓글 등록 예약 액션 권장(11:05).",
+   "deliverables": {
+    "video": "work/musical_shorts/ep08_hamilton/short.mp4",
+    "coverCheck": "work/musical_shorts/ep08_hamilton/cover_check.png",
+    "storyboard": "work/musical_shorts/ep08_hamilton/preview_storyboard.png",
+    "subtitlesEn": "work/musical_shorts/ep08_hamilton/en.srt",
+    "meta": "work/musical_shorts/ep08_hamilton/meta.json",
+    "topic": "work/musical_shorts/ep08_hamilton/topic.json",
+    "buildScript": "work/musical_shorts/ep08_hamilton/build_hamilton.py",
+    "uploadPrep": "work/musical_shorts/ep08_hamilton/_upload/"
+   },
+   "spec": {
+    "durationSec": 30.7,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264 High / yuv420p",
+    "audioCodec": "aac 48000Hz 2ch",
+    "narrationTempo": 1.2,
+    "meanVolumeDb": -17.7,
+    "maxVolumeDb": -3.1,
+    "bgmVsNarrationDb": -17.2,
+    "sizeBytes": 20398136,
+    "sha256_16": "e0db6505c4afa121",
+    "faststart": true
+   },
+   "hashtags": [
+    "#뮤지컬해밀턴",
+    "#해밀턴",
+    "#Hamilton",
+    "#MyShot",
+    "#뮤지컬해설"
+   ],
+   "pinnedComment": "〈해밀턴〉에서 가장 좋아하는 순간은 어느 쪽인가요? ① 'My Shot'의 선언 ② 'The Room Where It Happens'의 반전 ③ 'Who Lives, Who Dies, Who Tells Your Story'의 마지막",
+   "mainNumberComment": "🎵 〈해밀턴〉 대표 넘버 'My Shot' 공식 영상 듣기\nhttps://www.youtube.com/watch?v=lZ4UmlFNdSI",
+   "checks": {
+    "durationInRange27to32": true,
+    "tempo": 1.2,
+    "bannedWordsHits": 0,
+    "englishSrt": true,
+    "titleUnder35": true,
+    "hashtagsCount": 5,
+    "posterNotReused": true,
+    "bgmPresenceMinus16to18": true,
+    "noOneGajiPhrasing": true,
+    "coverNoOldPosterDates": true,
+    "fullPosterCover": true,
+    "uniqueHamiltonTone": true,
+    "englishAboveKoreanOnScreen": true,
+    "workFocusedNoPastTour": true,
+    "koreanPerformanceToday": "없음 (2026-12-25 기준 — 국내 공연·투어 일정 미확인, 작품 자체 집중)"
+   },
+   "reviewHistory": [
     {
-      "ep": "EP.01",
-      "id": "chicago",
-      "title": "시카고",
-      "youtubeTitle": "30년째 빛나는 재즈와 진실 | 뮤지컬 시카고 2026",
-      "status": "done",
-      "approval": {
-        "state": "approved",
-        "label": "검수 승인",
-        "by": "Mk",
-        "quote": "딱좋네~",
-        "at": "2026-12-20"
-      },
-      "finalVersion": "v4",
-      "uploaded": true,
-      "uploadNote": "김뮤지컬(@김뮤지컬7) 예약 공개 — 2026-12-21 01:00 KST (v4 + 생동감 핫 재즈 BGM 114.8BPM). 공개 후 질문 댓글 등록 예약 작업 연결. (이전 김음악 공개본 NXxJ_Q-TQ7E는 그대로 유지)",
-      "deliverables": {
-        "video": "work/chicago_short/chicago_v4.mp4",
-        "coverCheck": "work/chicago_short/cover_v4_check.png",
-        "storyboard": "work/chicago_short/preview_storyboard_v4.png",
-        "subtitlesEn": "work/chicago_short/chicago_v4_en.srt",
-        "meta": "work/chicago_short/meta_v4.json",
-        "buildScript": "work/chicago_short/build_chicago_v4.py"
-      },
-      "spec": {
-        "durationSec": 31.7,
-        "width": 1080,
-        "height": 1920,
-        "fps": 30,
-        "videoCodec": "h264 High / yuv420p",
-        "audioCodec": "aac 48000Hz 2ch",
-        "narrationTempo": 1.2,
-        "meanVolumeDb": -18.7,
-        "maxVolumeDb": -3.1,
-        "sizeBytes": 17322237,
-        "sha256_16": "8d8b8505a6fa8759",
-        "faststart": true
-      },
-      "hashtags": [
-        "#뮤지컬시카고",
-        "#시카고뮤지컬",
-        "#AllThatJazz",
-        "#RazzleDazzle",
-        "#뮤지컬해설"
-      ],
-      "pinnedComment": "진실과 쇼 사이에서, 당신은 어느 쪽을 믿나요? ① 사실(Fact) ② 화려한 쇼(Show) ③ 쇼인 줄 알면서 본다",
-      "checks": {
-        "durationInRange27to32": true,
-        "tempo": 1.2,
-        "bannedWordsHits": 0,
-        "monochromeNoirWithRedAccent": true,
-        "posterNotReused": true,
-        "englishSrt": true,
-        "titleUnder35": true,
-        "hashtagsCount": 5
-      },
-      "reviewHistory": [
-        {
-          "version": "v1",
-          "at": "2026-12-20 17:40",
-          "durationSec": 34.1,
-          "summary": "첫 검수본 — 1924년 시카고 재판·금주법과 재즈 시대 → All That Jazz → Razzle Dazzle → 오늘날 여론에 대한 질문",
-          "outcome": "보완",
-          "feedback": "34.1초 → 30.6초로 다듬고 첫 썸네일 교체·시의성 재구성 → v2"
-        },
-        {
-          "version": "v2",
-          "at": "2026-12-20 17:50",
-          "durationSec": 30.6,
-          "summary": "첫 썸네일 교체(법정 vs 스마트폰 플래시) + 2026 LG아트센터 서울 시즌(12.22까지 조기예매 15%) 반영, 1924년 실화 무죄 판결 → All That Jazz → Razzle Dazzle → 오늘날 알고리즘·여론전",
-          "outcome": "보완",
-          "feedback": "첫 화면 카피·톤 보강 → v3"
-        },
-        {
-          "version": "v3",
-          "at": "2026-12-20 19:09",
-          "durationSec": 30.6,
-          "summary": "크림슨 레드+골드 스포트라이트 · '살인하고도 스타가 됐다?!' 카피 시도",
-          "outcome": "폐기",
-          "feedback": "자극적 카피·색 박스 → 포스터 톤 원칙에 맞게 v4에서 전면 폐기"
-        },
-        {
-          "version": "v4",
-          "at": "2026-12-20 19:24",
-          "durationSec": 31.7,
-          "summary": "흑백 누아르 + 시카고 레드 포스터 톤 · 자극적 문구 0건 · 1.2배속 · '한 가지' 표기 · 브로드웨이 리바이벌 30주년·2026 LG아트센터 서울",
-          "outcome": "승인",
-          "feedback": "Mk \"딱좋네~\" — 제작 표준 확정"
-        }
-      ],
-      "uploadState": "scheduled",
-      "videoId": "1qQPCzQ35Nw",
-      "youtubeUrl": "https://youtube.com/shorts/1qQPCzQ35Nw",
-      "watchUrl": "https://www.youtube.com/watch?v=1qQPCzQ35Nw",
-      "channel": "김뮤지컬 @김뮤지컬7 (UCani8hP5B_zaeZqzGtCmaFA)",
-      "scheduledPublishAt": "2026-12-21T01:00:00+09:00",
-      "uploadRecord": "deliverables/chicago_v4_jazz_upload/upload_record.json"
+     "version": "v1",
+     "at": "2026-12-25 08:55",
+     "durationSec": 30.7,
+     "summary": "검수본 v1 — 〈해밀턴〉 고유 전체 포스터 톤(차콜 블랙·웜 골드 별·빈티지 파치먼트·앰버, 한 팔을 하늘로 든 18세기 실루엣) · 제목 위 에센셜 메시지 '누가 당신의 이야기를 들려줄 것인가' · 카리브해의 고아 → 뉴욕 → 린마누엘 미란다의 힙합×뮤지컬 → 'My Shot'의 야망 → 'History Has Its Eyes on You'의 선택 → 에센셜 메시지 루프. 내레이션 1.2배속, BGM=힙합 뮤지컬 오리지널 인스트루멘탈(-17.2dB·180 BPM 그루브·피아노/현악 4중주), 자극적 단어 0건, 지난 공연·날짜·극장 문구 0건, 커버 공연 일시·장소 없음",
+     "outcome": "검수 대기",
+     "feedback": null
     },
     {
-      "ep": "EP.02",
-      "id": "kinky-boots",
-      "title": "킹키부츠",
-      "youtubeTitle": "킹키부츠 14만 관객 | 편견을 딛고 세상이 바뀔 때",
-      "status": "done",
-      "approval": {
-        "state": "approved",
-        "label": "검수 승인 · 갈아끼움",
-        "by": "Mk",
-        "quote": "갈아끼움",
-        "at": "2026-12-20"
-      },
-      "finalVersion": "v3",
-      "uploaded": true,
-      "uploadState": "published",
-      "videoId": "HUY_PB6kgwc",
-      "youtubeUrl": "https://youtube.com/shorts/HUY_PB6kgwc",
-      "watchUrl": "https://www.youtube.com/watch?v=HUY_PB6kgwc",
-      "channel": "김뮤지컬 @김뮤지컬7 (UCani8hP5B_zaeZqzGtCmaFA)",
-      "uploadNote": "2026-12-21 20:25 KST v3 공개 게시 완료 — https://youtube.com/shorts/HUY_PB6kgwc (Studio 게시일 2026. 12. 21. · 조회 1 · 댓글 1). 제목 '킹키부츠 14만 관객 | 편견을 딛고 세상이 바뀔 때', 설명 2,952자(desc.txt 원문 해시 일치), 카테고리 엔터테인먼트, 아동용 아니요, 유료 프로모션 아니요, AI 사용(변형 콘텐츠) 예, Shorts 리믹스 허용 ON, 퍼가기 ON, 동영상 언어 한국어, 댓글 켜짐/검토 기본/모든 사용자, 태그 10개, 썸네일 자동 생성 미리보기 이미지 1(KINKY BOOTS 커버). 영문 자막 en_v3.srt(5큐) 업로드 후 게시됨(2026. 12. 21.). 질문 댓글 등록(@김뮤지컬7 20:29 KST) — 고정 시도 시 전화번호 인증 팝업이 떠 취소, 일반 댓글로 둠. v2 초안 KNkQFgQG6EA는 2026-12-21 04:12 KST에 완전 삭제됨(Shorts 목록 7개에 초안 없음). 참고: 게시 직후 재로드에서 설명이 1,185자로 잘린 이전 저장본이 남아 있어 공개 후 편집 페이지에서 원문 전체로 재입력·저장하고 해시 일치로 확인함.",
-      "deliverables": {
-        "video": "work/musical_shorts/ep02_kinky_boots/kinky_boots_v3.mp4",
-        "coverCheck": "work/musical_shorts/ep02_kinky_boots/cover_v3_check.png",
-        "storyboard": "work/musical_shorts/ep02_kinky_boots/preview_storyboard_v3.png",
-        "subtitlesEn": "work/musical_shorts/ep02_kinky_boots/_work_v3/en_v3.srt",
-        "meta": "work/musical_shorts/ep02_kinky_boots/meta_v3.json",
-        "buildScript": "work/musical_shorts/ep02_kinky_boots/build_kinky_boots_v3.py"
-      },
-      "spec": {
-        "durationSec": 31.167,
-        "width": 1080,
-        "height": 1920,
-        "fps": 30,
-        "videoCodec": "h264 High / yuv420p",
-        "audioCodec": "aac 48000Hz 2ch",
-        "narrationTempo": 1.2,
-        "meanVolumeDb": -17.9,
-        "maxVolumeDb": -2.6,
-        "sizeBytes": 24030049,
-        "sha256_16": "ae5c86e0266f7f9f",
-        "faststart": true
-      },
-      "hashtags": [
-        "#뮤지컬킹키부츠",
-        "#킹키부츠",
-        "#KinkyBoots",
-        "#신디로퍼",
-        "#뮤지컬해설"
-      ],
-      "pinnedComment": "당신이 가장 '나답게' 빛났던 순간은 언제인가요? ① 새로운 도전을 시작했을 때 ② 남의 시선을 내려놓았을 때 ③ 좋아하는 일을 계속했을 때",
-      "checks": {
-        "durationInRange27to32": true,
-        "tempo": 1.2,
-        "bannedWordsHits": 0,
-        "kinkyPopPosterTone": true,
-        "coverOldPosterDatesRemoved": true,
-        "posterNotReused": true,
-        "englishSrt": true,
-        "titleUnder35": true,
-        "hashtagsCount": 5
-      },
-      "reviewHistory": [
-        {
-          "version": "v1",
-          "at": "2026-12-20 19:50",
-          "durationSec": 31.167,
-          "summary": "첫 검수본 — 시카고식 흑백 누아르·8패널 분할 톤 차용",
-          "outcome": "보완",
-          "feedback": "Mk \"킹키부츠는 시카고 톤이면 안 되고 해당 뮤지컬 특유의 고유 대표 포스터 톤으로\" → v2"
-        },
-        {
-          "version": "v2",
-          "at": "2026-12-20 19:59",
-          "durationSec": 31.167,
-          "summary": "킹키부츠 고유 톤 전면 교체 — 화이트 스튜디오 + 레드 글리터 롱부츠 + 팝 레드·핫핑크·스파클 골드(오디오·BGM 동일)",
-          "outcome": "보완",
-          "feedback": "Mk \"요즘에 하는 거 아니면 옛날 포스터 내용은 빼라\" → 커버의 옛날 날짜·연도 문구 제거한 v3"
-        },
-        {
-          "version": "v3",
-          "at": "2026-12-20 20:04",
-          "durationSec": 31.167,
-          "summary": "커버(0.00~1.18s) 옛날 포스터 날짜·연도 문구 완전 제거 — 'KINKY BOOTS · 편견을 딛고 세상이 바뀔 때'만 남긴 깔끔한 첫 화면(컷·오디오·BGM 동일)",
-          "outcome": "승인",
-          "feedback": "Mk \"갈아끼움\" — v3 공개 업로드 승인"
-        }
-      ],
-      "uploadRecord": "deliverables/kinky_boots_v3_upload/upload_record.json"
-    },
-    {
-      "ep": "EP.03",
-      "id": "phantom",
-      "title": "오페라의 유령",
-      "youtubeTitle": "파리 오페라 지하에 호수가? | 뮤지컬 오페라의 유령 40주년",
-      "status": "ready_for_upload",
-      "approval": {
-        "state": "approved",
-        "label": "검수 승인 · 업로드 준비",
-        "by": "Mk",
-        "quote": "이 버전으로 업로드 준비해줘",
-        "at": "2026-12-20"
-      },
-      "finalVersion": "v2-고퀄",
-      "uploaded": false,
-      "uploadState": "pending_review",
-      "videoId": null,
-      "youtubeUrl": null,
-      "uploadNote": "고퀄 버전 업로드 준비 완료 — 실제 배경+대표 넘버, 영어 위·한글 아래 자막. 개막 2026-12-22 블루스퀘어, 마지막 티켓오픈 12-24 14:00. 업로드 실행은 승인 후.",
-      "deliverables": {
-        "video": "https://github.com/kjamie941-creator/media-hub/blob/main/videos/2026-12/kimmusical-ep03-phantom-v1.mp4",
-        "coverCheck": "musical-shorts/ep03_phantom/cover_check.png",
-        "storyboard": "musical-shorts/ep03_phantom/preview_storyboard.png",
-        "subtitlesEn": "musical-shorts/ep03_phantom/en.srt",
-        "meta": "musical-shorts/ep03_phantom/meta.json",
-        "buildScript": "musical-shorts/ep03_phantom/build_scripts/"
-      },
-      "spec": {
-        "durationSec": 30.5,
-        "width": 1080,
-        "height": 1920,
-        "fps": 30,
-        "videoCodec": "h264 High / yuv420p",
-        "audioCodec": "aac 48000Hz 2ch",
-        "narrationTempo": null,
-        "meanVolumeDb": -18.0,
-        "maxVolumeDb": -4.0,
-        "sizeBytes": 17974025,
-        "faststart": true
-      },
-      "hashtags": [
-        "#오페라의유령",
-        "#뮤지컬오페라의유령",
-        "#PhantomOfTheOpera",
-        "#블루스퀘어",
-        "#뮤지컬해설"
-      ],
-      "pinnedComment": "〈오페라의 유령〉은 파리 오페라 극장 지하에 숨어 사는 가면의 천재가 소프라노 크리스틴의 목소리에 이끌리는 뮤지컬입니다. Think of Me, The Phantom of the Opera, The Music of the Night이 대표 넘버예요. 지금 서울에서는 40주년 스페셜 시즌이 블루스퀘어 우리은행홀에서 12월 22일 개막해 2027년 2월 28일까지 열리고, 마지막 티켓오픈은 12월 24일 오후 2시입니다. 최재림·전동석·박강현 중 누구의 유령을 가장 보고 싶으세요?",
-      "checks": {
-        "durationInRange27to32": true,
-        "tempo": null,
-        "bannedWordsHits": 0,
-        "monochromeWithGoldAccent": true,
-        "posterNotReused": true,
-        "englishSrt": true,
-        "titleUnder35": true,
-        "hashtagsCount": 5,
-        "narration": false
-      },
-      "reviewHistory": [
-        {
-          "version": "v1",
-          "at": "2026-12-20 20:55",
-          "durationSec": 30.5,
-          "summary": "흑백+앤티크 골드 · 표지(지하 호수와 촛대) + 에디토리얼 5컷 · 가르니에 지하 물탱크 → 르루 1910 → 40주년·25주년 서울 시즌 → 루프 질문",
-          "outcome": "검수 대기",
-          "feedback": null
-        }
-      ]
-    },
-    {
-      "ep": "EP.07",
-      "id": "hadestown",
-      "title": "하데스타운",
-      "essentialMessage": "슬픈 노래지만, 우리는 다시 노래한다",
-      "youtubeTitle": "슬픈 노래지만 우린 다시 노래한다 | 뮤지컬 하데스타운",
-      "status": "done",
-      "approval": {
-        "state": "auto",
-        "label": "자동 예약 업로드 (12-24 자동화 전환 기준)",
-        "by": "system",
-        "quote": null,
-        "at": "2026-12-25"
-      },
-      "finalVersion": "v2 (작품 중심 재제작) — 예약 공개 2026-12-25 21:00",
-      "uploaded": true,
-      "uploadState": "scheduled",
-      "videoId": "QPyHaIjCGu8",
-      "youtubeUrl": "https://youtube.com/shorts/QPyHaIjCGu8",
-      "uploadNote": "2026-12-25 05:07 KST v2(작품 중심 재제작)를 @김뮤지컬7 Studio에 예약 업로드 — 공개 예약 2026-12-25 21:00 KST (GMT+0900). https://youtube.com/shorts/QPyHaIjCGu8 · videoId QPyHaIjCGu8. v1(검수본, 12-21)에 있던 지난 한국 초연·재연·2026 실황 영화·웨스트엔드·UK 투어 언급을 12-24 Mk 원칙(공연 중이 아니면 지난 공연 내용 전면 제외, 작품 자체에 집중)에 맞춰 제거 — c4를 'Epic III · 사랑과 의심 — 신들의 마음을 움직인 노래'로 교체하고 설명란·타임스탬프·영문 자막·고정댓글을 작품 중심으로 재작성·재렌더(30.967초, 23,455,910 B, sha256_16 f6dfed8f2216342a, 평균 -18.2dB·최대 -2.5dB, BGM -17.9dB, atempo 1.20). 제목 '슬픈 노래지만 우린 다시 노래한다 | 뮤지컬 하데스타운'(30자), 설명 2,099자(desc.txt·FNV-1a(UTF-16) 461073291 일치; 해시태그 5개 포함), 카테고리 엔터테인먼트, 아동용 아니요, 유료 프로모션 아니요, AI 사용(변형 콘텐츠) 예, Shorts 리믹스 ON, 퍼가기 ON, 동영상 언어 한국어, 태그 10개(뮤지컬 하데스타운·하데스타운·Hadestown·Wait for Me·Epic III·뮤지컬 해설·아나이스 미첼·그리스 신화·브로드웨이·김뮤지컬). 영문 자막 en.srt(5큐) 게시됨(2026. 12. 25.). 질문 댓글·메인 넘버 링크 댓글(Epic III 53FHYbQhgYw)은 예약(비공개) 상태에서 댓글이 막혀(‘비공개 동영상에서는 댓글이 지원되지 않습니다.’) 공개(21:00) 후 등록 예정 — scheduled-actions/🎭-김뮤지컬-공개후-댓글-등록-12-25.",
-      "deliverables": {
-        "video": "work/musical_shorts/ep07_hadestown/short.mp4",
-        "coverCheck": "work/musical_shorts/ep07_hadestown/cover_check.png",
-        "storyboard": "work/musical_shorts/ep07_hadestown/preview_storyboard.png",
-        "subtitlesEn": "work/musical_shorts/ep07_hadestown/en.srt",
-        "meta": "work/musical_shorts/ep07_hadestown/meta.json",
-        "topic": "work/musical_shorts/ep07_hadestown/topic.json",
-        "buildScript": "work/musical_shorts/ep07_hadestown/build_hadestown.py",
-        "uploadPrep": "work/musical_shorts/ep07_hadestown/_upload/",
-        "v1Backup": "work/musical_shorts/_archive/ep07_hadestown_v1/"
-      },
-      "spec": {
-        "durationSec": 30.967,
-        "width": 1080,
-        "height": 1920,
-        "fps": 30,
-        "videoCodec": "h264 High / yuv420p",
-        "audioCodec": "aac 48000Hz 2ch",
-        "narrationTempo": 1.2,
-        "meanVolumeDb": -18.2,
-        "maxVolumeDb": -2.5,
-        "bgmVsNarrationDb": -17.9,
-        "sizeBytes": 23455910,
-        "sha256_16": "f6dfed8f2216342a",
-        "faststart": true
-      },
-      "hashtags": [
-        "#뮤지컬하데스타운",
-        "#하데스타운",
-        "#Hadestown",
-        "#토니상",
-        "#뮤지컬해설"
-      ],
-      "pinnedComment": "〈하데스타운〉에서 가장 좋아하는 순간은 어느 쪽인가요? ① 'Wait for Me'의 부름 ② 'Way Down Hadestown'의 함성 ③ 'Epic III'의 노래",
-      "checks": {
-        "durationInRange27to32": true,
-        "tempo": 1.2,
-        "bannedWordsHits": 0,
-        "englishSrt": true,
-        "titleUnder35": true,
-        "hashtagsCount": 5,
-        "posterNotReused": true,
-        "bgmPresenceMinus16to18": true,
-        "noOneGajiPhrasing": true,
-        "coverNoOldPosterDates": true,
-        "fullPosterCover": true,
-        "uniqueHadestownTone": true,
-        "englishAboveKoreanOnScreen": true,
-        "koreanPerformanceToday": "없음 (2026-12-21 musicalsofkorea 기준)",
-        "durationSec": 30.967,
-        "bgmVsNarrationDb": -17.9,
-        "meanVolumeDb": -18.2,
-        "maxVolumeDb": -2.5,
-        "workFocusedNoPastTour": true,
-        "c4EpicIII": true,
-        "noPastPerformanceMentions": true
-      },
-      "reviewHistory": [
-        {
-          "version": "v1",
-          "at": "2026-12-21 04:29",
-          "durationSec": 30.967,
-          "summary": "검수본 v1 — 〈하데스타운〉 고유 전체 포스터 톤(딥 틸·에메랄드·앤티크 골드 아르데코·선홍 카네이션) · 제목 위 에센셜 메시지 '슬픈 노래지만, 우리는 다시 노래한다' · 그리스 신화 → 2006 버몬트 → 2019 브로드웨이 토니상 8관왕 → 뉴올리언스 포크·재즈·블루스('Wait for Me') → 오리지널 캐스트·2026 실황 영화·한국 초연(박강현·김환희) → 에센셜 메시지 루프. 내레이션 1.2배속, BGM=뉴올리언스 브라스밴드 오리지널 인스트루멘탈(-17.3dB), 자극적 단어 0건, 커버 공연 일시·장소 없음",
-          "outcome": "검수 대기",
-          "feedback": null
-        },
-        {
-          "version": "v2 (작품 중심 재제작)",
-          "at": "2026-12-25 05:07",
-          "durationSec": 30.967,
-          "summary": "지난 한국 초연·재연·2026 실황 영화·웨스트엔드·UK 투어 정보 제거(작품 자체 집중) — c4를 'Epic III · 사랑과 의심'으로 교체(새 오리지널 아트·새 내레이션), 설명란·타임스탬프·영문 자막·고정댓글 재작성, 커버·딥 틸/골드/선홍 카네이션 톤·BGM -17.9dB·atempo 1.20·'한 가지' 표기·자극어 0건 유지. 예약 업로드 2026-12-25 21:00 KST · videoId QPyHaIjCGu8. 영문 자막 게시.",
-          "outcome": "예약됨 — 2026-12-25 21:00 KST 공개",
-          "feedback": null
-        }
-      ],
-      "watchUrl": "https://www.youtube.com/watch?v=QPyHaIjCGu8",
-      "channel": "김뮤지컬 @김뮤지컬7 (UCani8hP5B_zaeZqzGtCmaFA)",
-      "scheduledPublishAt": "2026-12-25T21:00:00+09:00",
-      "mainNumberComment": "🎵 〈하데스타운〉 대표 넘버 'Epic III' 공식 영상 듣기\nhttps://www.youtube.com/watch?v=53FHYbQhgYw"
-    },
-    {
-      "ep": "EP.04",
-      "id": "lesmis",
-      "title": "레미제라블",
-      "essentialMessage": "어둠이 가장 깊을 때, 내일은 반드시 온다",
-      "youtubeTitle": "40년 웨스트엔드 최장기 | 레미제라블 2028 한국 귀환",
-      "status": "done",
-      "approval": {
-        "state": "approved",
-        "label": "검수 승인",
-        "by": "Mk",
-        "quote": "훌륭그대로",
-        "at": "2026-12-22"
-      },
-      "finalVersion": "v1",
-      "uploaded": true,
-      "uploadState": "published",
-      "videoId": "_OoUwPFvFT4",
-      "youtubeUrl": "https://youtube.com/shorts/_OoUwPFvFT4",
-      "uploadNote": "2026-12-22 20:47 KST v1 공개 게시 완료(재시도 성공) — https://youtube.com/shorts/_OoUwPFvFT4 (Studio 게시일 2026. 12. 22.). 09:29 KST 일일 업로드 한도로 차단됐던 건을 20:40 재시도에서 한도 해제 상태로 정상 업로드·즉시 공개 게시함. 제목 '40년 웨스트엔드 최장기 | 레미제라블 2028 한국 귀환'(32자), 설명 원문 1,616자(desc.txt와 FNV-1a 1199896185 · UTF-16 1,618 units 일치), 카테고리 엔터테인먼트, 아동용 아니요, 유료 프로모션 아니요, AI 사용(변형 콘텐츠) 예, Shorts 리믹스 허용(동영상 및 오디오) ON, 퍼가기 ON, 동영상 언어 한국어, 댓글 켜짐/검토 기본/모든 사용자, 태그 10개, 썸네일 자동 생성 미리보기 이미지 1(첫 프레임 포스터 커버). 영문 자막 en.srt(5큐) 업로드 후 게시됨(2026. 12. 22.). 질문 댓글 등록(@김뮤지컬7 20:53 KST) — 고정 시도 시 '댓글을 고정하려면 전화번호를 인증하세요' 팝업이 떠 취소, 일반 댓글로 유지.",
-      "deliverables": {
-        "video": "work/musical_shorts/ep04_lesmis/short.mp4",
-        "coverCheck": "work/musical_shorts/ep04_lesmis/cover_check.png",
-        "storyboard": "work/musical_shorts/ep04_lesmis/preview_storyboard.png",
-        "subtitlesEn": "work/musical_shorts/ep04_lesmis/en.srt",
-        "meta": "work/musical_shorts/ep04_lesmis/meta.json",
-        "topic": "work/musical_shorts/ep04_lesmis/topic.json",
-        "buildScript": "work/musical_shorts/ep04_lesmis/build_lesmis.py"
-      },
-      "spec": {
-        "durationSec": 34.6,
-        "width": 1080,
-        "height": 1920,
-        "fps": 30,
-        "videoCodec": "h264 High / yuv420p",
-        "audioCodec": "aac 48000Hz 2ch",
-        "narrationTempo": 1.2,
-        "meanVolumeDb": -17.4,
-        "maxVolumeDb": -3.1,
-        "bgmVsNarrationDb": -17.2,
-        "sizeBytes": 21855834,
-        "sha256_16": "3884d81083584a95",
-        "faststart": true
-      },
-      "hashtags": [
-        "#뮤지컬레미제라블",
-        "#레미제라블",
-        "#LesMiserables",
-        "#OneDayMore",
-        "#뮤지컬해설"
-      ],
-      "pinnedComment": "〈레미제라블〉에서 가장 마음이 울리는 넘버 한 가지는 무엇인가요? ① One Day More ② Do You Hear the People Sing? ③ I Dreamed a Dream",
-      "checks": {
-        "resolution": "1080x1920",
-        "fps": "30/1",
-        "videoCodec": "h264 High / yuv420p",
-        "audioCodec": "aac 48000Hz 2ch",
-        "durationSec": 34.6,
-        "durationInRange27to32": false,
-        "faststart": true,
-        "tempo": 1.2,
-        "bgmVsNarrationDb": -17.2,
-        "bgmPresenceMinus16to18": true,
-        "meanVolumeDb": -17.4,
-        "maxVolumeDb": -3.1,
-        "noClippingOver0dB": true,
-        "titleUnder35": true,
-        "hashtagsCount": 5,
-        "bannedWordsScan": {
-          "scope": "대본·화면자막·커버·제목·설명란·고정댓글·타임스탬프·영문자막·메타 카피 전수",
-          "hits": 0,
-          "passed": true
-        },
-        "noOneGajiPhrasing": true,
-        "coverNoOldPosterDates": true,
-        "fullPosterCover": true,
-        "uniqueHadestownTone": true,
-        "posterNotReused": true,
-        "englishAboveKoreanOnScreen": true,
-        "koreanPerformanceToday": "없음 (2026-12-21 musicalsofkorea 기준)"
-      },
-      "reviewHistory": [
-        {
-          "version": "v1",
-          "at": "2026-12-22 04:28",
-          "durationSec": 34.6,
-          "summary": "검수본 v1 — 〈레미제라블〉 고유 전체 포스터 톤(미드나이트 인디고·혁명 크림슨·촛불 골드) · 에센셜 메시지 '어둠이 가장 깊을 때, 내일은 반드시 온다' · 빅토르 위고 주교의 은촛대 → 1985 웨스트엔드 40년 → One Day More → 2026 파리 샤틀레 공연 중 & 2028.05 한국 4연 확정 → 에센셜 메시지 루프. 내레이션 1.2배속, BGM=심포닉 행진곡 오리지널 인스트루멘탈(-17.2dB), 자극적 단어 0건, 커버 공연 일시·장소 없음",
-          "outcome": "승인",
-          "feedback": "Mk \"훌륭그대로\" — v1 그대로 공개 업로드 지시(2026-12-22 09:25 KST). 업로드는 일일 한도로 차단되어 재시도 대기."
-        }
-      ],
-      "uploadRecord": "deliverables/lesmis_ep04_upload/upload_record.json",
-      "watchUrl": "https://www.youtube.com/watch?v=_OoUwPFvFT4",
-      "channel": "김뮤지컬 @김뮤지컬7 (UCani8hP5B_zaeZqzGtCmaFA)",
-      "publishedAt": "2026-12-22T20:47:00+09:00"
-    },
-    {
-      "ep": "EP.05",
-      "id": "wicked",
-      "title": "위키드",
-      "essentialMessage": "초록 피부 마녀를 누가 악이라 불렀는가",
-      "youtubeTitle": "초록 피부 마녀를 누가 악이라 불렀나 | 뮤지컬 위키드",
-      "status": "done",
-      "approval": {
-        "state": "approved",
-        "label": "업로드 지시 실행(브리프 승인 기준)",
-        "by": "Mk",
-        "quote": "브리프 확정 기준",
-        "at": "2026-12-24"
-      },
-      "finalVersion": "v2 (작품 중심 재제작) — 예약 공개 2026-12-25 11:00",
-      "uploaded": true,
-      "uploadState": "scheduled",
-      "videoId": "u2NMRqPylQ8",
-      "youtubeUrl": "https://youtube.com/shorts/u2NMRqPylQ8",
-      "uploadNote": "2026-12-25 04:43 KST v2(작품 중심 재제작)를 @김뮤지컬7(UCani8hP5B_zaeZqzGtCmaFA) Studio에 예약 업로드 — 공개 예약 2026-12-25 11:00 KST (GMT+0900). https://youtube.com/shorts/u2NMRqPylQ8 · videoId u2NMRqPylQ8. 12-24 11:49 일일 업로드 한도로 차단됐던 건의 재시도(당일 17:21 자동 재시도는 실행되지 않아 v2 미업로드 상태였음). 제목 '초록 피부 마녀를 누가 악이라 불렀나 | 뮤지컬 위키드'(30자), 설명 2,088자(desc.txt·FNV-1a(UTF-16) 278268254 일치; 해시태그 5개 포함), 카테고리 엔터테인먼트, 아동용 아니요, 유료 프로모션 아니요, AI 사용(변형 콘텐츠) 예, Shorts 리믹스(동영상 및 오디오) ON, 퍼가기 ON, 동영상 언어 한국어, 태그 10개(뮤지컬 위키드·위키드·Wicked·Defying Gravity·뮤지컬 해설·엘파바·글린다·스티븐 슈워츠·브로드웨이·김뮤지컬). 영문 자막 en.srt(5큐) 게시됨(2026. 12. 25.). 질문 댓글·메인 넘버 링크 댓글(Defying Gravity l0Bs_eaXaCo)은 예약(비공개) 상태에서 YouTube가 댓글을 막아('비공개 동영상에서는 댓글이 지원되지 않습니다.') 공개(11:00) 후 등록하도록 예약 액션으로 넘김 — scheduled-actions/🎭-김뮤지컬-공개후-댓글-등록-12-25. v1(oGePcrbr45g)은 2026-12-25 05:09 KST 비공개(Private) 전환 완료(영구 삭제 없음, 전환 시 조회 52).",
-      "deliverables": {
-        "video": "work/musical_shorts/ep05_wicked/short.mp4",
-        "coverCheck": "work/musical_shorts/ep05_wicked/cover_check.png",
-        "storyboard": "work/musical_shorts/ep05_wicked/preview_storyboard.png",
-        "subtitlesEn": "work/musical_shorts/ep05_wicked/en.srt",
-        "meta": "work/musical_shorts/ep05_wicked/meta.json",
-        "topic": "work/musical_shorts/ep05_wicked/topic.json",
-        "buildScript": "work/musical_shorts/ep05_wicked/build_wicked.py"
-      },
-      "spec": {
-        "durationSec": 28.8,
-        "width": 1080,
-        "height": 1920,
-        "fps": 30,
-        "videoCodec": "h264 High / yuv420p",
-        "audioCodec": "aac 48000Hz 2ch",
-        "narrationTempo": 1.2,
-        "meanVolumeDb": -18.6,
-        "maxVolumeDb": -3.1,
-        "bgmVsNarrationDb": -17.2,
-        "sizeBytes": 21544199,
-        "sha256_16": "0d680e61fd30d346",
-        "faststart": true
-      },
-      "hashtags": [
-        "#뮤지컬위키드",
-        "#위키드",
-        "#Wicked",
-        "#DefyingGravity",
-        "#뮤지컬해설"
-      ],
-      "pinnedComment": "〈위키드〉에서 가장 좋아하는 순간은 어느 쪽인가요? ① 'Defying Gravity'의 비상 ② 'Popular'의 발랄한 멜로디 ③ 'For Good'의 우정",
-      "checks": {
-        "resolution": "1080x1920",
-        "fps": "30/1",
-        "videoCodec": "h264 High / yuv420p",
-        "audioCodec": "aac 48000Hz 2ch",
-        "durationSec": 28.8,
-        "durationInRange27to32": true,
-        "faststart": true,
-        "tempo": 1.2,
-        "bgmVsNarrationDb": -17.2,
-        "bgmPresenceMinus16to18": true,
-        "meanVolumeDb": -18.6,
-        "maxVolumeDb": -3.1,
-        "noClippingOver0dB": true,
-        "titleUnder35": true,
-        "hashtagsCount": 5,
-        "bannedWordsScan": {
-          "scope": "대본·화면자막·커버·제목·설명란·고정댓글·타임스탬프·영문자막·메타 카피 전수",
-          "hits": 0,
-          "passed": true
-        },
-        "noOneGajiPhrasing": true,
-        "coverNoOldPosterDates": true,
-        "fullPosterCover": true,
-        "uniqueWickedTone": true,
-        "posterNotReused": true,
-        "englishAboveKoreanOnScreen": true,
-        "koreanPerformanceToday": "없음 (2026-12-23 위키드 공식 홈페이지·musicalsofkorea·에스앤코 HISTORY 기준 — 2026.03.01 내한 종료, 차기 일정 미발표)"
-      },
-      "reviewHistory": [
-        {
-          "version": "v1",
-          "at": "2026-12-23 04:29",
-          "durationSec": 28.8,
-          "summary": "검수본 v1 — 〈위키드〉 고유 전체 포스터 톤(딥 포레스트 블랙·에메랄드 그린·길디드 골드, 두 마녀 실루엣과 에메랄드 시티) · 제목 위 에센셜 메시지 '초록 피부 마녀를, 누가 악이라 불렀는가' · 1900 〈오즈의 마법사〉 → 1995 그레고리 매과이어 소설 → 2003 브로드웨이 거슈윈 극장(23년·9,000회 이상) → 'Defying Gravity'·'Popular' → 2026 브로드웨이 23년·런던 20년·영화 2편·한국 내한(2026.03.01 종료) → 에센셜 메시지 루프. 내레이션 1.2배속, BGM=브로드웨이 오케스트럴 오리지널 인스트루멘탈(-17.2dB), 자극적 단어 0건, 커버 공연 일시·장소 없음",
-          "outcome": "검수 대기",
-          "feedback": null
-        },
-        {
-          "version": "v2",
-          "at": "2026-12-24 11:48",
-          "durationSec": 28.833,
-          "summary": "v1 피드백 반영 작품 중심 재제작 — c4를 For Good·두 마녀의 우정과 선택으로 교체, 지난 공연·투어·종료 날짜 정보 제거(설명란·타임스탬프·영문 자막·제목·출처), 커버·톤·BGM -17.2dB·atempo 1.2·한 가지 표기·자극어 0건 유지",
-          "outcome": "업로드 차단 — 일일 업로드 한도 도달로 중단, 한도 해제 후 재시도 대기",
-          "feedback": null
-        },
-        {
-          "version": "v2 (예약 업로드)",
-          "at": "2026-12-25 04:43",
-          "durationSec": 28.833,
-          "summary": "v2 작품 중심 재제작본을 예약 업로드 — 공개 예약 2026-12-25 11:00 KST, videoId u2NMRqPylQ8. 영문 자막 게시. v1(oGePcrbr45g) 비공개 전환.",
-          "outcome": "예약됨 — 2026-12-25 11:00 KST 공개",
-          "feedback": null
-        }
-      ],
-      "watchUrl": "https://www.youtube.com/watch?v=u2NMRqPylQ8",
-      "channel": "김뮤지컬 @김뮤지컬7 (UCani8hP5B_zaeZqzGtCmaFA)",
-      "publishedAt": "2026-12-24T09:34:00+09:00",
-      "pendingV2": {
-        "version": "v2 (작품 중심 재제작)",
-        "status": "scheduled_publish",
-        "uploaded": true,
-        "uploadState": "scheduled_publish",
-        "preparedAt": "2026-12-24 11:48 KST",
-        "revisionNote": "v1 피드백(`위키드 이미지난 공연내용은 빼야지 작품그대로`) 반영 — c4를 For Good·두 마녀의 우정과 선택으로 교체, 지난 공연·투어·종료 날짜 정보 전면 제거. 커버·딥 포레스트/에메랄드/골드 톤·BGM -17.2dB·atempo 1.20·`한 가지` 표기·자극적 단어 0건 유지.",
-        "youtubeTitle": "초록 피부 마녀를 누가 악이라 불렀나 | 뮤지컬 위키드",
-        "youtubeTitleLength": 30,
-        "essentialMessage": "초록 피부 마녀를 누가 악이라 불렀는가",
-        "hashtags": [
-          "#뮤지컬위키드",
-          "#위키드",
-          "#Wicked",
-          "#DefyingGravity",
-          "#뮤지컬해설"
-        ],
-        "pinnedComment": "〈위키드〉에서 가장 좋아하는 순간은 어느 쪽인가요? ① 'Defying Gravity'의 비상 ② 'Popular'의 발랄한 멜로디 ③ 'For Good'의 우정",
-        "deliverables": {
-          "video": "work/musical_shorts/ep05_wicked/short.mp4",
-          "videoCopy": "deliverables/kimmusical_ep05_v2/wicked_v2_short.mp4",
-          "coverCheck": "work/musical_shorts/ep05_wicked/cover_check.png",
-          "storyboard": "work/musical_shorts/ep05_wicked/preview_storyboard.png",
-          "subtitlesEn": "work/musical_shorts/ep05_wicked/en.srt",
-          "meta": "work/musical_shorts/ep05_wicked/meta.json",
-          "topic": "work/musical_shorts/ep05_wicked/topic.json",
-          "buildScript": "work/musical_shorts/ep05_wicked/build_wicked.py",
-          "uploadPrep": "work/musical_shorts/ep05_wicked/_upload/",
-          "uploadRecord": "deliverables/kimmusical_ep05_v2/upload_record.json",
-          "v1Backup": "work/musical_shorts/_archive/ep05_wicked_v1/"
-        },
-        "spec": {
-          "durationSec": 28.833,
-          "width": 1080,
-          "height": 1920,
-          "fps": 30,
-          "videoCodec": "h264 High / yuv420p",
-          "audioCodec": "aac 48000Hz 2ch",
-          "narrationTempo": 1.2,
-          "bgmVsNarrationDb": -17.2,
-          "meanVolumeDb": -18.1,
-          "maxVolumeDb": -3.1,
-          "sizeBytes": 19815727,
-          "sha256_16": "bde51c3bd210eaa9",
-          "faststart": true
-        },
-        "checks": {
-          "durationInRange27to32": true,
-          "tempo": 1.2,
-          "bgmVsNarrationDb": -17.2,
-          "bannedWordsHits": 0,
-          "noOneGajiPhrasing": true,
-          "coverNoOldPosterDates": true,
-          "coverUnchangedFromV1": true,
-          "workFocusedNoPastTour": true,
-          "c4WorkFocused": true,
-          "englishAboveKoreanOnScreen": true,
-          "titleUnder35": true,
-          "hashtagsCount": 5,
-          "koreanPastTourRemoved": "내한·블루스퀘어·드림씨어터·계명·100만·2025·2026.03·런던·웨스트엔드·영화·13억 — 설명란·타임스탬프·영문자막·컷·커버에서 0건"
-        },
-        "uploadBlock": {
-          "at": "2026-12-24 11:49 KST",
-          "channel": "김뮤지컬 @김뮤지컬7 (UCani8hP5B_zaeZqzGtCmaFA)",
-          "banner": "일일 업로드 한도 도달 — 일회성 인증을 통해 하루에 더 많은 동영상을 업로드하거나 24시간을 기다리세요. 인증하기",
-          "action": "브리프 지침대로 즉시 중단 — 반복 시도 없음, 전화 인증 없음. 대화상자 닫음. 업로드본·초안 미생성(Shorts 목록 10개 그대로).",
-          "v1Visibility": "공개 유지 (v2 공개 성공 후에만 비공개 전환)",
-          "evidence": "deliverables/kimmusical_ep05_v2/screenshots/01_upload_daily_limit_banner-2026-12-24-114943.png",
-          "retryNote": "화면에 해제 시각 표시 없음. 유튜브 일일 한도는 태평양 자정(2026-12-25 00:00 PT = 2026-12-25 17:00 KST, 서머타임 아님) 리셋으로 알려져 있으나 미확인이므로 2026-12-24 16:00 KST 이후 또는 24시간 경과 후 재시도 판단 필요."
-        },
-        "reviewHistory": [
-          {
-            "version": "v2",
-            "at": "2026-12-24 11:48",
-            "durationSec": 28.833,
-            "summary": "v1 피드백 반영 작품 중심 재제작 — c4를 'FOR GOOD · 우정과 선택 / 서로를 바꿔 놓은 두 마녀의 우정'(두 마녀가 함께 서 있는 오리지널 아트, For Good 가사 인용)으로 교체. 타임스탬프·설명란(작품 깊이 읽기)·영문 자막·영문 설명·제목('초록 피부 마녀를 누가 악이라 불렀나 | 뮤지컬 위키드')·출처를 작품 자체 중심으로 다시 씀. 한국 내한·지난 투어·종료 날짜·영화 정보 전면 제거. 커버·톤·BGM(-17.2dB)·atempo 1.2·한 가지 표기·자극적 단어 0건 유지.",
-            "outcome": "업로드 차단 — 일일 업로드 한도 도달로 중단, 한도 해제 후 재시도 대기"
-          }
-        ],
-        "videoId": "u2NMRqPylQ8",
-        "scheduledPublishAt": "2026-12-25T11:00:00+09:00",
-        "uploadedAt": "2026-12-25 04:43 KST",
-        "note": "2026-12-25 04:43 KST 예약 업로드 완료 — 11:00 공개 예약. 영문 자막 게시 완료. 댓글 2종은 공개 후 등록 예정."
-      },
-      "scheduledPublishAt": "2026-12-25T11:00:00+09:00",
-      "previousVersion": {
-        "version": "v1",
-        "videoId": "oGePcrbr45g",
-        "visibility": "비공개 (2026-12-25 05:09 KST 전환)",
-        "viewsAtSwitch": 52
-      },
-      "mainNumberComment": "🎵 〈위키드〉 대표 넘버 'Defying Gravity' 공식 영상 듣기\nhttps://www.youtube.com/watch?v=l0Bs_eaXaCo"
-    },
-    {
-      "ep": "EP.06",
-      "id": "jekyll-hyde",
-      "title": "지킬 앤 하이드",
-      "essentialMessage": "선과 악을 가르는 선 하나가 무너질 때, 남는 것은 누구인가",
-      "youtubeTitle": "1,543회의 밤 | 지킬 앤 하이드 남는 건 누구인가",
-      "status": "done",
-      "approval": {
-        "state": "approved",
-        "label": "업로드 지시 실행(브리프 승인 기준)",
-        "by": "Mk",
-        "quote": "브리프 확정 기준",
-        "at": "2026-12-24"
-      },
-      "finalVersion": "v1",
-      "uploaded": true,
-      "uploadState": "published",
-      "videoId": "LB372sKv2N0",
-      "youtubeUrl": "https://youtube.com/shorts/LB372sKv2N0",
-      "uploadNote": "2026-12-24 11:02 KST v1 공개 게시 완료 — https://youtube.com/shorts/LB372sKv2N0 (Studio 게시일 2026. 12. 24., 조회수 6·댓글 1 기준). 업로드 전 Shorts 목록에서 위키드·지킬앤하이드 중복 없음 확인(중복 정리 대상 없음). 제목 '1,543회의 밤 | 지킬 앤 하이드 남는 건 누구인가'(30자), 설명 2,925자(desc.txt 원문 2,923자 대비 개행 공백 2자 차이 허용 — 핵심 내용·타임스탬프·출처·해시태그 전부 포함, FNV-1a 3110915508), 카테고리 엔터테인먼트, 아동용 아니요, 유료 프로모션 아니요, AI 사용(변형 콘텐츠) 예, Shorts 리믹스 허용(동영상 및 오디오) ON, 퍼가기 ON, 동영상 언어 한국어, 댓글 켜짐/검토 기본/모든 사용자, 태그 10개(뮤지컬 지킬앤하이드·지킬앤하이드·Jekyll and Hyde·This Is the Moment·뮤지컬 해설·프랭크 와일드혼·홍광호·브로드웨이·김뮤지컬 +1), 썸네일 자동 생성 미리보기 이미지 1(첫 프레임 JEKYLL & HYDE 포스터 커버). 영문 자막 en.srt(5큐) 게시됨(2026. 12. 24.). 질문 댓글 등록(@김뮤지컬7 11:22 KST) — 고정 시도 시 전화번호 인증 문제로 일반 댓글로 유지.",
-      "deliverables": {
-        "video": "work/musical_shorts/ep06_jekyll_hyde/short.mp4",
-        "coverCheck": "work/musical_shorts/ep06_jekyll_hyde/cover_check.png",
-        "storyboard": "work/musical_shorts/ep06_jekyll_hyde/preview_storyboard.png",
-        "subtitlesEn": "work/musical_shorts/ep06_jekyll_hyde/en.srt",
-        "meta": "work/musical_shorts/ep06_jekyll_hyde/meta.json",
-        "topic": "work/musical_shorts/ep06_jekyll_hyde/topic.json",
-        "buildScript": "work/musical_shorts/ep06_jekyll_hyde/build_jekyll_hyde.py"
-      },
-      "spec": {
-        "durationSec": 31.6,
-        "width": 1080,
-        "height": 1920,
-        "fps": 30,
-        "videoCodec": "h264 High / yuv420p",
-        "audioCodec": "aac 48000Hz 2ch",
-        "narrationTempo": 1.2,
-        "meanVolumeDb": -18.3,
-        "maxVolumeDb": -3.1,
-        "bgmVsNarrationDb": -17.2,
-        "sizeBytes": 20234521,
-        "sha256_16": "6438afab712ae79c",
-        "faststart": true
-      },
-      "hashtags": [
-        "#뮤지컬지킬앤하이드",
-        "#지킬앤하이드",
-        "#JekyllAndHyde",
-        "#ThisIsTheMoment",
-        "#뮤지컬해설"
-      ],
-      "pinnedComment": "〈지킬 앤 하이드〉에서 가장 마음이 떨리는 순간은 어느 쪽인가요? ① '지금 이 순간(This Is the Moment)'의 각오 ② '대결(Confrontation)'의 두 목소리 ③ 스무 해의 무대",
-      "checks": {
-        "resolution": "1080x1920",
-        "fps": "30/1",
-        "videoCodec": "h264 High / yuv420p",
-        "audioCodec": "aac 48000Hz 2ch",
-        "durationSec": 31.6,
-        "durationInRange27to32": true,
-        "faststart": true,
-        "tempo": 1.2,
-        "bgmVsNarrationDb": -17.2,
-        "bgmPresenceMinus16to18": true,
-        "meanVolumeDb": -18.3,
-        "maxVolumeDb": -3.1,
-        "noClippingOver0dB": true,
-        "titleUnder35": true,
-        "hashtagsCount": 5,
-        "bannedWordsScan": {
-          "scope": "대본·화면자막·커버·제목·설명란·고정댓글·타임스탬프·영문자막·메타 문구 전수",
-          "hits": 0,
-          "passed": true
-        },
-        "noOneGajiPhrasing": true,
-        "coverNoOldPosterDates": true,
-        "fullPosterCover": true,
-        "uniqueJekyllHydeTone": true,
-        "posterNotReused": true,
-        "englishAboveKoreanOnScreen": true,
-        "koreanPerformanceToday": "없음 (2026-12-24 오디컴퍼니·musicalsofkorea·korshort 2026-12-21·더뮤지컬 기준 — 2025.08.31 20주년 투어 종료, 2026년 연극 종료, 차기 뮤지컬 시즌 미발표)"
-      },
-      "reviewHistory": [
-        {
-          "version": "v1",
-          "at": "2026-12-24 04:30",
-          "durationSec": 31.6,
-          "summary": "검수본 v1 — 〈지킬 앤 하이드〉 고유 전체 포스터 톤(딥 버건디·크림슨·블랙 빅토리아 고딕, 거울에 비친 두 실루엣 대비) · 제목 위 에센셜 메시지 '선과 악을 가르는 선 하나, 무너지면 남는 건 누구인가' · 세리프 'JEKYLL & HYDE' 타이포 · 1886 스티븐슨 원작 → 1990 휴스턴 초연·1997 브로드웨이 1,543회 → '지금 이 순간'·'대결' → 2024~25 20주년 서울 33만·11개 도시 투어 종료·차기 시즌 미발표 → 에센셜 메시지 루프. 내레이션 1.2배속, BGM=빅토리아 고딕 오케스트럴 오리지널 인스트루멘탈(-17.2dB), 자극적 단어 0건, 커버 공연 일시·장소·연도 없음",
-          "outcome": "검수 대기",
-          "feedback": null
-        }
-      ],
-      "watchUrl": "https://www.youtube.com/watch?v=LB372sKv2N0",
-      "channel": "김뮤지컬 @김뮤지컬7 (UCani8hP5B_zaeZqzGtCmaFA)",
-      "publishedAt": "2026-12-24T11:02:00+09:00"
-    },
-    {
-      "ep": "EP.08",
-      "id": "hamilton",
-      "title": "해밀턴",
-      "essentialMessage": "누가 당신의 이야기를 들려줄 것인가",
-      "youtubeTitle": "누가 당신의 이야기를 들려줄 것인가 | 뮤지컬 해밀턴",
-      "status": "done",
-      "approval": {
-        "state": "auto",
-        "label": "자동 예약 업로드 (12-24 자동화 전환 기준)",
-        "by": "system",
-        "quote": null,
-        "at": "2026-12-26"
-      },
-      "finalVersion": "v1 — 예약 공개 2026-12-26 11:00",
-      "uploaded": true,
-      "uploadState": "scheduled",
-      "videoId": "FXXndaH0TAY",
-      "youtubeUrl": "https://youtube.com/shorts/FXXndaH0TAY",
-      "uploadNote": "2026-12-26 04:50 KST v1을 @김뮤지컬7 Studio에 예약 업로드 — 공개 예약 2026-12-26 11:00 KST. https://youtube.com/shorts/FXXndaH0TAY · videoId FXXndaH0TAY. 제목 '누가 당신의 이야기를 들려줄 것인가 | 뮤지컬 해밀턴'(29자), 설명 2,450자(desc.txt와 일치; 해시태그 5개 포함), 카테고리 엔터테인먼트, 아동용 아니요, 유료 프로모션 아니요, AI 사용(변형 콘텐츠) 예, Shorts 리믹스 허용 ON, 퍼가기 ON, 동영상 언어 한국어, 태그 10개. 영문 자막 en.srt(5큐) 게시됨(2026. 12. 26.). 질문 댓글·메인 넘버 링크 댓글(My Shot lZ4UmlFNdSI)은 예약(비공개) 상태에서 댓글이 막혀 공개(11:00) 후 등록 필요 — 공개 후 댓글 등록 예약 액션 권장(11:05).",
-      "deliverables": {
-        "video": "work/musical_shorts/ep08_hamilton/short.mp4",
-        "coverCheck": "work/musical_shorts/ep08_hamilton/cover_check.png",
-        "storyboard": "work/musical_shorts/ep08_hamilton/preview_storyboard.png",
-        "subtitlesEn": "work/musical_shorts/ep08_hamilton/en.srt",
-        "meta": "work/musical_shorts/ep08_hamilton/meta.json",
-        "topic": "work/musical_shorts/ep08_hamilton/topic.json",
-        "buildScript": "work/musical_shorts/ep08_hamilton/build_hamilton.py",
-        "uploadPrep": "work/musical_shorts/ep08_hamilton/_upload/"
-      },
-      "spec": {
-        "durationSec": 30.7,
-        "width": 1080,
-        "height": 1920,
-        "fps": 30,
-        "videoCodec": "h264 High / yuv420p",
-        "audioCodec": "aac 48000Hz 2ch",
-        "narrationTempo": 1.2,
-        "meanVolumeDb": -17.7,
-        "maxVolumeDb": -3.1,
-        "bgmVsNarrationDb": -17.2,
-        "sizeBytes": 20398136,
-        "sha256_16": "e0db6505c4afa121",
-        "faststart": true
-      },
-      "hashtags": [
-        "#뮤지컬해밀턴",
-        "#해밀턴",
-        "#Hamilton",
-        "#MyShot",
-        "#뮤지컬해설"
-      ],
-      "pinnedComment": "〈해밀턴〉에서 가장 좋아하는 순간은 어느 쪽인가요? ① 'My Shot'의 선언 ② 'The Room Where It Happens'의 반전 ③ 'Who Lives, Who Dies, Who Tells Your Story'의 마지막",
-      "mainNumberComment": "🎵 〈해밀턴〉 대표 넘버 'My Shot' 공식 영상 듣기\nhttps://www.youtube.com/watch?v=lZ4UmlFNdSI",
-      "checks": {
-        "durationInRange27to32": true,
-        "tempo": 1.2,
-        "bannedWordsHits": 0,
-        "englishSrt": true,
-        "titleUnder35": true,
-        "hashtagsCount": 5,
-        "posterNotReused": true,
-        "bgmPresenceMinus16to18": true,
-        "noOneGajiPhrasing": true,
-        "coverNoOldPosterDates": true,
-        "fullPosterCover": true,
-        "uniqueHamiltonTone": true,
-        "englishAboveKoreanOnScreen": true,
-        "workFocusedNoPastTour": true,
-        "koreanPerformanceToday": "없음 (2026-12-25 기준 — 국내 공연·투어 일정 미확인, 작품 자체 집중)"
-      },
-      "reviewHistory": [
-        {
-          "version": "v1",
-          "at": "2026-12-25 08:55",
-          "durationSec": 30.7,
-          "summary": "검수본 v1 — 〈해밀턴〉 고유 전체 포스터 톤(차콜 블랙·웜 골드 별·빈티지 파치먼트·앰버, 한 팔을 하늘로 든 18세기 실루엣) · 제목 위 에센셜 메시지 '누가 당신의 이야기를 들려줄 것인가' · 카리브해의 고아 → 뉴욕 → 린마누엘 미란다의 힙합×뮤지컬 → 'My Shot'의 야망 → 'History Has Its Eyes on You'의 선택 → 에센셜 메시지 루프. 내레이션 1.2배속, BGM=힙합 뮤지컬 오리지널 인스트루멘탈(-17.2dB·180 BPM 그루브·피아노/현악 4중주), 자극적 단어 0건, 지난 공연·날짜·극장 문구 0건, 커버 공연 일시·장소 없음",
-          "outcome": "검수 대기",
-          "feedback": null
-        },
-        {
-          "version": "v1 (예약 업로드)",
-          "at": "2026-12-26 04:50",
-          "durationSec": 30.7,
-          "summary": "기존 완성본 v1(차콜·웜골드 별·파치먼트 전체 포스터 톤, 30.70초, 20,398,136 B, sha256_16 e0db6505c4afa121)을 새로 만들지 않고 그대로 예약 업로드. en.srt 게시. 카테고리 엔터테인먼트·아동용 아니요·유료 프로모션 아니요·AI 사용 예·한국어·리믹스 ON·태그 10개.",
-          "outcome": "예약됨 — 2026-12-26 11:00 KST 공개",
-          "feedback": null
-        }
-      ],
-      "watchUrl": "https://www.youtube.com/watch?v=FXXndaH0TAY",
-      "channel": "김뮤지컬 @김뮤지컬7 (UCani8hP5B_zaeZqzGtCmaFA)",
-      "scheduledPublishAt": "2026-12-26T11:00:00+09:00"
-    },
-    {
-      "ep": "EP.09",
-      "id": "notre-dame-paris",
-      "title": "노트르담 드 파리",
-      "essentialMessage": "대성당은 모든 것을 기억한다",
-      "youtubeTitle": "대성당은 모든 것을 기억한다 | 뮤지컬 노트르담 드 파리",
-      "status": "done",
-      "approval": {
-        "state": "auto",
-        "label": "자동 예약 업로드 (12-24 자동화 전환 기준)",
-        "by": "system",
-        "quote": null,
-        "at": "2026-12-26"
-      },
-      "finalVersion": "v1 — 예약 공개 2026-12-26 21:00",
-      "uploaded": true,
-      "uploadState": "scheduled",
-      "videoId": "kXsp4gYwmDI",
-      "youtubeUrl": "https://youtube.com/shorts/kXsp4gYwmDI",
-      "watchUrl": "https://www.youtube.com/watch?v=kXsp4gYwmDI",
-      "channel": "김뮤지컬 @김뮤지컬7 (UCani8hP5B_zaeZqzGtCmaFA)",
-      "scheduledPublishAt": "2026-12-26T21:00:00+09:00",
-      "uploadNote": "2026-12-26 04:57 KST v1을 @김뮤지컬7 Studio에 예약 업로드 — 공개 예약 2026-12-26 21:00 KST. https://youtube.com/shorts/kXsp4gYwmDI · videoId kXsp4gYwmDI. 제목 '대성당은 모든 것을 기억한다 | 뮤지컬 노트르담 드 파리'(31자), 설명 2,165자(desc.txt와 일치; 해시태그 5개 포함), 카테고리 엔터테인먼트, 아동용 아니요, 유료 프로모션 아니요, AI 사용(변형 콘텐츠) 예, Shorts 리믹스 허용 ON, 퍼가기 ON, 동영상 언어 한국어, 태그 10개(뮤지컬 노트르담 드 파리·노트르담 드 파리·Notre Dame de Paris·Le Temps des Cathédrales·Belle·뮤지컬 해설·빅토르 위고·프랑스 뮤지컬·콰지모도·김뮤지컬). 영문 자막 en.srt(5큐) 게시됨(2026. 12. 26.). 질문 댓글·메인 넘버 링크 댓글(Le Temps des Cathédrales dSa0Z0Yd0J0)은 예약(비공개) 상태에서 댓글이 막혀 공개(21:00) 후 등록 필요 — 공개 후 댓글 등록 예약 액션 권장(21:05).",
-      "deliverables": {
-        "video": "work/musical_shorts/ep09_notre_dame/short.mp4",
-        "coverCheck": "work/musical_shorts/ep09_notre_dame/cover_check.png",
-        "storyboard": "work/musical_shorts/ep09_notre_dame/preview_storyboard.png",
-        "subtitlesEn": "work/musical_shorts/ep09_notre_dame/en.srt",
-        "meta": "work/musical_shorts/ep09_notre_dame/meta.json",
-        "topic": "work/musical_shorts/ep09_notre_dame/topic.json",
-        "buildScript": "work/musical_shorts/ep09_notre_dame/build_notre_dame.py",
-        "uploadPrep": "work/musical_shorts/ep09_notre_dame/_upload/"
-      },
-      "spec": {
-        "durationSec": 30.733,
-        "width": 1080,
-        "height": 1920,
-        "fps": 30,
-        "videoCodec": "h264 High / yuv420p",
-        "audioCodec": "aac 48000Hz 2ch",
-        "narrationTempo": 1.2,
-        "meanVolumeDb": -19.2,
-        "maxVolumeDb": -3.1,
-        "bgmVsNarrationDb": -17.0,
-        "sizeBytes": 23454124,
-        "sha256_16": "94bf1c9e63524d72",
-        "faststart": true
-      },
-      "hashtags": [
-        "#뮤지컬노트르담드파리",
-        "#노트르담드파리",
-        "#NotreDamedeParis",
-        "#Belle",
-        "#뮤지컬해설"
-      ],
-      "pinnedComment": "〈노트르담 드 파리〉에서 가장 좋아하는 순간은 어느 쪽인가요? ① '대성당들의 시대'의 웅장한 첫 소절 ② 'Belle'의 삼중창 ③ 'Danse mon Esmeralda'의 마지막",
-      "mainNumberComment": "🎵 〈노트르담 드 파리〉 대표 넘버 'Le Temps des Cathédrales' 공식 영상 듣기\nhttps://www.youtube.com/watch?v=dSa0Z0Yd0J0",
-      "checks": {
-        "resolution": "1080x1920",
-        "fps": "30/1",
-        "videoCodec": "h264 High / yuv420p",
-        "audioCodec": "aac 48000Hz 2ch",
-        "durationSec": 30.733,
-        "durationInRange27to32": true,
-        "faststart": true,
-        "tempo": 1.2,
-        "bgmVsNarrationDb": -17.0,
-        "bgmPresenceMinus16to18": true,
-        "meanVolumeDb": -19.2,
-        "maxVolumeDb": -3.1,
-        "noClippingOver0dB": true,
-        "titleUnder35": true,
-        "hashtagsCount": 5,
-        "bannedWordsScan": {
-          "scope": "대본·화면자막·커버·제목·설명란·고정댓글·타임스탬프·영문자막·메타 카피 전수",
-          "hits": 0,
-          "passed": true
-        },
-        "noOneGajiPhrasing": true,
-        "coverNoOldPosterDates": true,
-        "fullPosterCover": true,
-        "uniqueNotreDameTone": true,
-        "posterNotReused": true,
-        "englishAboveKoreanOnScreen": true,
-        "koreanPerformanceToday": "없음 (2026-12-26 기준 — 국내 공연 중 아님, 지난 공연·날짜·극장 정보 없이 작품 자체 집중)",
-        "workFocusedNoPastTour": true,
-        "pastPerformanceScan": {
-          "hits": 0,
-          "passed": true,
-          "terms": [
-            "내한",
-            "한국 초연",
-            "라이선스",
-            "투어",
-            "블루스퀘어",
-            "샤롯데",
-            "LG아트센터",
-            "세종문화",
-            "월터 커",
-            "개막",
-            "폐막",
-            "예매",
-            "티켓",
-            "공연 중",
-            "초연",
-            "재연",
-            "시즌",
-            "1998",
-            "2000",
-            "2007",
-            "팔레",
-            "Palais"
-          ]
-        },
-        "mainNumberLink": "https://www.youtube.com/watch?v=dSa0Z0Yd0J0",
-        "bannedWordsHits": 0,
-        "englishSrt": true,
-        "noPastPerformanceMentions": true
-      },
-      "reviewHistory": [
-        {
-          "version": "v1",
-          "at": "2026-12-26 04:40",
-          "durationSec": 30.733,
-          "summary": "〈노트르담 드 파리〉 고유 전체 포스터 톤(한밤의 인디고·스테인드글라스 코발트 블루·크림슨 레드·웜 골드 장미창·콰지모도 실루엣) · 제목 위 에센셜 메시지 '대성당은 모든 것을 기억한다' · 빅토르 위고 1831 원작 → 플라몽동·코시안테의 노래로 잇는 프랑스 뮤지컬 → '대성당들의 시대' → 'Belle'의 세 목소리 → 에센셜 메시지 루프. 내레이션 1.2배속(atempo 1.20), BGM=웅장한 프렌치 뮤지컬 오케스트라 오리지널 인스트루멘탈(-17.0dB), 자극적 단어 0건, 지난 공연·투어·날짜·극장 문구 0건, 커버 연도·장소 없음. 30.733초, 23,454,124 B, sha256_16 94bf1c9e63524d72",
-          "outcome": "예약됨 — 2026-12-26 21:00 KST 공개",
-          "feedback": null
-        }
-      ]
-    },
-    {
-      "ep": "EP.10",
-      "id": "rebecca",
-      "title": "레베카",
-      "essentialMessage": "없는 사람이 가장 크게 존재한다",
-      "youtubeTitle": "없는 사람이 가장 크게 존재한다 | 뮤지컬 레베카",
-      "status": "done",
-      "approval": {
-        "state": "auto",
-        "label": "자동 예약 업로드 (12-24 자동화 전환 기준)",
-        "by": "system",
-        "quote": null,
-        "at": "2026-12-30"
-      },
-      "finalVersion": "v1 — 예약 공개 2026-12-30 14:00",
-      "uploaded": true,
-      "uploadState": "scheduled",
-      "deliverables": {
-        "video": "work/musical_shorts/ep10_rebecca/short.mp4",
-        "coverCheck": "work/musical_shorts/ep10_rebecca/cover_check.png",
-        "storyboard": "work/musical_shorts/ep10_rebecca/preview_storyboard.png",
-        "subtitlesEn": "work/musical_shorts/ep10_rebecca/en.srt",
-        "meta": "work/musical_shorts/ep10_rebecca/meta.json",
-        "topic": "work/musical_shorts/ep10_rebecca/topic.json",
-        "buildScript": "work/musical_shorts/ep10_rebecca/build_notre_dame.py",
-        "uploadPrep": "work/musical_shorts/ep10_rebecca/_upload/"
-      },
-      "spec": {
-        "durationSec": 29.767,
-        "width": 1080,
-        "height": 1920,
-        "fps": 30,
-        "videoCodec": "h264 High / yuv420p",
-        "audioCodec": "aac 48000Hz 2ch",
-        "narrationTempo": 1.2,
-        "meanVolumeDb": -16.9,
-        "maxVolumeDb": -3.1,
-        "bgmVsNarrationDb": -17.0,
-        "sizeBytes": 20133561,
-        "sha256_16": "b462933b58b5903a",
-        "faststart": true
-      },
-      "hashtags": [
-        "#뮤지컬레베카",
-        "#레베카",
-        "#Rebecca",
-        "#Manderley",
-        "#뮤지컬해설"
-      ],
-      "pinnedComment": "〈레베카〉에서 가장 좋아하는 순간은 어느 쪽인가요? ① '레베카'의 댄버스 부인 ② '어젯밤 꿈속 맨덜리'의 프롤로그 ③ '하루 또 하루'의 듀엣",
-      "mainNumberComment": "🎵 〈레베카〉 대표 넘버 '레베카' 공식 영상 듣기\nhttps://www.youtube.com/watch?v=x6BqXIPMslI",
-      "mainNumber": {
-        "number": "레베카 (Rebecca)",
-        "url": "https://www.youtube.com/watch?v=x6BqXIPMslI",
-        "channel": "EMK MUSICAL (@emkmusical — 제작사 EMK뮤지컬컴퍼니 공식 채널)",
-        "duration": "3:26"
-      },
-      "checks": {
-        "resolution": "1080x1920",
-        "fps": "30/1",
-        "videoCodec": "h264 High / yuv420p",
-        "audioCodec": "aac 48000Hz 2ch",
-        "durationSec": 29.767,
-        "durationInRange27to32": true,
-        "faststart": true,
-        "tempo": 1.2,
-        "bgmVsNarrationDb": -17.0,
-        "bgmPresenceMinus16to18": true,
-        "meanVolumeDb": -16.9,
-        "maxVolumeDb": -3.1,
-        "noClippingOver0dB": true,
-        "titleUnder35": true,
-        "hashtagsCount": 5,
-        "bannedWordsScan": {
-          "scope": "대본·화면자막·커버·제목·설명란·고정댓글·타임스탬프·영문자막·메타 카피 전수",
-          "hits": 0,
-          "passed": true
-        },
-        "noOneGajiPhrasing": true,
-        "coverNoOldPosterDates": true,
-        "fullPosterCover": true,
-        "uniqueRebeccaTone": true,
-        "posterNotReused": true,
-        "englishAboveKoreanOnScreen": true,
-        "koreanPerformanceToday": "공연 중 — 2026.11.24~2027.03.14 충무아트센터 대극장 (2026-12-27 충무아트센터·멜론티켓 확인). 현재 시즌 정보만 반영, 지난 시즌·이전 프로덕션 정보 없음",
-        "workFocusedNoPastTour": true,
-        "pastPerformanceScan": {
-          "hits": 0,
-          "passed": true,
-          "terms": [
-            "2013",
-            "2014",
-            "2016",
-            "2017",
-            "2019",
-            "2021",
-            "2022",
-            "2023",
-            "2024",
-            "2025",
-            "블루스퀘어",
-            "삼성전자홀",
-            "내한",
-            "투어",
-            "종료",
-            "재연",
-            "초연",
-            "앙코르",
-            "누적",
-            "폐막"
-          ]
-        },
-        "mainNumberLink": "https://www.youtube.com/watch?v=x6BqXIPMslI"
-      },
-      "reviewHistory": [
-        {
-          "version": "v1",
-          "at": "2026-12-27 04:30",
-          "durationSec": 29.767,
-          "summary": "v1 — 원작(다프니 뒤 모리에 1938)·창작진(쿤체·르베이)·대표 넘버('레베카'·'어젯밤 꿈속 맨덜리')·에센셜 메시지 + 현재 시즌(2026.11.24~2027.03.14 충무아트센터 대극장) 정보만 반영. 지난 시즌·이전 프로덕션·투어 정보 없음. 2026-12-27 11:00 KST 공개 예약 업로드용.",
-          "outcome": "예약됨 — 2026-12-30 14:00 KST 공개",
-          "feedback": null
-        }
-      ],
-      "uploadAttempts": [
-        {
-          "at": "2026-12-27 04:31~04:55 KST",
-          "result": "blocked_browser_tunnel",
-          "detail": "net::ERR_TUNNEL_CONNECTION_FAILED — Studio 접속 불가"
-        },
-        {
-          "at": "2026-12-27 14:11 KST",
-          "result": "blocked_daily_upload_limit",
-          "detail": "터널 복구 확인 후 시도 — 업로드 대화상자에 「일일 업로드 한도 도달」 배너(인증하기 누르지 않고 닫음, 초안 없음). 같은 시각 무엇이든·なんでも 채널도 동일 배너."
-        },
-        {
-          "at": "2026-12-28 04:20~04:21 KST",
-          "result": "blocked_daily_upload_limit",
-          "detail": "12-28 일일 루틴 — studio.youtube.com 채널 UCani8hP5B_zaeZqzGtCmaFA(김뮤지컬) 로드 확인, Shorts 탭 14편(최신 「다르게 태어난 게 잘못은 아니야 | 뮤지컬 위키드」 12-27 게시, 조회 231), 레베카·모차르트! 없음(중복 없음), 예약됨 0편. EP.10 short.mp4 첨부 직후 세부정보 대화상자 하단에 「일일 업로드 한도 도달 — 일회성 인증을 통해 하루에 더 많은 동영상을 업로드하거나 24시간을 기다리세요. [인증하기]」 배너 — 인증하기 누르지 않고 닫음. 초안 미생성(목록 14개 그대로). 브리프 지침대로 즉시 중단(EP.11 시도 안 함·전화 인증 안 함). 스크린샷 deliverables/kimmusical_2026-12-28/screenshots/01_ep10_daily_limit_banner_2026-12-28-0421.png"
-        },
-        {
-          "at": "2026-12-30 06:36~07:54 KST",
-          "result": "scheduled",
-          "detail": "일괄 업로드 재시도(handoff 📤-남은-7편-일괄-업로드-재시도-12-30-06-36)에서 예약 업로드 완료 — 공개 예약 2026-12-30 14:00 KST, videoId cG45espgqqk, 영문 자막 en.srt 게시."
-        }
-      ],
-      "videoId": "cG45espgqqk",
-      "youtubeUrl": "https://youtube.com/shorts/cG45espgqqk",
-      "watchUrl": "https://www.youtube.com/watch?v=cG45espgqqk",
-      "channel": "김뮤지컬 @김뮤지컬7 (UCani8hP5B_zaeZqzGtCmaFA)",
-      "scheduledPublishAt": "2026-12-30T14:00:00+09:00",
-      "uploadNote": "2026-12-30 06:36 KST 일괄 업로드 재시도(handoff 📤-남은-7편-일괄-업로드-재시도-12-30-06-36)에서 @김뮤지컬7 Studio에 예약 업로드 — 공개 예약 2026-12-30 14:00 KST. https://youtube.com/shorts/cG45espgqqk · videoId cG45espgqqk. 제목 '없는 사람이 가장 크게 존재한다 | 뮤지컬 레베카', 설명 2,335자, 카테고리 엔터테인먼트, 아동용 아니요, 유료 프로모션 아니요, AI 사용(변형 콘텐츠) 예, Shorts 리믹스 허용 ON, 동영상 언어 한국어, 태그 10개. 영문 자막 en.srt(5큐) 게시됨(2026. 12. 30.). 예약(비공개) 상태라 질문 댓글·메인 넘버 링크 댓글은 공개(14:00) 후 등록 필요."
-    },
-    {
-      "ep": "EP.11",
-      "id": "mozart",
-      "title": "모차르트!",
-      "essentialMessage": "천재는 선물이 아니라 숙명이다",
-      "youtubeTitle": "천재는 선물이 아니라 숙명이다 | 뮤지컬 모차르트!",
-      "status": "done",
-      "approval": {
-        "state": "auto",
-        "label": "자동 예약 업로드 (12-24 자동화 전환 기준)",
-        "by": "system",
-        "quote": null,
-        "at": "2026-12-30"
-      },
-      "finalVersion": "v1 — 예약 공개 2026-12-30 21:00",
-      "uploaded": true,
-      "uploadState": "scheduled",
-      "deliverables": {
-        "video": "work/musical_shorts/ep11_mozart/short.mp4",
-        "coverCheck": "work/musical_shorts/ep11_mozart/cover_check.png",
-        "storyboard": "work/musical_shorts/ep11_mozart/preview_storyboard.png",
-        "subtitlesEn": "work/musical_shorts/ep11_mozart/en.srt",
-        "meta": "work/musical_shorts/ep11_mozart/meta.json",
-        "topic": "work/musical_shorts/ep11_mozart/topic.json",
-        "buildScript": "work/musical_shorts/ep11_mozart/build_notre_dame.py",
-        "uploadPrep": "work/musical_shorts/ep11_mozart/_upload/"
-      },
-      "spec": {
-        "durationSec": 30.433,
-        "width": 1080,
-        "height": 1920,
-        "fps": 30,
-        "videoCodec": "h264 High / yuv420p",
-        "audioCodec": "aac 48000Hz 2ch",
-        "narrationTempo": 1.2,
-        "meanVolumeDb": -19.1,
-        "maxVolumeDb": -3.1,
-        "bgmVsNarrationDb": -17.0,
-        "sizeBytes": 24277927,
-        "sha256_16": "5959931bc0af7168",
-        "faststart": true
-      },
-      "hashtags": [
-        "#뮤지컬모차르트",
-        "#모차르트",
-        "#Mozart",
-        "#황금별",
-        "#뮤지컬해설"
-      ],
-      "pinnedComment": "〈모차르트!〉에서 가장 좋아하는 순간은 어느 쪽인가요? ① '황금별'의 날아오름 ② '내 운명 피하고 싶어'의 고뇌 ③ '나는 나는 음악'의 선언",
-      "mainNumberComment": "🎵 〈모차르트!〉 대표 넘버 '내 운명 피하고 싶어' 공식 영상 듣기\nhttps://www.youtube.com/watch?v=oyWq-C0pB2g",
-      "mainNumber": {
-        "number": "내 운명 피하고 싶어 (Wie wird man seinen Schatten los?)",
-        "url": "https://www.youtube.com/watch?v=oyWq-C0pB2g",
-        "channel": "EMK MUSICAL (@emkmusical — 제작사 EMK뮤지컬컴퍼니 공식 채널)",
-        "duration": "4:08"
-      },
-      "checks": {
-        "resolution": "1080x1920",
-        "fps": "30/1",
-        "videoCodec": "h264 High / yuv420p",
-        "audioCodec": "aac 48000Hz 2ch",
-        "durationSec": 30.433,
-        "durationInRange27to32": true,
-        "faststart": true,
-        "tempo": 1.2,
-        "bgmVsNarrationDb": -17.0,
-        "bgmPresenceMinus16to18": true,
-        "meanVolumeDb": -19.1,
-        "maxVolumeDb": -3.1,
-        "noClippingOver0dB": true,
-        "titleUnder35": true,
-        "hashtagsCount": 5,
-        "bannedWordsScan": {
-          "scope": "대본·화면자막·커버·제목·설명란·고정댓글·타임스탬프·영문자막·메타 카피 전수",
-          "hits": 0,
-          "passed": true
-        },
-        "noOneGajiPhrasing": true,
-        "coverNoOldPosterDates": true,
-        "fullPosterCover": true,
-        "uniqueMozartTone": true,
-        "posterNotReused": true,
-        "englishAboveKoreanOnScreen": true,
-        "koreanPerformanceToday": "없음 (2026-12-27 기준 — 국내 공연 중 아님, 지난 시즌·날짜·극장 정보 없이 작품 자체 집중)",
-        "workFocusedNoPastTour": true,
-        "pastPerformanceScan": {
-          "hits": 0,
-          "passed": true,
-          "terms": [
-            "내한",
-            "한국 초연",
-            "라이선스",
-            "투어",
-            "블루스퀘어",
-            "샤롯데",
-            "LG아트센터",
-            "세종문화",
-            "월터 커",
-            "개막",
-            "폐막",
-            "예매",
-            "티켓",
-            "공연 중",
-            "초연",
-            "재연",
-            "시즌",
-            "1998",
-            "2000",
-            "2007",
-            "팔레",
-            "Palais"
-          ]
-        },
-        "mainNumberLink": "https://www.youtube.com/watch?v=oyWq-C0pB2g"
-      },
-      "reviewHistory": [
-        {
-          "version": "v1",
-          "at": "2026-12-27 04:30",
-          "durationSec": 30.433,
-          "summary": "v1 — 지난 시즌·초연 연도·극장·캐스팅·티켓 정보 없이 작품 자체(신동과 아마데·창작진·대표 넘버 '황금별'·'내 운명 피하고 싶어'·에센셜 메시지)에만 집중. 2026-12-27 21:00 KST 공개 예약 업로드용.",
-          "outcome": "예약됨 — 2026-12-30 21:00 KST 공개",
-          "feedback": null
-        }
-      ],
-      "uploadAttempts": [
-        {
-          "at": "2026-12-27 04:31~04:55 KST",
-          "result": "blocked_browser_tunnel",
-          "detail": "net::ERR_TUNNEL_CONNECTION_FAILED — Studio 접속 불가"
-        },
-        {
-          "at": "2026-12-27 14:11 KST",
-          "result": "blocked_daily_upload_limit",
-          "detail": "터널 복구 확인 후 시도 — 업로드 대화상자에 「일일 업로드 한도 도달」 배너(인증하기 누르지 않고 닫음, 초안 없음). 같은 시각 무엇이든·なんでも 채널도 동일 배너."
-        },
-        {
-          "at": "2026-12-28 04:20~04:21 KST",
-          "result": "blocked_daily_upload_limit",
-          "detail": "12-28 일일 루틴 — studio.youtube.com 채널 UCani8hP5B_zaeZqzGtCmaFA(김뮤지컬) 로드 확인, Shorts 탭 14편(최신 「다르게 태어난 게 잘못은 아니야 | 뮤지컬 위키드」 12-27 게시, 조회 231), 레베카·모차르트! 없음(중복 없음), 예약됨 0편. EP.10 short.mp4 첨부 직후 세부정보 대화상자 하단에 「일일 업로드 한도 도달 — 일회성 인증을 통해 하루에 더 많은 동영상을 업로드하거나 24시간을 기다리세요. [인증하기]」 배너 — 인증하기 누르지 않고 닫음. 초안 미생성(목록 14개 그대로). 브리프 지침대로 즉시 중단(EP.11 시도 안 함·전화 인증 안 함). 스크린샷 deliverables/kimmusical_2026-12-28/screenshots/01_ep10_daily_limit_banner_2026-12-28-0421.png"
-        },
-        {
-          "at": "2026-12-30 06:36~07:54 KST",
-          "result": "scheduled",
-          "detail": "일괄 업로드 재시도(handoff 📤-남은-7편-일괄-업로드-재시도-12-30-06-36)에서 예약 업로드 완료 — 공개 예약 2026-12-30 21:00 KST, videoId 9KPX5_MolBc, 영문 자막 en.srt 게시."
-        }
-      ],
-      "videoId": "9KPX5_MolBc",
-      "youtubeUrl": "https://youtube.com/shorts/9KPX5_MolBc",
-      "watchUrl": "https://www.youtube.com/watch?v=9KPX5_MolBc",
-      "channel": "김뮤지컬 @김뮤지컬7 (UCani8hP5B_zaeZqzGtCmaFA)",
-      "scheduledPublishAt": "2026-12-30T21:00:00+09:00",
-      "uploadNote": "2026-12-30 06:36 KST 일괄 업로드 재시도(handoff 📤-남은-7편-일괄-업로드-재시도-12-30-06-36)에서 @김뮤지컬7 Studio에 예약 업로드 — 공개 예약 2026-12-30 21:00 KST. https://youtube.com/shorts/9KPX5_MolBc · videoId 9KPX5_MolBc. 제목 '천재는 선물이 아니라 숙명이다 | 뮤지컬 모차르트!', 설명 2,126자, 카테고리 엔터테인먼트, 아동용 아니요, 유료 프로모션 아니요, AI 사용(변형 콘텐츠) 예, Shorts 리믹스 허용 ON, 동영상 언어 한국어, 태그 10개. 영문 자막 en.srt(5큐) 게시됨(2026. 12. 30.). 예약(비공개) 상태라 질문 댓글·메인 넘버 링크 댓글은 공개(21:00) 후 등록 필요."
+     "version": "v1 (예약 업로드)",
+     "at": "2026-12-26 04:50",
+     "durationSec": 30.7,
+     "summary": "기존 완성본 v1(차콜·웜골드 별·파치먼트 전체 포스터 톤, 30.70초, 20,398,136 B, sha256_16 e0db6505c4afa121)을 새로 만들지 않고 그대로 예약 업로드. en.srt 게시. 카테고리 엔터테인먼트·아동용 아니요·유료 프로모션 아니요·AI 사용 예·한국어·리믹스 ON·태그 10개.",
+     "outcome": "예약됨 — 2026-12-26 11:00 KST 공개",
+     "feedback": null
     }
-  ]
+   ],
+   "watchUrl": "https://www.youtube.com/watch?v=FXXndaH0TAY",
+   "channel": "김뮤지컬 @김뮤지컬7 (UCani8hP5B_zaeZqzGtCmaFA)",
+   "scheduledPublishAt": "2026-12-26T11:00:00+09:00"
+  },
+  {
+   "ep": "EP.09",
+   "id": "notre-dame-paris",
+   "title": "노트르담 드 파리",
+   "essentialMessage": "대성당은 모든 것을 기억한다",
+   "youtubeTitle": "대성당은 모든 것을 기억한다 | 뮤지컬 노트르담 드 파리",
+   "status": "done",
+   "approval": {
+    "state": "auto",
+    "label": "자동 예약 업로드 (12-24 자동화 전환 기준)",
+    "by": "system",
+    "quote": null,
+    "at": "2026-12-26"
+   },
+   "finalVersion": "v1 — 예약 공개 2026-12-26 21:00",
+   "uploaded": true,
+   "uploadState": "scheduled",
+   "videoId": "kXsp4gYwmDI",
+   "youtubeUrl": "https://youtube.com/shorts/kXsp4gYwmDI",
+   "watchUrl": "https://www.youtube.com/watch?v=kXsp4gYwmDI",
+   "channel": "김뮤지컬 @김뮤지컬7 (UCani8hP5B_zaeZqzGtCmaFA)",
+   "scheduledPublishAt": "2026-12-26T21:00:00+09:00",
+   "uploadNote": "2026-12-26 04:57 KST v1을 @김뮤지컬7 Studio에 예약 업로드 — 공개 예약 2026-12-26 21:00 KST. https://youtube.com/shorts/kXsp4gYwmDI · videoId kXsp4gYwmDI. 제목 '대성당은 모든 것을 기억한다 | 뮤지컬 노트르담 드 파리'(31자), 설명 2,165자(desc.txt와 일치; 해시태그 5개 포함), 카테고리 엔터테인먼트, 아동용 아니요, 유료 프로모션 아니요, AI 사용(변형 콘텐츠) 예, Shorts 리믹스 허용 ON, 퍼가기 ON, 동영상 언어 한국어, 태그 10개(뮤지컬 노트르담 드 파리·노트르담 드 파리·Notre Dame de Paris·Le Temps des Cathédrales·Belle·뮤지컬 해설·빅토르 위고·프랑스 뮤지컬·콰지모도·김뮤지컬). 영문 자막 en.srt(5큐) 게시됨(2026. 12. 26.). 질문 댓글·메인 넘버 링크 댓글(Le Temps des Cathédrales dSa0Z0Yd0J0)은 예약(비공개) 상태에서 댓글이 막혀 공개(21:00) 후 등록 필요 — 공개 후 댓글 등록 예약 액션 권장(21:05).",
+   "deliverables": {
+    "video": "work/musical_shorts/ep09_notre_dame/short.mp4",
+    "coverCheck": "work/musical_shorts/ep09_notre_dame/cover_check.png",
+    "storyboard": "work/musical_shorts/ep09_notre_dame/preview_storyboard.png",
+    "subtitlesEn": "work/musical_shorts/ep09_notre_dame/en.srt",
+    "meta": "work/musical_shorts/ep09_notre_dame/meta.json",
+    "topic": "work/musical_shorts/ep09_notre_dame/topic.json",
+    "buildScript": "work/musical_shorts/ep09_notre_dame/build_notre_dame.py",
+    "uploadPrep": "work/musical_shorts/ep09_notre_dame/_upload/"
+   },
+   "spec": {
+    "durationSec": 30.733,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264 High / yuv420p",
+    "audioCodec": "aac 48000Hz 2ch",
+    "narrationTempo": 1.2,
+    "meanVolumeDb": -19.2,
+    "maxVolumeDb": -3.1,
+    "bgmVsNarrationDb": -17.0,
+    "sizeBytes": 23454124,
+    "sha256_16": "94bf1c9e63524d72",
+    "faststart": true
+   },
+   "hashtags": [
+    "#뮤지컬노트르담드파리",
+    "#노트르담드파리",
+    "#NotreDamedeParis",
+    "#Belle",
+    "#뮤지컬해설"
+   ],
+   "pinnedComment": "〈노트르담 드 파리〉에서 가장 좋아하는 순간은 어느 쪽인가요? ① '대성당들의 시대'의 웅장한 첫 소절 ② 'Belle'의 삼중창 ③ 'Danse mon Esmeralda'의 마지막",
+   "mainNumberComment": "🎵 〈노트르담 드 파리〉 대표 넘버 'Le Temps des Cathédrales' 공식 영상 듣기\nhttps://www.youtube.com/watch?v=dSa0Z0Yd0J0",
+   "checks": {
+    "resolution": "1080x1920",
+    "fps": "30/1",
+    "videoCodec": "h264 High / yuv420p",
+    "audioCodec": "aac 48000Hz 2ch",
+    "durationSec": 30.733,
+    "durationInRange27to32": true,
+    "faststart": true,
+    "tempo": 1.2,
+    "bgmVsNarrationDb": -17.0,
+    "bgmPresenceMinus16to18": true,
+    "meanVolumeDb": -19.2,
+    "maxVolumeDb": -3.1,
+    "noClippingOver0dB": true,
+    "titleUnder35": true,
+    "hashtagsCount": 5,
+    "bannedWordsScan": {
+     "scope": "대본·화면자막·커버·제목·설명란·고정댓글·타임스탬프·영문자막·메타 카피 전수",
+     "hits": 0,
+     "passed": true
+    },
+    "noOneGajiPhrasing": true,
+    "coverNoOldPosterDates": true,
+    "fullPosterCover": true,
+    "uniqueNotreDameTone": true,
+    "posterNotReused": true,
+    "englishAboveKoreanOnScreen": true,
+    "koreanPerformanceToday": "없음 (2026-12-26 기준 — 국내 공연 중 아님, 지난 공연·날짜·극장 정보 없이 작품 자체 집중)",
+    "workFocusedNoPastTour": true,
+    "pastPerformanceScan": {
+     "hits": 0,
+     "passed": true,
+     "terms": [
+      "내한",
+      "한국 초연",
+      "라이선스",
+      "투어",
+      "블루스퀘어",
+      "샤롯데",
+      "LG아트센터",
+      "세종문화",
+      "월터 커",
+      "개막",
+      "폐막",
+      "예매",
+      "티켓",
+      "공연 중",
+      "초연",
+      "재연",
+      "시즌",
+      "1998",
+      "2000",
+      "2007",
+      "팔레",
+      "Palais"
+     ]
+    },
+    "mainNumberLink": "https://www.youtube.com/watch?v=dSa0Z0Yd0J0",
+    "bannedWordsHits": 0,
+    "englishSrt": true,
+    "noPastPerformanceMentions": true
+   },
+   "reviewHistory": [
+    {
+     "version": "v1",
+     "at": "2026-12-26 04:40",
+     "durationSec": 30.733,
+     "summary": "〈노트르담 드 파리〉 고유 전체 포스터 톤(한밤의 인디고·스테인드글라스 코발트 블루·크림슨 레드·웜 골드 장미창·콰지모도 실루엣) · 제목 위 에센셜 메시지 '대성당은 모든 것을 기억한다' · 빅토르 위고 1831 원작 → 플라몽동·코시안테의 노래로 잇는 프랑스 뮤지컬 → '대성당들의 시대' → 'Belle'의 세 목소리 → 에센셜 메시지 루프. 내레이션 1.2배속(atempo 1.20), BGM=웅장한 프렌치 뮤지컬 오케스트라 오리지널 인스트루멘탈(-17.0dB), 자극적 단어 0건, 지난 공연·투어·날짜·극장 문구 0건, 커버 연도·장소 없음. 30.733초, 23,454,124 B, sha256_16 94bf1c9e63524d72",
+     "outcome": "예약됨 — 2026-12-26 21:00 KST 공개",
+     "feedback": null
+    }
+   ]
+  },
+  {
+   "ep": "EP.10",
+   "id": "rebecca",
+   "title": "레베카",
+   "essentialMessage": "없는 사람이 가장 크게 존재한다",
+   "youtubeTitle": "없는 사람이 가장 크게 존재한다 | 뮤지컬 레베카",
+   "status": "done",
+   "approval": {
+    "state": "auto",
+    "label": "자동 예약 업로드 (12-24 자동화 전환 기준)",
+    "by": "system",
+    "quote": null,
+    "at": "2026-12-30"
+   },
+   "finalVersion": "v1 — 예약 공개 2026-12-30 14:00",
+   "uploaded": true,
+   "uploadState": "scheduled",
+   "deliverables": {
+    "video": "work/musical_shorts/ep10_rebecca/short.mp4",
+    "coverCheck": "work/musical_shorts/ep10_rebecca/cover_check.png",
+    "storyboard": "work/musical_shorts/ep10_rebecca/preview_storyboard.png",
+    "subtitlesEn": "work/musical_shorts/ep10_rebecca/en.srt",
+    "meta": "work/musical_shorts/ep10_rebecca/meta.json",
+    "topic": "work/musical_shorts/ep10_rebecca/topic.json",
+    "buildScript": "work/musical_shorts/ep10_rebecca/build_notre_dame.py",
+    "uploadPrep": "work/musical_shorts/ep10_rebecca/_upload/"
+   },
+   "spec": {
+    "durationSec": 29.767,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264 High / yuv420p",
+    "audioCodec": "aac 48000Hz 2ch",
+    "narrationTempo": 1.2,
+    "meanVolumeDb": -16.9,
+    "maxVolumeDb": -3.1,
+    "bgmVsNarrationDb": -17.0,
+    "sizeBytes": 20133561,
+    "sha256_16": "b462933b58b5903a",
+    "faststart": true
+   },
+   "hashtags": [
+    "#뮤지컬레베카",
+    "#레베카",
+    "#Rebecca",
+    "#Manderley",
+    "#뮤지컬해설"
+   ],
+   "pinnedComment": "〈레베카〉에서 가장 좋아하는 순간은 어느 쪽인가요? ① '레베카'의 댄버스 부인 ② '어젯밤 꿈속 맨덜리'의 프롤로그 ③ '하루 또 하루'의 듀엣",
+   "mainNumberComment": "🎵 〈레베카〉 대표 넘버 '레베카' 공식 영상 듣기\nhttps://www.youtube.com/watch?v=x6BqXIPMslI",
+   "mainNumber": {
+    "number": "레베카 (Rebecca)",
+    "url": "https://www.youtube.com/watch?v=x6BqXIPMslI",
+    "channel": "EMK MUSICAL (@emkmusical — 제작사 EMK뮤지컬컴퍼니 공식 채널)",
+    "duration": "3:26"
+   },
+   "checks": {
+    "resolution": "1080x1920",
+    "fps": "30/1",
+    "videoCodec": "h264 High / yuv420p",
+    "audioCodec": "aac 48000Hz 2ch",
+    "durationSec": 29.767,
+    "durationInRange27to32": true,
+    "faststart": true,
+    "tempo": 1.2,
+    "bgmVsNarrationDb": -17.0,
+    "bgmPresenceMinus16to18": true,
+    "meanVolumeDb": -16.9,
+    "maxVolumeDb": -3.1,
+    "noClippingOver0dB": true,
+    "titleUnder35": true,
+    "hashtagsCount": 5,
+    "bannedWordsScan": {
+     "scope": "대본·화면자막·커버·제목·설명란·고정댓글·타임스탬프·영문자막·메타 카피 전수",
+     "hits": 0,
+     "passed": true
+    },
+    "noOneGajiPhrasing": true,
+    "coverNoOldPosterDates": true,
+    "fullPosterCover": true,
+    "uniqueRebeccaTone": true,
+    "posterNotReused": true,
+    "englishAboveKoreanOnScreen": true,
+    "koreanPerformanceToday": "공연 중 — 2026.11.24~2027.03.14 충무아트센터 대극장 (2026-12-27 충무아트센터·멜론티켓 확인). 현재 시즌 정보만 반영, 지난 시즌·이전 프로덕션 정보 없음",
+    "workFocusedNoPastTour": true,
+    "pastPerformanceScan": {
+     "hits": 0,
+     "passed": true,
+     "terms": [
+      "2013",
+      "2014",
+      "2016",
+      "2017",
+      "2019",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "블루스퀘어",
+      "삼성전자홀",
+      "내한",
+      "투어",
+      "종료",
+      "재연",
+      "초연",
+      "앙코르",
+      "누적",
+      "폐막"
+     ]
+    },
+    "mainNumberLink": "https://www.youtube.com/watch?v=x6BqXIPMslI"
+   },
+   "reviewHistory": [
+    {
+     "version": "v1",
+     "at": "2026-12-27 04:30",
+     "durationSec": 29.767,
+     "summary": "v1 — 원작(다프니 뒤 모리에 1938)·창작진(쿤체·르베이)·대표 넘버('레베카'·'어젯밤 꿈속 맨덜리')·에센셜 메시지 + 현재 시즌(2026.11.24~2027.03.14 충무아트센터 대극장) 정보만 반영. 지난 시즌·이전 프로덕션·투어 정보 없음. 2026-12-27 11:00 KST 공개 예약 업로드용.",
+     "outcome": "예약됨 — 2026-12-30 14:00 KST 공개",
+     "feedback": null
+    }
+   ],
+   "uploadAttempts": [
+    {
+     "at": "2026-12-27 04:31~04:55 KST",
+     "result": "blocked_browser_tunnel",
+     "detail": "net::ERR_TUNNEL_CONNECTION_FAILED — Studio 접속 불가"
+    },
+    {
+     "at": "2026-12-27 14:11 KST",
+     "result": "blocked_daily_upload_limit",
+     "detail": "터널 복구 확인 후 시도 — 업로드 대화상자에 「일일 업로드 한도 도달」 배너(인증하기 누르지 않고 닫음, 초안 없음). 같은 시각 무엇이든·なんでも 채널도 동일 배너."
+    },
+    {
+     "at": "2026-12-28 04:20~04:21 KST",
+     "result": "blocked_daily_upload_limit",
+     "detail": "12-28 일일 루틴 — studio.youtube.com 채널 UCani8hP5B_zaeZqzGtCmaFA(김뮤지컬) 로드 확인, Shorts 탭 14편(최신 「다르게 태어난 게 잘못은 아니야 | 뮤지컬 위키드」 12-27 게시, 조회 231), 레베카·모차르트! 없음(중복 없음), 예약됨 0편. EP.10 short.mp4 첨부 직후 세부정보 대화상자 하단에 「일일 업로드 한도 도달 — 일회성 인증을 통해 하루에 더 많은 동영상을 업로드하거나 24시간을 기다리세요. [인증하기]」 배너 — 인증하기 누르지 않고 닫음. 초안 미생성(목록 14개 그대로). 브리프 지침대로 즉시 중단(EP.11 시도 안 함·전화 인증 안 함). 스크린샷 deliverables/kimmusical_2026-12-28/screenshots/01_ep10_daily_limit_banner_2026-12-28-0421.png"
+    },
+    {
+     "at": "2026-12-30 06:36~07:54 KST",
+     "result": "scheduled",
+     "detail": "일괄 업로드 재시도(handoff 📤-남은-7편-일괄-업로드-재시도-12-30-06-36)에서 예약 업로드 완료 — 공개 예약 2026-12-30 14:00 KST, videoId cG45espgqqk, 영문 자막 en.srt 게시."
+    }
+   ],
+   "videoId": "cG45espgqqk",
+   "youtubeUrl": "https://youtube.com/shorts/cG45espgqqk",
+   "watchUrl": "https://www.youtube.com/watch?v=cG45espgqqk",
+   "channel": "김뮤지컬 @김뮤지컬7 (UCani8hP5B_zaeZqzGtCmaFA)",
+   "scheduledPublishAt": "2026-12-30T14:00:00+09:00",
+   "uploadNote": "2026-12-30 06:36 KST 일괄 업로드 재시도(handoff 📤-남은-7편-일괄-업로드-재시도-12-30-06-36)에서 @김뮤지컬7 Studio에 예약 업로드 — 공개 예약 2026-12-30 14:00 KST. https://youtube.com/shorts/cG45espgqqk · videoId cG45espgqqk. 제목 '없는 사람이 가장 크게 존재한다 | 뮤지컬 레베카', 설명 2,335자, 카테고리 엔터테인먼트, 아동용 아니요, 유료 프로모션 아니요, AI 사용(변형 콘텐츠) 예, Shorts 리믹스 허용 ON, 동영상 언어 한국어, 태그 10개. 영문 자막 en.srt(5큐) 게시됨(2026. 12. 30.). 예약(비공개) 상태라 질문 댓글·메인 넘버 링크 댓글은 공개(14:00) 후 등록 필요."
+  },
+  {
+   "ep": "EP.11",
+   "id": "mozart",
+   "title": "모차르트!",
+   "essentialMessage": "천재는 선물이 아니라 숙명이다",
+   "youtubeTitle": "천재는 선물이 아니라 숙명이다 | 뮤지컬 모차르트!",
+   "status": "done",
+   "approval": {
+    "state": "auto",
+    "label": "자동 예약 업로드 (12-24 자동화 전환 기준)",
+    "by": "system",
+    "quote": null,
+    "at": "2026-12-30"
+   },
+   "finalVersion": "v1 — 예약 공개 2026-12-30 21:00",
+   "uploaded": true,
+   "uploadState": "scheduled",
+   "deliverables": {
+    "video": "work/musical_shorts/ep11_mozart/short.mp4",
+    "coverCheck": "work/musical_shorts/ep11_mozart/cover_check.png",
+    "storyboard": "work/musical_shorts/ep11_mozart/preview_storyboard.png",
+    "subtitlesEn": "work/musical_shorts/ep11_mozart/en.srt",
+    "meta": "work/musical_shorts/ep11_mozart/meta.json",
+    "topic": "work/musical_shorts/ep11_mozart/topic.json",
+    "buildScript": "work/musical_shorts/ep11_mozart/build_notre_dame.py",
+    "uploadPrep": "work/musical_shorts/ep11_mozart/_upload/"
+   },
+   "spec": {
+    "durationSec": 30.433,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264 High / yuv420p",
+    "audioCodec": "aac 48000Hz 2ch",
+    "narrationTempo": 1.2,
+    "meanVolumeDb": -19.1,
+    "maxVolumeDb": -3.1,
+    "bgmVsNarrationDb": -17.0,
+    "sizeBytes": 24277927,
+    "sha256_16": "5959931bc0af7168",
+    "faststart": true
+   },
+   "hashtags": [
+    "#뮤지컬모차르트",
+    "#모차르트",
+    "#Mozart",
+    "#황금별",
+    "#뮤지컬해설"
+   ],
+   "pinnedComment": "〈모차르트!〉에서 가장 좋아하는 순간은 어느 쪽인가요? ① '황금별'의 날아오름 ② '내 운명 피하고 싶어'의 고뇌 ③ '나는 나는 음악'의 선언",
+   "mainNumberComment": "🎵 〈모차르트!〉 대표 넘버 '내 운명 피하고 싶어' 공식 영상 듣기\nhttps://www.youtube.com/watch?v=oyWq-C0pB2g",
+   "mainNumber": {
+    "number": "내 운명 피하고 싶어 (Wie wird man seinen Schatten los?)",
+    "url": "https://www.youtube.com/watch?v=oyWq-C0pB2g",
+    "channel": "EMK MUSICAL (@emkmusical — 제작사 EMK뮤지컬컴퍼니 공식 채널)",
+    "duration": "4:08"
+   },
+   "checks": {
+    "resolution": "1080x1920",
+    "fps": "30/1",
+    "videoCodec": "h264 High / yuv420p",
+    "audioCodec": "aac 48000Hz 2ch",
+    "durationSec": 30.433,
+    "durationInRange27to32": true,
+    "faststart": true,
+    "tempo": 1.2,
+    "bgmVsNarrationDb": -17.0,
+    "bgmPresenceMinus16to18": true,
+    "meanVolumeDb": -19.1,
+    "maxVolumeDb": -3.1,
+    "noClippingOver0dB": true,
+    "titleUnder35": true,
+    "hashtagsCount": 5,
+    "bannedWordsScan": {
+     "scope": "대본·화면자막·커버·제목·설명란·고정댓글·타임스탬프·영문자막·메타 카피 전수",
+     "hits": 0,
+     "passed": true
+    },
+    "noOneGajiPhrasing": true,
+    "coverNoOldPosterDates": true,
+    "fullPosterCover": true,
+    "uniqueMozartTone": true,
+    "posterNotReused": true,
+    "englishAboveKoreanOnScreen": true,
+    "koreanPerformanceToday": "없음 (2026-12-27 기준 — 국내 공연 중 아님, 지난 시즌·날짜·극장 정보 없이 작품 자체 집중)",
+    "workFocusedNoPastTour": true,
+    "pastPerformanceScan": {
+     "hits": 0,
+     "passed": true,
+     "terms": [
+      "내한",
+      "한국 초연",
+      "라이선스",
+      "투어",
+      "블루스퀘어",
+      "샤롯데",
+      "LG아트센터",
+      "세종문화",
+      "월터 커",
+      "개막",
+      "폐막",
+      "예매",
+      "티켓",
+      "공연 중",
+      "초연",
+      "재연",
+      "시즌",
+      "1998",
+      "2000",
+      "2007",
+      "팔레",
+      "Palais"
+     ]
+    },
+    "mainNumberLink": "https://www.youtube.com/watch?v=oyWq-C0pB2g"
+   },
+   "reviewHistory": [
+    {
+     "version": "v1",
+     "at": "2026-12-27 04:30",
+     "durationSec": 30.433,
+     "summary": "v1 — 지난 시즌·초연 연도·극장·캐스팅·티켓 정보 없이 작품 자체(신동과 아마데·창작진·대표 넘버 '황금별'·'내 운명 피하고 싶어'·에센셜 메시지)에만 집중. 2026-12-27 21:00 KST 공개 예약 업로드용.",
+     "outcome": "예약됨 — 2026-12-30 21:00 KST 공개",
+     "feedback": null
+    }
+   ],
+   "uploadAttempts": [
+    {
+     "at": "2026-12-27 04:31~04:55 KST",
+     "result": "blocked_browser_tunnel",
+     "detail": "net::ERR_TUNNEL_CONNECTION_FAILED — Studio 접속 불가"
+    },
+    {
+     "at": "2026-12-27 14:11 KST",
+     "result": "blocked_daily_upload_limit",
+     "detail": "터널 복구 확인 후 시도 — 업로드 대화상자에 「일일 업로드 한도 도달」 배너(인증하기 누르지 않고 닫음, 초안 없음). 같은 시각 무엇이든·なんでも 채널도 동일 배너."
+    },
+    {
+     "at": "2026-12-28 04:20~04:21 KST",
+     "result": "blocked_daily_upload_limit",
+     "detail": "12-28 일일 루틴 — studio.youtube.com 채널 UCani8hP5B_zaeZqzGtCmaFA(김뮤지컬) 로드 확인, Shorts 탭 14편(최신 「다르게 태어난 게 잘못은 아니야 | 뮤지컬 위키드」 12-27 게시, 조회 231), 레베카·모차르트! 없음(중복 없음), 예약됨 0편. EP.10 short.mp4 첨부 직후 세부정보 대화상자 하단에 「일일 업로드 한도 도달 — 일회성 인증을 통해 하루에 더 많은 동영상을 업로드하거나 24시간을 기다리세요. [인증하기]」 배너 — 인증하기 누르지 않고 닫음. 초안 미생성(목록 14개 그대로). 브리프 지침대로 즉시 중단(EP.11 시도 안 함·전화 인증 안 함). 스크린샷 deliverables/kimmusical_2026-12-28/screenshots/01_ep10_daily_limit_banner_2026-12-28-0421.png"
+    },
+    {
+     "at": "2026-12-30 06:36~07:54 KST",
+     "result": "scheduled",
+     "detail": "일괄 업로드 재시도(handoff 📤-남은-7편-일괄-업로드-재시도-12-30-06-36)에서 예약 업로드 완료 — 공개 예약 2026-12-30 21:00 KST, videoId 9KPX5_MolBc, 영문 자막 en.srt 게시."
+    }
+   ],
+   "videoId": "9KPX5_MolBc",
+   "youtubeUrl": "https://youtube.com/shorts/9KPX5_MolBc",
+   "watchUrl": "https://www.youtube.com/watch?v=9KPX5_MolBc",
+   "channel": "김뮤지컬 @김뮤지컬7 (UCani8hP5B_zaeZqzGtCmaFA)",
+   "scheduledPublishAt": "2026-12-30T21:00:00+09:00",
+   "uploadNote": "2026-12-30 06:36 KST 일괄 업로드 재시도(handoff 📤-남은-7편-일괄-업로드-재시도-12-30-06-36)에서 @김뮤지컬7 Studio에 예약 업로드 — 공개 예약 2026-12-30 21:00 KST. https://youtube.com/shorts/9KPX5_MolBc · videoId 9KPX5_MolBc. 제목 '천재는 선물이 아니라 숙명이다 | 뮤지컬 모차르트!', 설명 2,126자, 카테고리 엔터테인먼트, 아동용 아니요, 유료 프로모션 아니요, AI 사용(변형 콘텐츠) 예, Shorts 리믹스 허용 ON, 동영상 언어 한국어, 태그 10개. 영문 자막 en.srt(5큐) 게시됨(2026. 12. 30.). 예약(비공개) 상태라 질문 댓글·메인 넘버 링크 댓글은 공개(21:00) 후 등록 필요."
+  },
+  {
+   "ep": "EP.12",
+   "id": "frozen",
+   "title": "겨울왕국",
+   "essentialMessage": "두려움을 녹이는 건 사랑이다",
+   "youtubeTitle": "두려움을 녹이는 건 사랑이다 | 뮤지컬 겨울왕국",
+   "status": "done",
+   "approval": {
+    "state": "auto",
+    "label": "자동 예약 업로드 (12-24 자동화 전환 기준)",
+    "by": "system",
+    "quote": null,
+    "at": "2026-12-31"
+   },
+   "finalVersion": "v1 — 예약 공개 2026-12-31 11:00",
+   "uploaded": true,
+   "uploadState": "scheduled",
+   "videoId": "CVclZ3rP3n0",
+   "youtubeUrl": "https://youtube.com/shorts/CVclZ3rP3n0",
+   "watchUrl": "https://www.youtube.com/watch?v=CVclZ3rP3n0",
+   "channel": "김뮤지컬 @김뮤지컬7 (UCani8hP5B_zaeZqzGtCmaFA)",
+   "scheduledPublishAt": "2026-12-31T11:00:00+09:00",
+   "uploadNote": "2026-12-31 04:44 KST @김뮤지컬7 Studio에 예약 업로드 — 공개 예약 2026-12-31 11:00 KST(GMT+0900). https://youtube.com/shorts/CVclZ3rP3n0 · videoId CVclZ3rP3n0. 제목 '두려움을 녹이는 건 사랑이다 | 뮤지컬 겨울왕국'(26자), 설명 2,259자, 카테고리 엔터테인먼트, 아동용 아니요, 유료 프로모션 아니요, AI 사용(변형 콘텐츠) 예, Shorts 리믹스 허용 ON, 동영상 언어 한국어, 태그 10개. 영문 자막 en.srt(5큐) 게시 완료. 예약(비공개) 상태라 질문 댓글·메인 넘버 링크 댓글은 공개(11:00) 후 등록 필요 — scheduled-actions/🎭-김뮤지컬-공개후-댓글-등록-12-31.",
+   "deliverables": {
+    "video": "work/musical_shorts/ep12_frozen/short.mp4",
+    "coverCheck": "work/musical_shorts/ep12_frozen/cover_check.png",
+    "storyboard": "work/musical_shorts/ep12_frozen/preview_storyboard.png",
+    "subtitlesEn": "work/musical_shorts/ep12_frozen/en.srt",
+    "meta": "work/musical_shorts/ep12_frozen/meta.json",
+    "topic": "work/musical_shorts/ep12_frozen/topic.json",
+    "buildScript": "work/musical_shorts/ep12_frozen/build_frozen.py",
+    "uploadPrep": "work/musical_shorts/ep12_frozen/_upload/"
+   },
+   "spec": {
+    "durationSec": 31.5,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264 High / yuv420p",
+    "audioCodec": "aac 48000Hz 2ch",
+    "narrationTempo": 1.2,
+    "meanVolumeDb": -18.2,
+    "maxVolumeDb": -3.0,
+    "bgmVsNarrationDb": -16.6,
+    "sizeBytes": 23372455,
+    "sha256_16": "024d18c7c475a600",
+    "faststart": true
+   },
+   "hashtags": [
+    "#뮤지컬겨울왕국",
+    "#겨울왕국",
+    "#Frozen",
+    "#LetItGo",
+    "#뮤지컬해설"
+   ],
+   "pinnedComment": "〈겨울왕국〉에서 가장 좋아하는 순간은 어느 쪽인가요? ① 'Let It Go'의 얼음 궁전 ② 'For the First Time in Forever'의 자매 듀엣 ③ 'Love Is an Open Door'의 경쾌한 문",
+   "mainNumberComment": "🎵 〈겨울왕국〉 대표 넘버 'Let It Go' 공식 영상 듣기\nhttps://www.youtube.com/watch?v=Tj8u8KBA5R0",
+   "mainNumber": {
+    "number": "Let It Go",
+    "url": "https://www.youtube.com/watch?v=Tj8u8KBA5R0",
+    "channel": "Music of the Night - Korea (@musicofthenightkr — 뮤지컬 겨울왕국 한국 공연 공식 채널)"
+   },
+   "checks": {
+    "resolution": "1080x1920",
+    "fps": "30/1",
+    "videoCodec": "h264 High / yuv420p",
+    "audioCodec": "aac 48000Hz 2ch",
+    "durationSec": 31.5,
+    "durationInRange27to32": true,
+    "faststart": true,
+    "tempo": 1.2,
+    "bgmVsNarrationDb": -16.6,
+    "bgmPresenceMinus16to18": true,
+    "meanVolumeDb": -18.2,
+    "maxVolumeDb": -3.0,
+    "noClippingOver0dB": true,
+    "titleUnder35": true,
+    "hashtagsCount": 5,
+    "bannedWordsScan": {
+     "scope": "대본·화면자막·커버·제목·설명란·고정댓글·타임스탬프·영문자막·메타 카피 전수",
+     "hits": 0,
+     "passed": true
+    },
+    "noOneGajiPhrasing": true,
+    "coverNoOldPosterDates": true,
+    "fullPosterCover": true,
+    "uniqueFrozenTone": true,
+    "posterNotReused": true,
+    "englishAboveKoreanOnScreen": true,
+    "workFocusedNoPastTour": true,
+    "koreanPerformanceToday": "공연 중 — 2026.08.13~2027.03.01 샤롯데씨어터 (2026-12-31 공식 홈페이지·인터파크·KOPIS). 현재 시즌 정보만 반영",
+    "mainNumberLink": "https://www.youtube.com/watch?v=Tj8u8KBA5R0",
+    "englishSrt": true
+   },
+   "reviewHistory": [
+    {
+     "version": "v1",
+     "at": "2026-12-31 04:2x",
+     "durationSec": 31.5,
+     "summary": "〈겨울왕국〉 고유 전체 포스터 톤(미드나잇 아크틱 네이비·오로라 민트·빙하 블루·프로스트 화이트) · 에센셜 메시지 '두려움을 녹이는 건 사랑이다' · 안데르센 1844 → 디즈니 애니메이션 → 뮤지컬 → 앤더슨-로페즈 부부 → 'Let It Go' → 'For the First Time in Forever' 자매 듀엣 → 에센셜 메시지 루프. 내레이션 1.2배속, BGM=오케스트럴 뮤지컬 인스트루멘탈, 현재 시즌(2026.08.13~2027.03.01 샤롯데씨어터) 정보만 반영",
+     "outcome": "예약됨 — 2026-12-31 11:00 공개",
+     "feedback": null
+    }
+   ],
+   "uploadAttempts": [
+    {
+     "at": "2026-12-31 04:4x KST",
+     "result": "scheduled",
+     "detail": "2026-12-31 04:44 KST @김뮤지컬7 Studio에 예약 업로드 — 공개 예약 2026-12-31 11:00 KST(GMT+0900). https://youtube.com/shorts/CVclZ3rP3n0 · videoId CVclZ3rP3n0. 제목 '두려움을 녹이는 건 사랑이다 | 뮤지컬 겨울왕국'(26자), 설명 2,259자, 카테고리 엔터테인먼트, 아동용 아니요, 유료 프로모션 아니요, AI 사용(변형 콘텐츠) 예, Shorts 리믹스 허용 ON, 동영상 언어 한국어, 태그 10개. 영문 자막 en.srt(5큐) 게시 완료. 예약(비공개) 상태라 질문 댓글·메인 넘버 링크 댓글은 공개(11:00) 후 등록 필요 — scheduled-actions/🎭-김뮤지컬-공개후-댓글-등록-12-31."
+    }
+   ]
+  },
+  {
+   "ep": "EP.13",
+   "id": "six",
+   "title": "식스 더 뮤지컬",
+   "essentialMessage": "역사는 왕이 아니라 여섯 목소리로 쓴다",
+   "youtubeTitle": "역사는 왕이 아니라 여섯 목소리로 쓴다 | 뮤지컬 식스",
+   "status": "done",
+   "approval": {
+    "state": "auto",
+    "label": "자동 예약 업로드 (12-24 자동화 전환 기준)",
+    "by": "system",
+    "quote": null,
+    "at": "2026-12-31"
+   },
+   "finalVersion": "v1 — 예약 공개 2026-12-31 21:00",
+   "uploaded": true,
+   "uploadState": "scheduled",
+   "videoId": "yHGLbXaIz18",
+   "youtubeUrl": "https://youtube.com/shorts/yHGLbXaIz18",
+   "watchUrl": "https://www.youtube.com/watch?v=yHGLbXaIz18",
+   "channel": "김뮤지컬 @김뮤지컬7 (UCani8hP5B_zaeZqzGtCmaFA)",
+   "scheduledPublishAt": "2026-12-31T21:00:00+09:00",
+   "uploadNote": "2026-12-31 04:52 KST @김뮤지컬7 Studio에 예약 업로드 — 공개 예약 2026-12-31 21:00 KST(GMT+0900). https://youtube.com/shorts/yHGLbXaIz18 · videoId yHGLbXaIz18. 제목 '역사는 왕이 아니라 여섯 목소리로 쓴다 | 뮤지컬 식스'(30자), 설명 2,013자, 카테고리 엔터테인먼트, 아동용 아니요, 유료 프로모션 아니요, AI 사용(변형 콘텐츠) 예, Shorts 리믹스 허용 ON, 동영상 언어 한국어, 태그 10개. 원본 26.7MB가 업로드 크기 제한을 넘어 같은 1080×1920·30fps·H.264/AAC 설정으로 14.77MB(short_upload.mp4)로 재인코딩해 업로드(길이 30.767초 동일). 영문 자막 en.srt(5큐) 게시 완료. 예약(비공개) 상태라 질문 댓글·메인 넘버 링크 댓글은 공개(21:00) 후 등록 필요 — scheduled-actions/🎭-김뮤지컬-공개후-댓글-등록-12-31.",
+   "deliverables": {
+    "video": "work/musical_shorts/ep13_six/short.mp4",
+    "coverCheck": "work/musical_shorts/ep13_six/cover_check.png",
+    "storyboard": "work/musical_shorts/ep13_six/preview_storyboard.png",
+    "subtitlesEn": "work/musical_shorts/ep13_six/en.srt",
+    "meta": "work/musical_shorts/ep13_six/meta.json",
+    "topic": "work/musical_shorts/ep13_six/topic.json",
+    "buildScript": "work/musical_shorts/ep13_six/build_six.py",
+    "uploadPrep": "work/musical_shorts/ep13_six/_upload/"
+   },
+   "spec": {
+    "durationSec": 30.767,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264 High / yuv420p",
+    "audioCodec": "aac 48000Hz 2ch",
+    "narrationTempo": 1.2,
+    "meanVolumeDb": -17.8,
+    "maxVolumeDb": -3.1,
+    "bgmVsNarrationDb": -17.1,
+    "sizeBytes": 26748856,
+    "uploadSizeBytes": 14770337,
+    "sha256_16": "45aee723878d2b74",
+    "faststart": true
+   },
+   "hashtags": [
+    "#뮤지컬식스",
+    "#식스더뮤지컬",
+    "#SIXtheMusical",
+    "#ExWives",
+    "#뮤지컬해설"
+   ],
+   "pinnedComment": "〈식스 더 뮤지컬〉에서 가장 좋아하는 순간은 어느 쪽인가요? ① 'Ex-Wives'의 화려한 오프닝 ② 'Heart of Stone'의 발라드 ③ 'Six'의 피날레",
+   "mainNumberComment": "🎵 〈식스 더 뮤지컬〉 대표 넘버 'Ex-Wives' 공식 영상 듣기\nhttps://www.youtube.com/watch?v=dmgILWqFsBA",
+   "mainNumber": {
+    "number": "Ex-Wives (한국어 버전)",
+    "url": "https://www.youtube.com/watch?v=dmgILWqFsBA",
+    "channel": "SIX (@sixglobal — 뮤지컬 〈식스 더 뮤지컬〉 공식 채널)",
+    "duration": "3:41"
+   },
+   "checks": {
+    "resolution": "1080x1920",
+    "fps": "30/1",
+    "videoCodec": "h264 High / yuv420p",
+    "audioCodec": "aac 48000Hz 2ch",
+    "durationSec": 30.767,
+    "durationInRange27to32": true,
+    "faststart": true,
+    "tempo": 1.2,
+    "bgmVsNarrationDb": -17.1,
+    "bgmPresenceMinus16to18": true,
+    "meanVolumeDb": -17.8,
+    "maxVolumeDb": -3.1,
+    "noClippingOver0dB": true,
+    "titleUnder35": true,
+    "hashtagsCount": 5,
+    "bannedWordsScan": {
+     "scope": "대본·화면자막·커버·제목·설명란·고정댓글·타임스탬프·영문자막·메타 카피 전수",
+     "hits": 0,
+     "passed": true
+    },
+    "noOneGajiPhrasing": true,
+    "coverNoOldPosterDates": true,
+    "fullPosterCover": true,
+    "uniqueSixTone": true,
+    "posterNotReused": true,
+    "englishAboveKoreanOnScreen": true,
+    "workFocusedNoPastTour": true,
+    "koreanPerformanceToday": "공연 중 — 2026.12.15~2027.03.01 홍익대 대학로 아트센터 대극장 (2026-12-31 홍익대 아트센터·KOPIS). 현재 시즌 정보만 반영",
+    "mainNumberLink": "https://www.youtube.com/watch?v=dmgILWqFsBA",
+    "englishSrt": true,
+    "uploadReencode": "26,748,856 B → 14,770,337 B (same 1080x1920/30fps/H.264 High/AAC, duration 30.767s unchanged)"
+   },
+   "reviewHistory": [
+    {
+     "version": "v1",
+     "at": "2026-12-31 04:2x",
+     "durationSec": 30.767,
+     "summary": "〈식스 더 뮤지컬〉 고유 전체 포스터 톤(미드나잇 바이올렛·팝 마젠타·크라운 골드·스포트라이트 화이트) · 에센셜 메시지 '역사는 왕이 아니라 여섯 목소리로 쓴다' · 에든버러 프린지 → 여섯 왕비 → 'Ex-Wives' → 레이디스 인 웨이팅 라이브 밴드 → 에센셜 메시지 루프. 내레이션 1.2배속, BGM=팝 콘서트 인스트루멘탈, 현재 시즌(2026.12.15~2027.03.01 홍익대 대학로 아트센터) 정보만 반영",
+     "outcome": "예약됨 — 2026-12-31 21:00 공개",
+     "feedback": null
+    }
+   ],
+   "uploadAttempts": [
+    {
+     "at": "2026-12-31 04:4x KST",
+     "result": "scheduled",
+     "detail": "2026-12-31 04:52 KST @김뮤지컬7 Studio에 예약 업로드 — 공개 예약 2026-12-31 21:00 KST(GMT+0900). https://youtube.com/shorts/yHGLbXaIz18 · videoId yHGLbXaIz18. 제목 '역사는 왕이 아니라 여섯 목소리로 쓴다 | 뮤지컬 식스'(30자), 설명 2,013자, 카테고리 엔터테인먼트, 아동용 아니요, 유료 프로모션 아니요, AI 사용(변형 콘텐츠) 예, Shorts 리믹스 허용 ON, 동영상 언어 한국어, 태그 10개. 원본 26.7MB가 업로드 크기 제한을 넘어 같은 1080×1920·30fps·H.264/AAC 설정으로 14.77MB(short_upload.mp4)로 재인코딩해 업로드(길이 30.767초 동일). 영문 자막 en.srt(5큐) 게시 완료. 예약(비공개) 상태라 질문 댓글·메인 넘버 링크 댓글은 공개(21:00) 후 등록 필요 — scheduled-actions/🎭-김뮤지컬-공개후-댓글-등록-12-31."
+    }
+   ]
+  }
+ ]
 }
