@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2027-01-01T04:55:00+09:00",
+ "updatedAt": "2027-01-02T04:59:00+09:00",
  "channel": {
   "id": "kim-musical",
   "name": "김뮤지컬",
@@ -1031,6 +1031,135 @@
      "note": "2027-01-01 기준 프랑켄슈타인 현재 공연 중 아님 (2027.06~09 예고)"
     }
    ]
+  },
+  {
+   "id": "dear-evan-hansen",
+   "ep": "EP.16",
+   "source": "series",
+   "sourceLabel": "EP.16 제작 완료 · 2027-01-02 예약 업로드",
+   "category": "현대 · 팝 포크",
+   "title": "디어 에반 핸슨",
+   "originalTitle": "Dear Evan Hansen",
+   "composer": "벤제이 파섹 · 저스틴 폴 (음악·가사) · 스티븐 레벤슨 (극본)",
+   "posterAccent": "#2C60A8",
+   "posterPalette": [
+    "#081224",
+    "#123262",
+    "#2C60A8",
+    "#7EB0E8",
+    "#FFE7AA",
+    "#F7F6F0"
+   ],
+   "posterTone": "미드나잇 코발트 블루 + 윈도 라이트 + 캐스트 화이트 + 아이스 블루",
+   "firstFrameIdea": "한밤의 코발트 복도, 창가에 선 깁스 한 팔 소년의 뒷모습과 빛 속에 떠오르는 편지 — '어둠 속에서 손 흔들어도 / 당신은 발견된다' + 중앙 'DEAR EVAN / HANSEN'",
+   "hook": "어둠 속에서 손 흔들어도, 당신은 발견된다",
+   "summary": "벤제이 파섹·저스틴 폴이 음악과 가사를 쓰고 스티븐 레벤슨이 극본을 맡은 뮤지컬. 사회 불안을 안은 열일곱 살 에반 핸슨이 자기에게 쓰는 편지에서 출발해 'Waving Through a Window'·'You Will Be Found'·'So Big/So Small'로 외로움과 연결을 노래합니다. 2017년 토니상 작품상·극본상·음악상 등 6관왕.",
+   "whyNow": "2027-01-02 기준 국내 공연 중 아님 (2026.08.01~11.01 충무아트센터 공연 종료). 지난 공연·날짜·극장 정보 없이 작품 자체에 집중.",
+   "signatureNumbers": [
+    "Waving Through a Window",
+    "You Will Be Found",
+    "So Big/So Small"
+   ],
+   "performance": {
+    "status": "명작 아카이브 · 작품 집중",
+    "statusTone": "idle",
+    "period": "국내 공연 중 아님 (2027-01-02 기준)",
+    "venue": "—",
+    "cast": "—",
+    "note": "벤제이 파섹·저스틴 폴 음악·가사 · 스티븐 레벤슨 극본 · 2017 토니상 6관왕(작품상·극본상·음악상·남우주연상 등)"
+   },
+   "sources": [
+    {
+     "name": "Wikipedia — Dear Evan Hansen",
+     "url": "https://en.wikipedia.org/wiki/Dear_Evan_Hansen",
+     "note": "Benj Pasek & Justin Paul 음악·가사, Steven Levenson 극본, 2015 워싱턴 아레나 스테이지 → 2016 브로드웨이 뮤직박스 극장, 2017 토니상 9개 후보·6관왕(작품상 포함), 2018 그래미 최우수 뮤지컬 앨범, 줄거리·등장인물·넘버"
+    },
+    {
+     "name": "Dear Evan Hansen 공식 YouTube — \"Waving Through a Window\" (Original Broadway Cast Recording)",
+     "url": "https://www.youtube.com/watch?v=kfnMvo87fQU",
+     "note": "공식 채널(@DearEvanHansenMusical) · 게시 2017-02-03 · 3:56"
+    },
+    {
+     "name": "에스앤코 S&Co 공식 YouTube — [디어에반핸슨] Waving Through a Window #박강현",
+     "url": "https://www.youtube.com/watch?v=go3MQCP6UdU",
+     "note": "한국 제작사 공식 채널(@sncokorea) · 게시 2024-02-21 · 4:15 · 메인 넘버 링크 (2027-01-02 oembed 확인)"
+    },
+    {
+     "name": "문화체육관광부 공연정보 — [서울] 디어 에반 핸슨",
+     "url": "https://www.mcst.go.kr/site/s_culture/culture/cultureView.jsp?pSeq=72971",
+     "note": "2026.08.01~2026.11.01 충무아트센터 (종료) — 2027-01-02 기준 국내 공연 중 아님"
+    },
+    {
+     "name": "musicalsofkorea.com — 현재 공연 중인 한국 뮤지컬 일정표 (2027-01-02 확인)",
+     "url": "https://www.musicalsofkorea.com/ko/k-musical-timetable-current",
+     "note": "2027-01-02 기준 현재 공연 라인업에 〈디어 에반 핸슨〉 없음 확인"
+    }
+   ]
+  },
+  {
+   "id": "billy-elliot",
+   "ep": "EP.17",
+   "source": "series",
+   "sourceLabel": "EP.17 제작 완료 · 2027-01-02 예약 업로드",
+   "category": "성장 · 브리티시 뮤지컬",
+   "title": "빌리 엘리어트",
+   "originalTitle": "Billy Elliot the Musical",
+   "composer": "엘튼 존 (음악) · 리 홀 (극본·가사) · 스티븐 달드리 (연출) · 2000년 영화 원작",
+   "posterAccent": "#ECB058",
+   "posterPalette": [
+    "#0A0A0C",
+    "#18181C",
+    "#3C3A38",
+    "#ECB058",
+    "#FAD684",
+    "#F8F4EC",
+    "#B03426"
+   ],
+   "posterTone": "숯검정 탄광 + 핏램프 호박 + 발레 화이트 + 유니온 레드 한 점",
+   "firstFrameIdea": "1984년 영국 탄광촌 거리, 갱도 굴뚝과 붉은 깃발의 광부들, 호박빛 스포트라이트 속 발레 자세로 도약하는 소년 — '전기가 통하는 그 순간, / 운명이 바뀐다' + 중앙 'BILLY ELLIOT'",
+   "hook": "전기가 통하는 그 순간, 운명이 바뀐다",
+   "summary": "엘튼 존 음악, 리 홀 극본·가사, 스티븐 달드리 연출. 1984~85년 영국 더럼 탄광촌에서 열한 살 빌리 엘리어트가 복싱장에서 발레를 만나 재능을 발견하는 이야기. 'Solidarity'·'Electricity'·'The Letter'·'Swan Lake'가 꿈과 가족을 노래합니다. 2009년 토니상 작품상 등 10관왕.",
+   "whyNow": "2027-01-02 기준 국내 공연 중 아님 (2026.04.12~07.26 블루스퀘어 공연 종료). 지난 공연·날짜·극장 정보 없이 작품 자체에 집중.",
+   "signatureNumbers": [
+    "Electricity",
+    "Solidarity",
+    "Swan Lake"
+   ],
+   "performance": {
+    "status": "명작 아카이브 · 작품 집중",
+    "statusTone": "idle",
+    "period": "국내 공연 중 아님 (2027-01-02 기준)",
+    "venue": "—",
+    "cast": "—",
+    "note": "엘튼 존 음악 · 리 홀 극본·가사 · 스티븐 달드리 연출 · 2009 토니상 10관왕(작품상·극본상·음악상 등) · 2006 로렌스 올리비에상 4관왕"
+   },
+   "sources": [
+    {
+     "name": "Wikipedia — Billy Elliot the Musical",
+     "url": "https://en.wikipedia.org/wiki/Billy_Elliot_the_Musical",
+     "note": "Elton John 음악, Lee Hall 극본·가사, Stephen Daldry 연출, 2000 영화 원작, 2005 웨스트엔드 빅토리아 팰리스 → 2008 브로드웨이 임페리얼 극장, 2009 토니상 10관왕, 2006 올리비에상 4관왕, 줄거리·등장인물·넘버"
+    },
+    {
+     "name": "Wikipedia — Billy Elliot (2000 film)",
+     "url": "https://en.wikipedia.org/wiki/Billy_Elliot",
+     "note": "리 홀 각본·스티븐 달드리 연출 2000년 영화 — 뮤지컬의 원작"
+    },
+    {
+     "name": "SEENSEE COMPANY 공식 YouTube — 뮤지컬 [빌리 엘리어트] 스페셜 뮤직비디오 'Electricity'",
+     "url": "https://www.youtube.com/watch?v=P8v7S1RgwSY",
+     "note": "한국 제작사 공식 채널(@SEENSEECOMPANY) · 게시 2021-07-20 · 4:00 · 메인 넘버 링크 (2027-01-02 oembed 확인)"
+    },
+    {
+     "name": "블루스퀘어 — 뮤지컬 〈빌리 엘리어트〉 공연 정보",
+     "url": "https://www.bluesquare.kr/pages/whatson/view.php?id=798",
+     "note": "2026.04.12~2026.07.26 블루스퀘어 우리은행홀 (종료) — 2027-01-02 기준 국내 공연 중 아님"
+    },
+    {
+     "name": "musicalsofkorea.com — 현재 공연 중인 한국 뮤지컬 일정표 (2027-01-02 확인)",
+     "url": "https://www.musicalsofkorea.com/ko/k-musical-timetable-current",
+     "note": "2027-01-02 기준 현재 공연 라인업에 〈빌리 엘리어트〉 없음 확인"
+    }
+   ]
   }
  ],
  "customMusicals": [],
@@ -1048,7 +1177,9 @@
   "frozen": "done",
   "six": "done",
   "elisabeth": "done",
-  "frankenstein": "done"
+  "frankenstein": "done",
+  "dear-evan-hansen": "done",
+  "billy-elliot": "done"
  },
  "selectedMusical": null,
  "episodes": [
@@ -2845,6 +2976,292 @@
      "at": "2027-01-01 04:44 KST",
      "result": "scheduled",
      "detail": "2027-01-01 04:44 KST @김뮤지컬7 Studio에 예약 업로드 — 공개 예약 2027-01-01 21:00 KST(GMT+0900). https://youtube.com/shorts/-T411nJFb-M · videoId -T411nJFb-M. 제목 '신이 되려 한 자, 아버지가 되지 못했다 | 뮤지컬 프랑켄슈타인'(35자), 설명 1,974자, 카테고리 엔터테인먼트, 아동용 아니요, 유료 프로모션 아니요, AI 사용(변형 콘텐츠) 예, Shorts 리믹스 허용 ON, 동영상 언어 한국어, 태그 10개. 영문 자막 en.srt(5큐) 게시 완료(2027. 1. 1.). 예약(비공개) 상태라 질문 댓글·메인 넘버 링크 댓글은 공개(21:00) 후 등록 필요 — scheduled-actions/🎭-김뮤지컬-공개후-댓글-등록-01-01."
+    }
+   ]
+  },
+  {
+   "ep": "EP.16",
+   "id": "dear-evan-hansen",
+   "title": "디어 에반 핸슨",
+   "essentialMessage": "어둠 속에서 손 흔들어도, 당신은 발견된다",
+   "youtubeTitle": "당신은 발견된다 | 뮤지컬 디어 에반 핸슨",
+   "status": "done",
+   "approval": {
+    "state": "auto",
+    "label": "자동 예약 업로드 (12-24 자동화 전환 기준)",
+    "by": "system",
+    "quote": null,
+    "at": "2027-01-02"
+   },
+   "finalVersion": "v1 — 예약 공개 2027-01-02 11:00",
+   "uploaded": true,
+   "uploadState": "scheduled",
+   "videoId": "EddYv-haazQ",
+   "youtubeUrl": "https://youtube.com/shorts/EddYv-haazQ",
+   "watchUrl": "https://www.youtube.com/watch?v=EddYv-haazQ",
+   "channel": "김뮤지컬 @김뮤지컬7 (UCani8hP5B_zaeZqzGtCmaFA)",
+   "scheduledPublishAt": "2027-01-02T11:00:00+09:00",
+   "uploadNote": "2027-01-02 04:43 KST(@김뮤지컬7 Studio) 예약 업로드 — 공개 예약 2027-01-02 11:00 KST(GMT+0900). https://youtube.com/shorts/EddYv-haazQ · videoId EddYv-haazQ. 제목 '당신은 발견된다 | 뮤지컬 디어 에반 핸슨'(23자), 설명 1,943자(Studio 입력 1,944자), 카테고리 엔터테인먼트, 아동용 아니요, 유료 프로모션 아니요, AI 사용(변형 콘텐츠) 예, Shorts 리믹스 허용 ON, 동영상 언어 한국어, 태그 10개. 영문 자막 en.srt(5큐) 게시 완료(2027. 1. 2.). 예약(비공개) 상태라 질문 댓글·메인 넘버 링크 댓글은 공개(11:00) 후 등록 필요 — deliverables/kimmusical_2027-01-02/comments_after_publish.json.",
+   "deliverables": {
+    "video": "work/musical_shorts/ep16_dear_evan_hansen/short.mp4",
+    "coverCheck": "work/musical_shorts/ep16_dear_evan_hansen/cover_check.png",
+    "storyboard": "work/musical_shorts/ep16_dear_evan_hansen/preview_storyboard.png",
+    "subtitlesEn": "work/musical_shorts/ep16_dear_evan_hansen/en.srt",
+    "meta": "work/musical_shorts/ep16_dear_evan_hansen/meta.json",
+    "topic": "work/musical_shorts/ep16_dear_evan_hansen/topic.json",
+    "buildScript": "work/musical_shorts/ep16_dear_evan_hansen/build_dear_evan_hansen.py",
+    "uploadPrep": "work/musical_shorts/ep16_dear_evan_hansen/_upload/"
+   },
+   "spec": {
+    "durationSec": 31.433,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264 High / yuv420p",
+    "audioCodec": "aac 48000Hz 2ch",
+    "faststart": true,
+    "narrationTempo": 1.2,
+    "meanVolumeDb": -18.5,
+    "maxVolumeDb": -3.1,
+    "bgmVsNarrationDb": -16.3,
+    "sizeBytes": 19674134,
+    "sha256_16": "82de0ade0955ab39"
+   },
+   "hashtags": [
+    "#뮤지컬디어에반핸슨",
+    "#디어에반핸슨",
+    "#DearEvanHansen",
+    "#YouWillBeFound",
+    "#뮤지컬해설"
+   ],
+   "pinnedComment": "〈디어 에반 핸슨〉에서 가장 마음에 닿는 순간은 어느 쪽인가요? ① 'Waving Through a Window'의 손짓 ② 'You Will Be Found'의 함성 ③ 'So Big/So Small'의 엄마 노래",
+   "mainNumberComment": "🎵 〈디어 에반 핸슨〉 대표 넘버 'Waving Through a Window' 공식 영상 듣기\nhttps://www.youtube.com/watch?v=go3MQCP6UdU",
+   "mainNumber": {
+    "number": "Waving Through a Window",
+    "url": "https://www.youtube.com/watch?v=go3MQCP6UdU",
+    "channel": "에스앤코 S&Co (@sncokorea — 뮤지컬 〈디어 에반 핸슨〉 한국 제작사 공식 채널)",
+    "duration": "4:15"
+   },
+   "checks": {
+    "resolution": "1080x1920",
+    "fps": "30/1",
+    "videoCodec": "h264 High / yuv420p",
+    "audioCodec": "aac 48000Hz 2ch",
+    "durationSec": 31.433,
+    "durationInRange27to32": true,
+    "faststart": true,
+    "tempo": 1.2,
+    "bgmVsNarrationDb": -16.3,
+    "bgmPresenceMinus16to18": true,
+    "meanVolumeDb": -18.5,
+    "maxVolumeDb": -3.1,
+    "noClippingOver0dB": true,
+    "titleUnder35": true,
+    "hashtagsCount": 5,
+    "bannedWordsScan": {
+     "scope": "대본·화면자막·커버·제목·설명란·고정댓글·타임스탬프·영문자막·메타 카피 전수",
+     "hits": 0,
+     "passed": true
+    },
+    "noOneGajiPhrasing": true,
+    "coverNoOldPosterDates": true,
+    "fullPosterCover": true,
+    "uniqueDearEvanHansenTone": true,
+    "posterNotReused": true,
+    "englishAboveKoreanOnScreen": true,
+    "koreanPerformanceToday": "없음 (2027-01-02 musicalsofkorea 기준 — 2026.11.01 충무아트센터 공연 종료, 국내 공연 중 아님). 지난 공연 정보 없이 작품 자체 집중",
+    "workFocusedNoPastTour": true,
+    "pastPerformanceScan": {
+     "hits": 0,
+     "passed": true,
+     "terms": [
+      "내한",
+      "한국 초연",
+      "라이선스",
+      "투어",
+      "블루스퀘어",
+      "샤롯데",
+      "LG아트센터",
+      "세종문화",
+      "월터 커",
+      "개막",
+      "폐막",
+      "예매",
+      "티켓",
+      "초연",
+      "재연",
+      "1998",
+      "2000",
+      "2007",
+      "2018",
+      "2019",
+      "2020",
+      "2023",
+      "2024",
+      "2025"
+     ]
+    },
+    "mainNumberLink": "https://www.youtube.com/watch?v=go3MQCP6UdU",
+    "englishSrt": true
+   },
+   "reviewHistory": [
+    {
+     "version": "v1",
+     "at": "2027-01-02 04:44",
+     "durationSec": 31.433,
+     "summary": "v1 — 창작진(파섹 & 폴·스티븐 레벤슨)·2017 토니상 6관왕·에반 핸슨·대표 넘버('Waving Through a Window'·'You Will Be Found'·'So Big/So Small')·에센셜 메시지에 집중. 2027-01-02 기준 국내 공연 중 아님 — 지난 공연 날짜·극장·캐스팅 정보 없음. 2027-01-02 11:00 KST 공개 예약 업로드용.",
+     "outcome": "예약됨 — 2027-01-02 11:00 공개",
+     "feedback": null
+    }
+   ],
+   "uploadAttempts": [
+    {
+     "at": "2027-01-02 04:44 KST",
+     "result": "scheduled",
+     "detail": "2027-01-02 04:43 KST(@김뮤지컬7 Studio) 예약 업로드 — 공개 예약 2027-01-02 11:00 KST(GMT+0900). https://youtube.com/shorts/EddYv-haazQ · videoId EddYv-haazQ. 제목 '당신은 발견된다 | 뮤지컬 디어 에반 핸슨'(23자), 설명 1,943자(Studio 입력 1,944자), 카테고리 엔터테인먼트, 아동용 아니요, 유료 프로모션 아니요, AI 사용(변형 콘텐츠) 예, Shorts 리믹스 허용 ON, 동영상 언어 한국어, 태그 10개. 영문 자막 en.srt(5큐) 게시 완료(2027. 1. 2.). 예약(비공개) 상태라 질문 댓글·메인 넘버 링크 댓글은 공개(11:00) 후 등록 필요 — deliverables/kimmusical_2027-01-02/comments_after_publish.json."
+    }
+   ]
+  },
+  {
+   "ep": "EP.17",
+   "id": "billy-elliot",
+   "title": "빌리 엘리어트",
+   "essentialMessage": "전기가 통하는 그 순간, 운명이 바뀐다",
+   "youtubeTitle": "전기가 통하는 순간, 운명이 바뀐다 | 뮤지컬 빌리 엘리어트",
+   "status": "done",
+   "approval": {
+    "state": "auto",
+    "label": "자동 예약 업로드 (12-24 자동화 전환 기준)",
+    "by": "system",
+    "quote": null,
+    "at": "2027-01-02"
+   },
+   "finalVersion": "v1 — 예약 공개 2027-01-02 21:00",
+   "uploaded": true,
+   "uploadState": "scheduled",
+   "videoId": "Cw-DONGD-lU",
+   "youtubeUrl": "https://youtube.com/shorts/Cw-DONGD-lU",
+   "watchUrl": "https://www.youtube.com/watch?v=Cw-DONGD-lU",
+   "channel": "김뮤지컬 @김뮤지컬7 (UCani8hP5B_zaeZqzGtCmaFA)",
+   "scheduledPublishAt": "2027-01-02T21:00:00+09:00",
+   "uploadNote": "2027-01-02 04:48 KST 업로드·04:50 예약 확정(@김뮤지컬7 Studio) — 공개 예약 2027-01-02 21:00 KST(GMT+0900). https://youtube.com/shorts/Cw-DONGD-lU · videoId Cw-DONGD-lU. 제목 '전기가 통하는 순간, 운명이 바뀐다 | 뮤지컬 빌리 엘리어트'(33자), 설명 1,905자(Studio 입력 1,906자), 카테고리 엔터테인먼트, 아동용 아니요, 유료 프로모션 아니요, AI 사용(변형 콘텐츠) 예, Shorts 리믹스 허용 ON, 동영상 언어 한국어, 태그 10개. 영문 자막 en.srt(5큐) 게시 완료(2027. 1. 2.). 예약(비공개) 상태라 질문 댓글·메인 넘버 링크 댓글은 공개(21:00) 후 등록 필요 — deliverables/kimmusical_2027-01-02/comments_after_publish.json. 채널 기존 구형 쇼츠 '꿈은 몸이 먼저 안다 | 뮤지컬 빌리 엘리어트'(rc6nt4hR5YU, 2027. 1. 1. 게시, 조회 172)가 동일 작품이어서 작품 중복 관리 원칙(2026-12-22 Mk 확정)에 따라 비공개(Private)로 전환(영구 삭제 없음, 04:59 KST).",
+   "deliverables": {
+    "video": "work/musical_shorts/ep17_billy_elliot/short.mp4",
+    "coverCheck": "work/musical_shorts/ep17_billy_elliot/cover_check.png",
+    "storyboard": "work/musical_shorts/ep17_billy_elliot/preview_storyboard.png",
+    "subtitlesEn": "work/musical_shorts/ep17_billy_elliot/en.srt",
+    "meta": "work/musical_shorts/ep17_billy_elliot/meta.json",
+    "topic": "work/musical_shorts/ep17_billy_elliot/topic.json",
+    "buildScript": "work/musical_shorts/ep17_billy_elliot/build_billy_elliot.py",
+    "uploadPrep": "work/musical_shorts/ep17_billy_elliot/_upload/"
+   },
+   "spec": {
+    "durationSec": 30.0,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264 High / yuv420p",
+    "audioCodec": "aac 48000Hz 2ch",
+    "faststart": true,
+    "narrationTempo": 1.2,
+    "meanVolumeDb": -18.4,
+    "maxVolumeDb": -3.1,
+    "bgmVsNarrationDb": -16.4,
+    "sizeBytes": 20090073,
+    "sha256_16": "7b9c67d801a3990f"
+   },
+   "hashtags": [
+    "#뮤지컬빌리엘리어트",
+    "#빌리엘리어트",
+    "#BillyElliot",
+    "#Electricity",
+    "#뮤지컬해설"
+   ],
+   "pinnedComment": "〈빌리 엘리어트〉에서 가장 마음이 뜨거워지는 순간은 어느 쪽인가요? ① 'Solidarity'의 행진 ② 'Electricity'의 오디션 ③ 'Swan Lake'의 마지막 무대",
+   "mainNumberComment": "🎵 〈빌리 엘리어트〉 대표 넘버 'Electricity' 공식 영상 듣기\nhttps://www.youtube.com/watch?v=P8v7S1RgwSY",
+   "mainNumber": {
+    "number": "Electricity",
+    "url": "https://www.youtube.com/watch?v=P8v7S1RgwSY",
+    "channel": "SEENSEE COMPANY (@SEENSEECOMPANY — 뮤지컬 제작사 신시컴퍼니 공식 채널)",
+    "duration": "4:00"
+   },
+   "checks": {
+    "resolution": "1080x1920",
+    "fps": "30/1",
+    "videoCodec": "h264 High / yuv420p",
+    "audioCodec": "aac 48000Hz 2ch",
+    "durationSec": 30.0,
+    "durationInRange27to32": true,
+    "faststart": true,
+    "tempo": 1.2,
+    "bgmVsNarrationDb": -16.4,
+    "bgmPresenceMinus16to18": true,
+    "meanVolumeDb": -18.4,
+    "maxVolumeDb": -3.1,
+    "noClippingOver0dB": true,
+    "titleUnder35": true,
+    "hashtagsCount": 5,
+    "bannedWordsScan": {
+     "scope": "대본·화면자막·커버·제목·설명란·고정댓글·타임스탬프·영문자막·메타 카피 전수",
+     "hits": 0,
+     "passed": true
+    },
+    "noOneGajiPhrasing": true,
+    "coverNoOldPosterDates": true,
+    "fullPosterCover": true,
+    "uniqueBillyElliotTone": true,
+    "posterNotReused": true,
+    "englishAboveKoreanOnScreen": true,
+    "koreanPerformanceToday": "없음 (2027-01-02 musicalsofkorea 기준 — 2026.07.26 블루스퀘어 공연 종료, 국내 공연 중 아님). 지난 공연 정보 없이 작품 자체 집중",
+    "workFocusedNoPastTour": true,
+    "pastPerformanceScan": {
+     "hits": 0,
+     "passed": true,
+     "terms": [
+      "내한",
+      "한국 초연",
+      "라이선스",
+      "투어",
+      "블루스퀘어",
+      "샤롯데",
+      "LG아트센터",
+      "세종문화",
+      "월터 커",
+      "개막",
+      "폐막",
+      "예매",
+      "티켓",
+      "초연",
+      "재연",
+      "1998",
+      "2000",
+      "2007",
+      "2018",
+      "2019",
+      "2020",
+      "2023",
+      "2024",
+      "2025"
+     ]
+    },
+    "mainNumberLink": "https://www.youtube.com/watch?v=P8v7S1RgwSY",
+    "englishSrt": true
+   },
+   "reviewHistory": [
+    {
+     "version": "v1",
+     "at": "2027-01-02 04:50",
+     "durationSec": 30.0,
+     "summary": "v1 — 원작(2000년 영화)·창작진(엘튼 존·리 홀·스티븐 달드리)·빌리와 광산 마을·대표 넘버('Solidarity'·'Electricity'·'Swan Lake')·에센셜 메시지에 집중. 2027-01-02 기준 국내 공연 중 아님 — 지난 공연 날짜·극장·캐스팅 정보 없음. 2027-01-02 21:00 KST 공개 예약 업로드용.",
+     "outcome": "예약됨 — 2027-01-02 21:00 공개",
+     "feedback": null
+    }
+   ],
+   "uploadAttempts": [
+    {
+     "at": "2027-01-02 04:50 KST",
+     "result": "scheduled",
+     "detail": "2027-01-02 04:48 KST 업로드·04:50 예약 확정(@김뮤지컬7 Studio) — 공개 예약 2027-01-02 21:00 KST(GMT+0900). https://youtube.com/shorts/Cw-DONGD-lU · videoId Cw-DONGD-lU. 제목 '전기가 통하는 순간, 운명이 바뀐다 | 뮤지컬 빌리 엘리어트'(33자), 설명 1,905자(Studio 입력 1,906자), 카테고리 엔터테인먼트, 아동용 아니요, 유료 프로모션 아니요, AI 사용(변형 콘텐츠) 예, Shorts 리믹스 허용 ON, 동영상 언어 한국어, 태그 10개. 영문 자막 en.srt(5큐) 게시 완료(2027. 1. 2.). 예약(비공개) 상태라 질문 댓글·메인 넘버 링크 댓글은 공개(21:00) 후 등록 필요 — deliverables/kimmusical_2027-01-02/comments_after_publish.json. 채널 기존 구형 쇼츠 '꿈은 몸이 먼저 안다 | 뮤지컬 빌리 엘리어트'(rc6nt4hR5YU, 2027. 1. 1. 게시, 조회 172)가 동일 작품이어서 작품 중복 관리 원칙(2026-12-22 Mk 확정)에 따라 비공개(Private)로 전환(영구 삭제 없음, 04:59 KST)."
     }
    ]
   }
